@@ -1,170 +1,166 @@
 {
- "at": 1795876255858,
- "headline": "추수감사절 다음 날 단축장에서 AI·반도체주 저가 매수로 나스닥이 반등하자 VIX는 23.8로 내려 공포가 한풀 꺾였지만, 공포탐욕은 여전히 '극단적 공포'입니다.",
+ "at": 1795962664198,
+ "headline": "주 초 엔비디아발 급등락과 관세·금리 인상 불안으로 커졌던 공포가, 블랙프라이데이 반도체 반등과 함께 한 단계 누그러졌습니다(장 마감 뒤 새 속보는 확인하지 못했습니다).",
  "items": [
   {
    "key": "fearGreed",
    "title": "공포탐욕 25 극단적 공포 (전날 16, +9)",
    "tone": "fear",
    "cause": {
-    "text": "11월 급락 뒤 AI·반도체주에 저가 매수가 몰리며 나스닥이 크게 오른 것이 공포탐욕을 16에서 25로 끌어올린 것으로 보입니다.",
+    "text": "11월 27일 추수감사절 다음 날 단축장에서 반도체주가 크게 오르며 나스닥이 2.3% 반등해, 극단적 공포(16)에서 25로 조금 회복한 것으로 보입니다.",
     "sources": [
      {
-      "title": "Nasdaq Jumps 2.31% to 24,129.50 as Chip Stocks Lead Black Friday Rebound",
-      "url": "https://www.bbntimes.com/technology/nasdaq-jumps-2-31-to-24-129-50-as-chip-stocks-lead-black-friday-rebound"
+      "title": "뉴욕증시, AI·기술주 반등에 일제히 상승…나스닥 2.3%↑(종합)",
+      "url": "https://www.koreatimes.com/article/11633097"
      },
      {
-      "title": "US Stock Futures Rally as AI Shares Recover, Chip Export Restrictions Disrupt Financing and Oil Supply Risks Persist",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rally-ai-100839039.html"
+      "title": "Stock Market Today: Markets Off to a Strong Black Friday Start - 24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/11/27/stock-market-today-markets-off-to-a-strong-black-friday-start/"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "나스닥100은 수요일 한때 고점 대비 20% 넘게 밀렸고, 반등 뒤에도 기록적 종가보다 약 12.6% 낮은 상태라고 합니다.",
+     "text": "엔비디아 CEO 복귀 소식에 주가가 31.5% 급등했다가 AI 투자 수익성 우려로 다시 급락하는 등 한 주 내내 변동이 컸습니다.",
      "sources": [
       {
-       "title": "Nasdaq Jumps 2.31% to 24,129.50 as Chip Stocks Lead Black Friday Rebound",
-       "url": "https://www.bbntimes.com/technology/nasdaq-jumps-2-31-to-24-129-50-as-chip-stocks-lead-black-friday-rebound"
+       "title": "Tech Stocks Whipsaw as Nasdaq Swings on Inflation",
+       "url": "https://wisevoter.com/world/us/2026/11/27/nasdaq-100-volatility-nvidia-inflation-tariffs"
       }
      ],
      "stars": 4
     },
     {
-     "text": "미국이 싱가포르·말레이시아 등 5개국에 AI 칩 구매 허가를 요구하면서 데이터센터 대출이 미뤄지는 등 AI 쪽 불안은 남아 있습니다.",
+     "text": "10월 근원 PCE 물가가 예상보다 높게 나오고 새 관세안까지 나와, 12월 연준 금리 인상 가능성이 95~98%로 거론되며 부담이 이어지고 있습니다.",
      "sources": [
       {
-       "title": "US Stock Futures Rally as AI Shares Recover, Chip Export Restrictions Disrupt Financing and Oil Supply Risks Persist",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rally-ai-100839039.html"
+       "title": "Nvidia Rally Sends Fed Rate-Hike Bets Soaring for December - TheStreet",
+       "url": "https://www.thestreet.com/fed/nvidia-rally-fed-rate-hike-bets-december-2026"
       }
      ],
      "stars": 3
-    },
-    {
-     "text": "사우디 에너지 시설 공격과 호르무즈 해협 인근 선박 공격으로 유가 공급 우려가 이어지고 있습니다.",
-     "sources": [
-      {
-       "title": "US Stock Futures Rally as AI Shares Recover, Chip Export Restrictions Disrupt Financing and Oil Supply Risks Persist",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rally-ai-100839039.html"
-      }
-     ],
-     "stars": 2
     }
    ],
-   "note": "급락 뒤 반등 하루라 일회성일 수 있고, 25는 여전히 공포 구간입니다. 연준 12월 회의와 AI·반도체주 흐름을 확인해야 합니다."
+   "note": "반등은 했지만 지수는 아직 공포 구간이라, 일회성 안도인지 추세 전환인지는 더 지켜봐야 합니다. 12월 4일 11월 고용보고서와 12월 8~9일 연준 회의가 다음 확인 지점입니다."
   },
   {
    "key": "putCall",
    "title": "풋콜 0.86 (전날 0.92, -0.06)",
    "tone": "fear",
    "cause": {
-    "text": "주가가 반등하며 하락에 대비한 풋옵션 수요가 줄어 풋콜 비율이 0.92에서 0.86으로 내린 것으로 보입니다. 다만 이 비율 자체를 설명한 기사는 찾지 못했습니다.",
+    "text": "급락 때 몰렸던 지수 풋옵션(하락 보험) 매수가 크게 줄어, 풋콜 비율이 내려온 것으로 보입니다.",
     "sources": [
      {
-      "title": "Nasdaq Jumps 2.31% to 24,129.50 as Chip Stocks Lead Black Friday Rebound",
-      "url": "https://www.bbntimes.com/technology/nasdaq-jumps-2-31-to-24-129-50-as-chip-stocks-lead-black-friday-rebound"
+      "title": "Cboe options volume falls by more than half from the sell-off peak as traders stop buying index puts",
+      "url": "https://ceoeconomy.com/article/options-volume-put-call-ratios-fall-after-selloff"
      }
     ],
-    "stars": 3
+    "stars": 4
    },
    "background": [
     {
-     "text": "이날은 추수감사절 다음 날 오후 1시 조기 폐장이라 거래량이 적어 수치가 덜 믿을 만할 수 있습니다.",
+     "text": "기사에 따르면 Cboe 전체 풋콜 비율은 11월 20일 1.13에서 27일 0.83으로 낮아졌고, 지수 풋콜도 1.27에서 1.08로 내려왔습니다(앱 값 0.86과는 집계 기준이 다를 수 있습니다).",
      "sources": [
       {
-       "title": "US Stock Futures Rally as AI Shares Recover, Chip Export Restrictions Disrupt Financing and Oil Supply Risks Persist",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rally-ai-100839039.html"
+       "title": "Cboe options volume falls by more than half from the sell-off peak as traders stop buying index puts",
+       "url": "https://ceoeconomy.com/article/options-volume-put-call-ratios-fall-after-selloff"
+      }
+     ],
+     "stars": 3
+    },
+    {
+     "text": "추수감사절 휴장과 오후 1시 조기 폐장으로 옵션 거래량이 22.2백만 건에서 10.2백만 건으로 줄어, 비율 변화에 휴일 영향도 섞여 있습니다.",
+     "sources": [
+      {
+       "title": "Cboe options volume falls by more than half from the sell-off peak as traders stop buying index puts",
+       "url": "https://ceoeconomy.com/article/options-volume-put-call-ratios-fall-after-selloff"
       }
      ],
      "stars": 2
-    },
-    {
-     "text": "11월 내내 AI주 급락으로 방어 수요가 컸던 터라 0.86도 아직 낮은 수준은 아닌 것으로 보입니다(추정).",
-     "sources": [],
-     "stars": 1
     }
    ],
-   "note": "단축장의 영향이 큰 일회성 변화일 수 있습니다. 정규 거래일 풋콜이 더 내려가는지 지켜보세요."
+   "note": "휴일 거래가 적은 날의 수치라 과하게 해석하지 않는 편이 좋습니다. 정상 거래량을 되찾는 다음 주 흐름에서 다시 확인해 보세요."
   },
   {
    "key": "vix",
    "title": "VIX 23.8 (전날 26.8, -3.0)",
    "tone": "neutral",
    "cause": {
-    "text": "AI·반도체주 반등으로 VIX가 11% 넘게 내려 23.81로 마감했고, 수요일 장중 35 부근까지 치솟았던 공포가 가라앉은 것으로 보입니다.",
+    "text": "증시가 반등하면서 주 초 40까지 치솟았던 VIX가 23.8로 내려온 것으로 보이며, 공포 역전이 풀린 1거래일째입니다.",
     "sources": [
      {
-      "title": "뉴욕 증시, AI 저가매수에 일제히 반등...반도체지수 4.7% ↑ [데일리국제금융]",
-      "url": "https://m.sedaily.com/article/20120088"
+      "title": "Cboe options volume falls by more than half from the sell-off peak as traders stop buying index puts",
+      "url": "https://ceoeconomy.com/article/options-volume-put-call-ratios-fall-after-selloff"
      },
      {
-      "title": "Nasdaq Jumps 2.31% to 24,129.50 as Chip Stocks Lead Black Friday Rebound",
-      "url": "https://www.bbntimes.com/technology/nasdaq-jumps-2-31-to-24-129-50-as-chip-stocks-lead-black-friday-rebound"
+      "title": "Nasdaq Futures Jump 2.5% In Black Friday Tech Rebound As Beijing Unleashes The \"National Team\"",
+      "url": "https://www.zerohedge.com/markets/nasdaq-futures-jump-25-black-friday-tech-rebound-beijing-unleashes-national-team"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "11월 중순 VIX는 28.26까지 오르는 등 AI주 급락과 함께 변동성이 컸습니다.",
+     "text": "나스닥100은 최근 5거래일 평균 일중 변동폭이 3.8%로 2025년 4월 이후 가장 컸고, 수요일엔 한때 5% 가까이 빠졌다가 1% 미만 하락으로 마감했습니다.",
      "sources": [
       {
-       "title": "[서울데이터랩] 미국 증시, 동반 약세 마감…다우 1.64% 하락·VIX 13% 급등",
-       "url": "https://m.news.nate.com/view/20261118n03038"
+       "title": "Tech Stocks Whipsaw as Nasdaq Swings on Inflation",
+       "url": "https://wisevoter.com/world/us/2026/11/27/nasdaq-100-volatility-nvidia-inflation-tariffs"
       }
      ],
-     "stars": 3
+     "stars": 4
     },
     {
-     "text": "유가와 칩 수출 규제 같은 불안 요인이 남아 있어 VIX가 쉽게 더 내려가기는 어려워 보입니다.",
+     "text": "VIX는 휴일 앞에서 내려가는 경향이 있어 일부는 휴일 효과일 수 있다는 지적도 있습니다.",
      "sources": [
       {
-       "title": "US Stock Futures Rally as AI Shares Recover, Chip Export Restrictions Disrupt Financing and Oil Supply Risks Persist",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rally-ai-100839039.html"
+       "title": "Cboe options volume falls by more than half from the sell-off peak as traders stop buying index puts",
+       "url": "https://ceoeconomy.com/article/options-volume-put-call-ratios-fall-after-selloff"
       }
      ],
      "stars": 2
     }
    ],
-   "note": "급락 직후의 반짝 하락일 수 있고, 아직 23.8로 높은 편입니다. 다음 주 정규장 거래량 회복과 12월 연준 회의를 확인하세요."
+   "note": "VIX가 20 중반에 머물러 변동성은 여전히 높은 편입니다. 고용보고서(12/4)와 연준 회의(12/8~9) 전후로 다시 출렁일 수 있습니다."
   },
   {
    "key": "ma",
    "title": "QQQ $650.99 (전날 대비 +2.7%, 200일선 대비 아래 4.8%)",
    "tone": "greed",
    "cause": {
-    "text": "나스닥100 선물이 2%대 오르는 등 AI·반도체주가 반등하며 QQQ가 하루 만에 2.7% 오른 것으로 보입니다. 그래도 200일선보다 4.8% 아래입니다.",
+    "text": "반도체 반등으로 QQQ가 하루 2.7% 올랐지만, 여전히 200일선보다 4.8% 아래에 있습니다.",
     "sources": [
      {
-      "title": "US Stock Futures Rally as AI Shares Recover, Chip Export Restrictions Disrupt Financing and Oil Supply Risks Persist",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rally-ai-100839039.html"
-     },
-     {
-      "title": "Nasdaq Jumps 2.31% to 24,129.50 as Chip Stocks Lead Black Friday Rebound",
-      "url": "https://www.bbntimes.com/technology/nasdaq-jumps-2-31-to-24-129-50-as-chip-stocks-lead-black-friday-rebound"
+      "title": "뉴욕증시, AI·기술주 반등에 일제히 상승…나스닥 2.3%↑(종합)",
+      "url": "https://www.koreatimes.com/article/11633097"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "10월 6일 기록한 고점 이후 AI·기술주 조정이 이어져 200일선 아래에 머물러 있습니다.",
+     "text": "필라델피아 반도체지수가 4.69% 오르고 마이크론·AMD·브로드컴이 강세였으며, 나스닥은 주간 6% 넘게 올라 4월 이후 최대 주간 상승률을 기록했습니다.",
      "sources": [
       {
-       "title": "Nasdaq Jumps 2.31% to 24,129.50 as Chip Stocks Lead Black Friday Rebound",
-       "url": "https://www.bbntimes.com/technology/nasdaq-jumps-2-31-to-24-129-50-as-chip-stocks-lead-black-friday-rebound"
+       "title": "AI 우려 완화에 뉴욕증시 반등…나스닥 2.3% 상승 마감",
+       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491307"
       }
      ],
-     "stars": 3
+     "stars": 4
     },
     {
-     "text": "앱이 받은 뉴스 제목에는 연준 12월 금리 인상 대비 분위기가 있지만, 이번 검색에서 직접 확인한 기사는 없습니다.",
-     "sources": [],
-     "stars": 1
+     "text": "새 관세안과 금리 인상 전망이 고평가된 기술주에 부담을 주고 있어, 200일선 회복의 걸림돌로 거론될 수 있습니다(추정).",
+     "sources": [
+      {
+       "title": "Nvidia Rally Sends Fed Rate-Hike Bets Soaring for December - TheStreet",
+       "url": "https://www.thestreet.com/fed/nvidia-rally-fed-rate-hike-bets-december-2026"
+      }
+     ],
+     "stars": 2
     }
    ],
-   "note": "하루 반등만으로 추세가 바뀌었다고 보기는 어렵습니다. 200일선 회복 여부와 12월 연준 회의 일정을 확인하세요."
+   "note": "하루 반등만으로 추세가 바뀌었다고 보긴 어렵습니다. 다음 주 월요일 선물 개장과 12월 4일 고용보고서 이후 200일선과의 거리가 줄어드는지 확인하세요."
   }
  ]
 }
