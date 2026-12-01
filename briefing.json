@@ -1,158 +1,191 @@
 {
- "at": 1795989648898,
- "headline": "지난주 AI·기술주가 급락 뒤 크게 반등하며 VIX가 23.8까지 내려 공포는 꺾였지만, 12월 연준 금리 인상 가능성이 높아 불안은 남아 있습니다.",
+ "at": 1796162481468,
+ "headline": "트럼프 대통령의 엔비디아 지분 인수 검토 보도와 AI·반도체주 반등으로 나스닥이 올라 공포가 누그러졌지만, 10년물 금리 5% 돌파와 12월 FOMC 금리 인상 전망은 여전히 부담입니다.",
  "items": [
   {
    "key": "fearGreed",
-   "title": "공포탐욕 25 극단적 공포 (전날 16, +9)",
-   "tone": "fear",
+   "title": "공포탐욕 35 공포 (전날 29, +6)",
+   "tone": "neutral",
    "cause": {
-    "text": "기술주 반등과 VIX 하락으로 공포탐욕 지수가 16에서 25로 올랐지만 여전히 '극단적 공포' 구간으로 보입니다. 장 마감 뒤 새로 확인된 속보는 검색에서 찾지 못했습니다.",
+    "text": "AI·반도체주가 크게 반등하면서(나스닥 1.31%↑, 반도체지수 4.71%↑) 주가 모멘텀이 살아나 지수가 29에서 35로 올랐지만, 아직 '공포' 구간에 머물러 있는 것으로 보입니다.",
     "sources": [
      {
-      "title": "[뉴욕증시 주간결산] 젠슨 황 복귀에 엔비디아 20%↑…S&P500 5.6% 올라 1년7개월 만의 최대 주간 상승",
-      "url": "https://thefairnews.co.kr/news/articleView.html?idxno=95838"
+      "title": "뉴욕증시, 기술주 랠리에 3거래일째 상승…반도체지수 4.71% 급등",
+      "url": "https://www.newspim.com/news/view/20261202000022"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "나스닥100이 11월에 약 8% 내려 2022년 12월 이후 최악의 달이 될 상황이었고, 10월 고점 대비 16% 넘게 빠졌다고 FT가 전했습니다.",
+     "text": "트럼프 대통령이 미 정부의 엔비디아 지분 인수를 검토한다는 보도가 나와 엔비디아가 2.8% 올랐지만, 확정된 사안은 아니며 엔비디아 측에 전달되지도 않은 것으로 알려졌습니다.",
      "sources": [
       {
-       "title": "Nasdaq 100 futures jump 2.2%, but tech's November is still a mess · Digg",
-       "url": "https://digg.com/world-business/j05mxt2f"
+       "title": "Stocks Rise on Report Trump Floats US Nvidia Stake: Markets Wrap",
+       "url": "https://www.swissinfo.ch/eng/stocks-rise-on-report-trump-floats-us-nvidia-stake%3a-markets-wrap/92464882"
       }
      ],
      "stars": 4
     },
     {
-     "text": "일부 투자자는 '바닥인지 알 수 없다', '단순 반등일 수 있다'며 신중한 태도를 보였습니다.",
+     "text": "엔비디아는 11월 한 달간 25% 떨어졌고 10월 사상 최고 종가 대비 낙폭이 약 34%로 줄어든 상태여서, 낙폭 과대 반등 성격이 있습니다.",
      "sources": [
       {
-       "title": "Nasdaq 100 futures jump 2.2%, but tech's November is still a mess · Digg",
-       "url": "https://digg.com/world-business/j05mxt2f"
+       "title": "뉴욕증시, 기술주 랠리에 3거래일째 상승…반도체지수 4.71% 급등",
+       "url": "https://www.newspim.com/news/view/20261202000022"
       }
      ],
-     "stars": 2
+     "stars": 3
+    },
+    {
+     "text": "10년물 국채금리가 5%를 넘었고 다음 주 FOMC 금리 인상 가능성이 거의 반영돼 있어 심리 회복에는 제약이 됩니다.",
+     "sources": [
+      {
+       "title": "[뉴욕증시]AI 랠리에 나스닥 1.31% 상승 마감…美 10년물 5%",
+       "url": "https://view.asiae.co.kr/article/2026120205453143091"
+      }
+     ],
+     "stars": 3
     }
    ],
-   "note": "반등 하루로 심리가 완전히 돌아섰다고 보기는 어렵습니다. 12월 4일 11월 고용보고서와 12월 8~9일 FOMC를 확인하셔야 합니다."
+   "note": "주가 반등에 따른 변화라 금리와 FOMC 결과에 따라 다시 흔들릴 수 있습니다. 12월 3일 젠슨 황 상원 청문회, 4일 11월 고용보고서, 9일 FOMC를 확인하세요."
   },
   {
    "key": "putCall",
-   "title": "풋콜 0.86 (전날 0.92, -0.06)",
+   "title": "풋콜 0.80 (전날 0.81, -0.01)",
    "tone": "fear",
    "cause": {
-    "text": "주가가 반등하고 변동성이 줄면서 하락에 대비한 풋 수요가 조금 줄어 풋콜 비율이 0.92에서 0.86으로 내려간 것으로 보입니다. 풋콜을 직접 설명한 기사는 찾지 못해 추정입니다.",
-    "sources": [
-     {
-      "title": "뉴욕증시 프리뷰, 주가 선물 반등...엔비디아 9% 급등·나스닥100 선물 3.6%↑",
-      "url": "https://www.newspim.com/news/view/20261123001179"
-     }
-    ],
-    "stars": 3
+    "text": "풋콜 비율이 0.81에서 0.80으로 거의 변하지 않았습니다. 급반등 속에서도 하락 대비 수요가 크게 줄지 않았거나 콜 매수가 조금 늘어난 정도로 보이며, 이를 직접 설명하는 기사는 찾지 못했습니다.",
+    "sources": [],
+    "stars": 2
    },
    "background": [
     {
-     "text": "AI 설비투자와 수익성 우려, 연준 금리 인상 가능성이 남아 있어 반등이 이어질지 불확실하다는 분석이 있습니다.",
+     "text": "금리 5% 돌파와 금리 인상 우려가 남아 있어 투자자들이 반등에도 헤지(보험) 수요를 유지했을 가능성이 있습니다(추정).",
      "sources": [
       {
-       "title": "뉴욕증시 전망, 나스닥 선물 2.8% 급등…AI주 반등",
-       "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288075"
+       "title": "[뉴욕증시]AI 랠리에 나스닥 1.31% 상승 마감…美 10년물 5%",
+       "url": "https://view.asiae.co.kr/article/2026120205453143091"
       }
      ],
      "stars": 2
     }
    ],
-   "note": "0.86은 아직 방어적 포지션이 남아 있다는 수준으로 보이며, 이벤트 때마다 달라질 수 있습니다. 고용보고서와 FOMC 전후 흐름을 보시면 됩니다."
+   "note": "변화가 작아 의미를 크게 두기 어렵습니다. 고용보고서(12/4)와 FOMC(12/9) 전후로 옵션 수요가 달라지는지 보시면 됩니다."
   },
   {
    "key": "vix",
-   "title": "VIX 23.8 (전날 26.8, -3.0)",
+   "title": "VIX 19.3 (전날 22.0, -2.7)",
    "tone": "neutral",
    "cause": {
-    "text": "추수감사절 연휴 뒤 AI·반도체주가 크게 반등하며 VIX가 26.8에서 23.8로 내려온 것으로 보입니다. 기사에 따르면 27일 VIX는 23.81로, 전주 금요일 35.89보다 약 34% 낮았습니다.",
+    "text": "AI·반도체주 반등으로 지수가 오르면서 변동성 지수가 22.0에서 19.3으로 내려, 공포가 꺾인 국면을 이어가는 것으로 보입니다. 개장 전 선물이 오를 때부터 VIX가 약 5% 내렸다는 보도도 있었습니다.",
     "sources": [
      {
-      "title": "[뉴욕증시 주간결산] 젠슨 황 복귀에 엔비디아 20%↑…S&P500 5.6% 올라 1년7개월 만의 최대 주간 상승",
-      "url": "https://thefairnews.co.kr/news/articleView.html?idxno=95838"
+      "title": "Nvidia, AI Trade Helping Stock Futures Start December Strong",
+      "url": "https://www.schaeffersresearch.com/content/ezines/2026/12/01/nvidia-ai-trade-helping-stock-futures-start-december-strong"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "11월 23일 엔비디아 이사회가 젠슨 황 CEO의 복귀를 결정하자 엔비디아가 급등했고, 그날 S&P500이 4.7%, 나스닥이 6.5% 올랐다고 합니다.",
+     "text": "나스닥100 선물이 개장 전 0.5~0.9% 오르며 엔비디아 CEO의 의회 출석을 앞두고도 매수세가 이어졌습니다.",
      "sources": [
       {
-       "title": "[뉴욕증시 주간결산] 젠슨 황 복귀에 엔비디아 20%↑…S&P500 5.6% 올라 1년7개월 만의 최대 주간 상승",
-       "url": "https://thefairnews.co.kr/news/articleView.html?idxno=95838"
+       "title": "Stock Futures Hold on to Gains as Nvidia CEO Readies for Congress",
+       "url": "https://www.marketscreener.com/news/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-ce7851dfda8ff327"
       }
      ],
      "stars": 4
     },
     {
-     "text": "27일 단축 거래 전 나스닥100 선물이 2% 넘게 올랐고, 코스피 등 아시아 증시도 함께 반등했습니다.",
+     "text": "S&P500 선행 PER이 약 17배로 2023년 이후 최저 수준이라는 점이 저가 매수를 부른 배경으로 거론됩니다(기사는 수치만 언급).",
      "sources": [
       {
-       "title": "Nasdaq 100 futures jump 2.2%, but tech's November is still a mess · Digg",
-       "url": "https://digg.com/world-business/j05mxt2f"
+       "title": "뉴욕증시, 기술주 랠리에 3거래일째 상승…반도체지수 4.71% 급등",
+       "url": "https://www.newspim.com/news/view/20261202000022"
       }
      ],
-     "stars": 3
+     "stars": 2
     },
     {
-     "text": "10월 근원 PCE가 예상보다 높아 12월 금리 인상 확률이 98.9%까지 올라, 변동성이 다시 커질 수 있는 요인이 남아 있습니다.",
+     "text": "장 마감 뒤 호르무즈 해협 유조선 피격으로 WTI가 4.87% 오른 배럴당 86.41달러에 마감해, 인플레이션과 금리 부담이 다시 커질 수 있는 변수가 생겼습니다.",
      "sources": [
       {
-       "title": "[뉴욕증시 주간결산] 젠슨 황 복귀에 엔비디아 20%↑…S&P500 5.6% 올라 1년7개월 만의 최대 주간 상승",
-       "url": "https://thefairnews.co.kr/news/articleView.html?idxno=95838"
+       "title": "[뉴욕증시]AI 랠리에 나스닥 1.31% 상승 마감…美 10년물 5%",
+       "url": "https://view.asiae.co.kr/article/2026120205453143091"
       }
      ],
      "stars": 3
     }
    ],
-   "note": "VIX 하락은 급락 뒤 반등이 만든 면이 커서 일회성 성격이 강해 보입니다. 12월 4일 고용보고서와 12월 8~9일 FOMC가 다음 확인 지점입니다."
+   "note": "정규장 마감 뒤에는 유가 급등과 젠슨 황 의회 서면 자료 공개가 있었습니다. 유가 급등이 이어지면 변동성이 다시 커질 수 있어, 12/3 청문회와 12/4 고용보고서를 확인하세요."
   },
   {
-   "key": "ma",
-   "title": "QQQ $650.99 (전날 대비 +2.7%, 200일선 대비 아래 4.8%)",
-   "tone": "greed",
+   "key": "rsi",
+   "title": "QQQ RSI 48.8 (전날 44.5, +4.3)",
+   "tone": "neutral",
    "cause": {
-    "text": "AI·기술주 반등으로 QQQ가 하루 2.7% 올랐지만, 11월 급락 탓에 아직 200일선보다 4.8% 아래에 있습니다.",
+    "text": "QQQ가 하루 1.8% 오르며 RSI가 44.5에서 48.8로 올라 과매도권에서 중립 쪽으로 돌아왔습니다. 같은 AI·반도체주 반등이 원인으로 보입니다.",
     "sources": [
      {
-      "title": "Nasdaq 100 futures jump 2.2%, but tech's November is still a mess · Digg",
-      "url": "https://digg.com/world-business/j05mxt2f"
+      "title": "[서울데이터랩] 미국 증시, 기술주 강세에 일제히 상승 마감…나스닥 1.45%↑",
+      "url": "https://seoul.co.kr/news/economy/2026/12/01/20261201500005"
      }
     ],
-    "stars": 5
+    "stars": 4
    },
    "background": [
     {
-     "text": "나스닥100은 11월 20일 주간에 2020년 이후 가장 부진한 한 주를 보낸 뒤 이번 반등이 나왔습니다.",
+     "text": "나스닥은 11월 30일 1.45%, 12월 1일 1.31% 올라 이틀 연속 강하게 올랐고, 지수는 3거래일째 상승했습니다.",
      "sources": [
       {
-       "title": "미국 나스닥100 선물 2.8%↑…AI 매도세 뒤 반등 기대",
-       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=489268"
-      }
-     ],
-     "stars": 3
-    },
-    {
-     "text": "기술주 약세는 미국 금리 상승, AI 설비투자 속도와 메모리 가격 불확실성, AI에 대한 정치적 반발과 연결됐다고 FT가 전했습니다.",
-     "sources": [
-      {
-       "title": "Nasdaq 100 futures jump 2.2%, but tech's November is still a mess · Digg",
-       "url": "https://digg.com/world-business/j05mxt2f"
+       "title": "뉴욕증시, 기술주 랠리에 3거래일째 상승…반도체지수 4.71% 급등",
+       "url": "https://www.newspim.com/news/view/20261202000022"
       }
      ],
      "stars": 3
     }
    ],
-   "note": "200일선 회복 여부가 반등이 이어지는지 보는 기준이 될 수 있습니다. 12월 4일 고용보고서와 FOMC 결과를 확인하세요."
+   "note": "며칠간의 반등이 반영된 값으로 일회성보다는 연속 상승의 결과입니다. 금리와 FOMC 결과에 따라 방향이 바뀔 수 있습니다."
+  },
+  {
+   "key": "ma",
+   "title": "QQQ $670.01 (전날 대비 +1.8%, 200일선 대비 아래 2.1%)",
+   "tone": "greed",
+   "cause": {
+    "text": "QQQ가 하루 +1.8% 올라 $670.01이 됐지만 200일선 아래 2.1%에 있습니다. AI·반도체주 반등이 이끌었고 200일선 회복은 아직 못 했습니다.",
+    "sources": [
+     {
+      "title": "뉴욕증시, 기술주 랠리에 3거래일째 상승…반도체지수 4.71% 급등",
+      "url": "https://www.newspim.com/news/view/20261202000022"
+     }
+    ],
+    "stars": 4
+   },
+   "background": [
+    {
+     "text": "11월 S&P500이 2008년 이후 최악의 11월이었다는 보도가 있어, 이번 반등은 큰 낙폭 뒤에 나온 것으로 보입니다.",
+     "sources": [
+      {
+       "title": "Stock Market Today: S&P 500 Looks to Put Worst November Since 2008 Behind It as Nvidia Surges",
+       "url": "https://247wallst.com/investing/2026/12/01/stock-market-today-sp-500-looks-to-put-worst-november-since-2008-behind-it-as-nvidia-surges/"
+      }
+     ],
+     "stars": 3
+    },
+    {
+     "text": "10년물 금리가 5%를 넘고 12월 9일 FOMC에서 금리 인상이 거의 반영돼 있어, 기술주가 200일선을 되찾는 데는 부담입니다.",
+     "sources": [
+      {
+       "title": "[뉴욕증시]AI 랠리에 나스닥 1.31% 상승 마감…美 10년물 5%",
+       "url": "https://view.asiae.co.kr/article/2026120205453143091"
+      }
+     ],
+     "stars": 3
+    }
+   ],
+   "note": "200일선까지 약 2.1% 남았습니다. 12/4 고용보고서와 12/9 FOMC가 다음 분기점입니다."
   }
  ]
 }
