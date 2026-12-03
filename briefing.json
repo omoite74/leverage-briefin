@@ -1,92 +1,61 @@
 {
- "at": 1796308255753,
- "headline": "엔비디아 CEO 의회 청문회와 11월 고용지표, 12월 연준 금리 인상을 앞둔 경계감 속에 VIX는 20.0으로 올랐고, 공포탐욕지수는 36(공포)으로 소폭 올라 공포 구간을 벗어나지는 못했습니다.",
+ "at": 1796338259791,
+ "headline": "엔비디아는 청문회 부담에 밀렸지만 다른 반도체주가 크게 오르며 나스닥이 반등했고, 공포탐욕 지수도 32에서 47 중립으로 올라온 것으로 보입니다.",
  "items": [
   {
    "key": "fearGreed",
-   "title": "공포탐욕 36 공포 (전날 32, +4)",
+   "title": "공포탐욕 47 중립 (전날 32, +15)",
    "tone": "neutral",
    "cause": {
-    "text": "지난주 AI주 급락 뒤 큰 폭으로 반등한 흐름이 이어지며 지수가 32에서 36으로 소폭 올랐지만, 청문회·고용지표·연준 회의를 앞둔 경계감 때문에 여전히 공포 구간에 머문 것으로 보입니다. 다만 오늘 장 마감 뒤 새 속보나 선물 움직임은 검색으로 확인하지 못했습니다.",
+    "text": "3일(현지시간) 엔비디아를 뺀 반도체주(AMD·마이크론 약 7%, 필라델피아 반도체지수 3.9% 상승)가 강하게 올라 나스닥이 0.34% 오르면서 투자심리가 살아난 것으로 보입니다. 다만 공포탐욕 지수를 직접 설명한 기사는 찾지 못해 이 연결은 추정입니다.",
     "sources": [
      {
-      "title": "Nvidia CEO's congressional hearing and US jobs data are this week's key investment focal points",
-      "url": "https://biz.heraldcorp.com/article/10952719"
+      "title": "뉴욕증시, 젠슨 황 청문회 소화하며 혼조…나스닥 0.34%↑",
+      "url": "https://www.newspim.com/news/view/20261204000027"
+     },
+     {
+      "title": "[뉴욕증시]혼조 마감…사이버 보안 우려에 보안·반도체주 ↑",
+      "url": "https://m.news.nate.com/view/20261204n03219"
      }
     ],
     "stars": 4
    },
    "background": [
     {
-     "text": "지난주 다우는 5.46%, S&P500은 5.6%, 나스닥은 6.68% 올라 직전 AI주 중심 급락에서 반등했지만, 바닥을 지났는지에 대해서는 시장 의견이 갈린다고 합니다.",
+     "text": "젠슨 황 CEO가 상원 은행위원회 청문회에 나와 칩이 중국으로 흘러갔을 가능성은 인정하되 고의적인 수출통제 위반은 부인했고, 엔비디아 주가는 0.81% 내렸습니다.",
      "sources": [
       {
-       "title": "Nvidia CEO's congressional hearing and US jobs data are this week's key investment focal points",
-       "url": "https://biz.heraldcorp.com/article/10952719"
+       "title": "美증시, 젠슨 황 청문회에 엔비디아 '휘청'…반도체 경쟁사들은 급등",
+       "url": "https://www.dailian.co.kr/news/view/1723332/%E7%BE%8E%EC%A6%9D%EC%8B%9C-%EC%A0%A0%EC%8A%A8-%ED%99%A9-%EC%B2%AD%EB%AC%B8%ED%9A%8C-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84-%ED%9C%98%EC%B2%AD-2026"
+      },
+      {
+       "title": "양자 보안·청문회에 출렁인 뉴욕증시…나스닥 0.34% 반등",
+       "url": "https://bloomingbit.io/feed/news/125858"
       }
      ],
      "stars": 3
     },
     {
-     "text": "11월 고용보고서는 12월 8~9일 연준 회의 전 마지막 주요 고용 지표이며, 12월 0.25%p 인상은 거의 확실하게 보는 분위기입니다(블룸버그 예상 신규 고용 9만 명).",
+     "text": "AI가 기존 암호체계를 무너뜨릴 수 있다는 경고로 사이버보안주가 급등했고, 비트코인은 크게 떨어져 위험자산 안에서도 엇갈린 모습이었습니다.",
      "sources": [
       {
-       "title": "Nvidia CEO's congressional hearing and US jobs data are this week's key investment focal points",
-       "url": "https://biz.heraldcorp.com/article/10952719"
+       "title": "美증시 혼조 마감…\"암호 위험하다\" 경고에 보안주 14% 급등",
+       "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040011"
+      },
+      {
+       "title": "美증시, AI발 보안 우려 속 혼조…다우 8거래일 만에 하락-[글로벌 마감 시황]",
+       "url": "https://m.news.nate.com/view/20261204n03297"
       }
      ],
      "stars": 3
     },
     {
-     "text": "앞서 엔비디아 CEO 거취를 둘러싼 보도로 나스닥100 선물이 하락하는 등 AI 대장주 불안이 심리를 흔들었습니다(11월 11일 보도).",
-     "sources": [
-      {
-       "title": "Nasdaq futures drop 0.8% as WSJ says Nvidia board is preparing to oust CEO Huang",
-       "url": "https://investinglive.com/stock-market-update/nasdaq-futures-drop-0-8-as-wsj-says-nvidia-board-is-preparing-to-oust-ceo-huang/"
-      }
-     ],
-     "stars": 2
+     "text": "트럼프 대통령이 연준 의장과 통화했다며 금리를 내려야 한다고 압박했다는 보도가 나왔지만, 기사 본문은 확인하지 못했고 심리에 준 영향도 확인되지 않았습니다.",
+     "sources": [],
+     "stars": 1
     }
    ],
-   "note": "하루 사이 4포인트 변화라 일회성보다는 이벤트 대기 국면의 흐름으로 보입니다. 젠슨 황 상원 은행위원회 청문회(목요일), 11월 고용보고서(금요일), 12월 8~9일 FOMC를 확인하세요."
-  },
-  {
-   "key": "vix",
-   "title": "VIX 20.0 (전날 18.4, +1.7)",
-   "tone": "neutral",
-   "cause": {
-    "text": "청문회와 고용지표, 연준 금리 인상 결정을 앞두고 헤지 수요가 늘어 VIX가 18.4에서 20.0으로 오른 것으로 보입니다. 다만 기간 구조가 정상(비율 0.989)이라 급박한 패닉 신호는 아닙니다.",
-    "sources": [
-     {
-      "title": "Nvidia CEO's congressional hearing and US jobs data are this week's key investment focal points",
-      "url": "https://biz.heraldcorp.com/article/10952719"
-     }
-    ],
-    "stars": 4
-   },
-   "background": [
-    {
-     "text": "엔비디아의 중국 수출 통제와 국가안보 문제가 청문회에서 추궁될 것으로 예상되며, 결과가 AI 투자 불확실성의 전환점이 될 수 있다는 분석이 있습니다.",
-     "sources": [
-      {
-       "title": "Nvidia CEO's congressional hearing and US jobs data are this week's key investment focal points",
-       "url": "https://biz.heraldcorp.com/article/10952719"
-      }
-     ],
-     "stars": 3
-    },
-    {
-     "text": "고용이 예상보다 강하고 물가도 끈질기면 연준이 더 강경해질 수 있어 주식에 부담이 된다는 해석이 나옵니다.",
-     "sources": [
-      {
-       "title": "Nvidia CEO's congressional hearing and US jobs data are this week's key investment focal points",
-       "url": "https://biz.heraldcorp.com/article/10952719"
-      }
-     ],
-     "stars": 3
-    }
-   ],
-   "note": "청문회와 고용지표 때까지는 변동성이 유지될 수 있고, 결과가 나온 뒤 줄어드는 경우가 많지만 보장은 없습니다. 목요일 청문회, 금요일 고용보고서, 12월 8~9일 FOMC를 보시면 됩니다."
+   "note": "전날 급락 뒤 되돌림 성격이 강해 일회성일 가능성이 있고, 지수가 혼조라 심리 회복이 확실하다고 보기는 어렵습니다. 4일(현지시간) 발표되는 11월 고용보고서, 청문회 후속 소식, 비트코인 흐름을 확인하시면 좋겠습니다."
   }
  ]
 }
