@@ -1,138 +1,92 @@
 {
- "at": 1796248870339,
- "headline": "엔비디아 악재와 10년물 금리 5% 재돌파로 나스닥이 4일 만에 내리면서 심리 지표가 공포 쪽으로 기운 것으로 보입니다.",
+ "at": 1796308255753,
+ "headline": "엔비디아 CEO 의회 청문회와 11월 고용지표, 12월 연준 금리 인상을 앞둔 경계감 속에 VIX는 20.0으로 올랐고, 공포탐욕지수는 36(공포)으로 소폭 올라 공포 구간을 벗어나지는 못했습니다.",
  "items": [
   {
    "key": "fearGreed",
-   "title": "공포탐욕 32 공포 (전날 35, -3)",
+   "title": "공포탐욕 36 공포 (전날 32, +4)",
    "tone": "neutral",
    "cause": {
-    "text": "젠슨 황 CEO가 엔비디아 AI 칩이 제3국을 거쳐 중국으로 흘러갔다고 인정하면서 수출 통제 강화 우려가 커졌고, 엔비디아(-3.00%)와 반도체지수(-2.59%)가 밀려 나스닥이 0.45% 내린 것이 투자심리를 위축시킨 것으로 보입니다.",
+    "text": "지난주 AI주 급락 뒤 큰 폭으로 반등한 흐름이 이어지며 지수가 32에서 36으로 소폭 올랐지만, 청문회·고용지표·연준 회의를 앞둔 경계감 때문에 여전히 공포 구간에 머문 것으로 보입니다. 다만 오늘 장 마감 뒤 새 속보나 선물 움직임은 검색으로 확인하지 못했습니다.",
     "sources": [
      {
-      "title": "[뉴욕증시] 엔비디아에 발목 잡힌 AI株…3대 지수 혼조 마감",
-      "url": "https://kbthink.com/news-list/view.html?newsId=20261203062905094"
-     },
-     {
-      "title": "[美증시] 엔비디아 급락에 나스닥 조정…제약주 랠리 다우는 상승",
-      "url": "https://www.mediapen.com/news/view/1141956"
-     }
-    ],
-    "stars": 5
-   },
-   "background": [
-    {
-     "text": "미국 10년물 국채금리가 다시 5%를 넘고 연준의 추가 금리 인상 전망이 커지면서 고금리 장기화 부담이 커진 것으로 보입니다(제가 읽은 기사에서는 10년물 약 5.08%만 확인했습니다).",
-     "sources": [
-      {
-       "title": "Wall Street Trades Mixed as Nvidia Drops 3.4% and Treasury Yields Climb - NewsLooks",
-       "url": "https://www.newslooks.com/wall-street-trades-mixed-as-nvidia-drops-3-4-and-treasury-yields-climb/"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "다우는 7거래일 연속 올랐지만 헬스케어(+1.68%)·유틸리티(+1.43%)로 돈이 옮겨가는 순환매 성격이었고 기술 업종은 0.93% 내렸습니다.",
-     "sources": [
-      {
-       "title": "[뉴욕증시] 엔비디아에 발목 잡힌 AI株…3대 지수 혼조 마감",
-       "url": "https://kbthink.com/news-list/view.html?newsId=20261203062905094"
-      }
-     ],
-     "stars": 3
-    },
-    {
-     "text": "미 법무부가 엔비디아는 수사 대상이 아니라고 밝혀 낙폭이 줄었고 VIX는 4.57% 내린 18.38로, 시장 전체의 불안은 제한적이었습니다.",
-     "sources": [
-      {
-       "title": "[뉴욕증시] 엔비디아에 발목 잡힌 AI株…3대 지수 혼조 마감",
-       "url": "https://kbthink.com/news-list/view.html?newsId=20261203062905094"
-      }
-     ],
-     "stars": 2
-    }
-   ],
-   "note": "엔비디아 이슈는 단기 충격 성격이 강하지만 금리 부담은 이어질 수 있습니다. 12월 3일 미 상원 청문회, 고용지표, 연준 12월 회의를 확인하세요."
-  },
-  {
-   "key": "putCall",
-   "title": "풋콜 0.76 (전날 0.80, -0.04)",
-   "tone": "neutral",
-   "cause": {
-    "text": "반도체 약세에도 풋콜이 0.80에서 0.76으로 내린 것은 엔비디아 낙폭이 줄고 VIX가 내리는 등 하락 방어용 풋 수요가 다소 줄었기 때문으로 보이나, 옵션 거래를 직접 다룬 기사는 확인하지 못했습니다.",
-    "sources": [
-     {
-      "title": "[뉴욕증시] 엔비디아에 발목 잡힌 AI株…3대 지수 혼조 마감",
-      "url": "https://kbthink.com/news-list/view.html?newsId=20261203062905094"
-     }
-    ],
-    "stars": 2
-   },
-   "background": [
-    {
-     "text": "장중 최대 4.76%였던 엔비디아 낙폭이 법무부 발표 뒤 3.00%로 줄었습니다.",
-     "sources": [
-      {
-       "title": "[뉴욕증시] 엔비디아에 발목 잡힌 AI株…3대 지수 혼조 마감",
-       "url": "https://kbthink.com/news-list/view.html?newsId=20261203062905094"
-      }
-     ],
-     "stars": 3
-    },
-    {
-     "text": "S&P500은 0.04% 하락에 그치고 다우는 올라 지수 전체로는 급한 패닉 매도 흐름이 아니었습니다.",
-     "sources": [
-      {
-       "title": "[美증시] 엔비디아 급락에 나스닥 조정…제약주 랠리 다우는 상승",
-       "url": "https://www.mediapen.com/news/view/1141956"
-      }
-     ],
-     "stars": 2
-    }
-   ],
-   "note": "풋콜 하락은 단기 헤지 수요 완화로 보이며 한 번의 변화로 추세를 단정하기 어렵습니다. 3일 청문회 결과에 따라 바뀔 수 있습니다."
-  },
-  {
-   "key": "rsi",
-   "title": "QQQ RSI 43.5 (전날 48.8, -5.3)",
-   "tone": "neutral",
-   "cause": {
-    "text": "QQQ RSI가 48.8에서 43.5로 떨어진 것은 나스닥이 3일 연속 오른 뒤 0.45% 내리고 엔비디아 등 반도체주가 크게 밀린 것이 반영된 것으로 보입니다.",
-    "sources": [
-     {
-      "title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink - INBELLA",
-      "url": "https://www.inbella.com/1786137/stock-market-today-nasdaq-breaks-three-day-rally-as-nvidia-shares-sink/"
-     },
-     {
-      "title": "[뉴욕증시] 엔비디아에 발목 잡힌 AI株…3대 지수 혼조 마감",
-      "url": "https://kbthink.com/news-list/view.html?newsId=20261203062905094"
+      "title": "Nvidia CEO's congressional hearing and US jobs data are this week's key investment focal points",
+      "url": "https://biz.heraldcorp.com/article/10952719"
      }
     ],
     "stars": 4
    },
    "background": [
     {
-     "text": "기술 섹터가 -0.93%로 부진했고 필라델피아 반도체지수가 2.59% 하락해 나스닥100 비중이 큰 대형 기술주에 부담이 됐습니다.",
+     "text": "지난주 다우는 5.46%, S&P500은 5.6%, 나스닥은 6.68% 올라 직전 AI주 중심 급락에서 반등했지만, 바닥을 지났는지에 대해서는 시장 의견이 갈린다고 합니다.",
      "sources": [
       {
-       "title": "[뉴욕증시] 엔비디아에 발목 잡힌 AI株…3대 지수 혼조 마감",
-       "url": "https://kbthink.com/news-list/view.html?newsId=20261203062905094"
+       "title": "Nvidia CEO's congressional hearing and US jobs data are this week's key investment focal points",
+       "url": "https://biz.heraldcorp.com/article/10952719"
       }
      ],
      "stars": 3
     },
     {
-     "text": "한 기사에 따르면 엔비디아가 10월 사상 최고 종가보다 약 37% 낮은 수준이라 기술주 약세가 이어진 상태입니다.",
+     "text": "11월 고용보고서는 12월 8~9일 연준 회의 전 마지막 주요 고용 지표이며, 12월 0.25%p 인상은 거의 확실하게 보는 분위기입니다(블룸버그 예상 신규 고용 9만 명).",
      "sources": [
       {
-       "title": "Nvidia Slides 3% on Subpoenas, Health Care Rallies: Stock Market Today - Benzinga",
-       "url": "https://benzinga.com/markets/equities/26/12/63803392/stock-market-today-nvidia-subpoenas-health-care-rally-amgen"
+       "title": "Nvidia CEO's congressional hearing and US jobs data are this week's key investment focal points",
+       "url": "https://biz.heraldcorp.com/article/10952719"
+      }
+     ],
+     "stars": 3
+    },
+    {
+     "text": "앞서 엔비디아 CEO 거취를 둘러싼 보도로 나스닥100 선물이 하락하는 등 AI 대장주 불안이 심리를 흔들었습니다(11월 11일 보도).",
+     "sources": [
+      {
+       "title": "Nasdaq futures drop 0.8% as WSJ says Nvidia board is preparing to oust CEO Huang",
+       "url": "https://investinglive.com/stock-market-update/nasdaq-futures-drop-0-8-as-wsj-says-nvidia-board-is-preparing-to-oust-ceo-huang/"
       }
      ],
      "stars": 2
     }
    ],
-   "note": "엔비디아 이슈에 금리 부담이 겹친 단기 하락이라 이어질지는 확인이 필요합니다. 3일 청문회와 금리 흐름을 지켜보세요."
+   "note": "하루 사이 4포인트 변화라 일회성보다는 이벤트 대기 국면의 흐름으로 보입니다. 젠슨 황 상원 은행위원회 청문회(목요일), 11월 고용보고서(금요일), 12월 8~9일 FOMC를 확인하세요."
+  },
+  {
+   "key": "vix",
+   "title": "VIX 20.0 (전날 18.4, +1.7)",
+   "tone": "neutral",
+   "cause": {
+    "text": "청문회와 고용지표, 연준 금리 인상 결정을 앞두고 헤지 수요가 늘어 VIX가 18.4에서 20.0으로 오른 것으로 보입니다. 다만 기간 구조가 정상(비율 0.989)이라 급박한 패닉 신호는 아닙니다.",
+    "sources": [
+     {
+      "title": "Nvidia CEO's congressional hearing and US jobs data are this week's key investment focal points",
+      "url": "https://biz.heraldcorp.com/article/10952719"
+     }
+    ],
+    "stars": 4
+   },
+   "background": [
+    {
+     "text": "엔비디아의 중국 수출 통제와 국가안보 문제가 청문회에서 추궁될 것으로 예상되며, 결과가 AI 투자 불확실성의 전환점이 될 수 있다는 분석이 있습니다.",
+     "sources": [
+      {
+       "title": "Nvidia CEO's congressional hearing and US jobs data are this week's key investment focal points",
+       "url": "https://biz.heraldcorp.com/article/10952719"
+      }
+     ],
+     "stars": 3
+    },
+    {
+     "text": "고용이 예상보다 강하고 물가도 끈질기면 연준이 더 강경해질 수 있어 주식에 부담이 된다는 해석이 나옵니다.",
+     "sources": [
+      {
+       "title": "Nvidia CEO's congressional hearing and US jobs data are this week's key investment focal points",
+       "url": "https://biz.heraldcorp.com/article/10952719"
+      }
+     ],
+     "stars": 3
+    }
+   ],
+   "note": "청문회와 고용지표 때까지는 변동성이 유지될 수 있고, 결과가 나온 뒤 줄어드는 경우가 많지만 보장은 없습니다. 목요일 청문회, 금요일 고용보고서, 12월 8~9일 FOMC를 보시면 됩니다."
   }
  ]
 }
