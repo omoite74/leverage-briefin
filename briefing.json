@@ -1,167 +1,163 @@
 {
- "at": 1796513955775,
- "headline": "엔비디아의 보고서 제출 지연 우려와 오픈AI 매출 부진 보도, 고용 감소가 겹쳐 나스닥이 2.4% 급락하면서 공포 지표가 한꺼번에 나빠졌습니다.",
+ "at": 1796567463664,
+ "headline": "엔비디아 분기보고서 지연과 오픈AI 매출 부진 보도로 반도체·AI주가 급락하며 나스닥100이 2.6% 내렸고, 공포 지표도 함께 나빠졌습니다.",
  "items": [
   {
    "key": "fearGreed",
    "title": "공포탐욕 40 공포 (전날 47, -7)",
    "tone": "neutral",
    "cause": {
-    "text": "엔비디아(-7.8%)와 오픈AI 관련 악재로 AI 관련주 매도가 번지며 나스닥이 2.37% 내렸고, 이 영향으로 공포탐욕 지수가 47에서 40으로 내려간 것으로 보입니다.",
+    "text": "엔비디아가 분기보고서(10-Q) 제출을 미룬 것이 숨은 문제에 대한 우려로 번지고 반도체·AI주가 크게 떨어지면서, 투자 심리가 공포 쪽으로 기운 것으로 보입니다.",
     "sources": [
      {
-      "title": "뉴욕증시, 엔비디아·오픈AI 악재에 일제히 하락…나스닥 2.37%↓ - 경향신문",
-      "url": "https://www.khan.co.kr/article/202612050736001/"
-     },
-     {
-      "title": "엔비디아·오픈AI 겹악재에 비명…나스닥 2.37% 급락[뉴욕마감]",
-      "url": "https://m.news.nate.com/view/20261205n01903"
+      "title": "fnnews 뉴욕마감 (12/5)",
+      "url": "https://www.fnnews.com/news/202612050631036478"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "Semafor가 엔비디아가 법정 시한까지 분기보고서를 내지 못할 것 같다고 보도했고, 젠슨 황 CEO가 전날 상원 청문회에서 질타를 받은 점도 불안을 키웠습니다.",
+     "text": "12월 4일 엔비디아는 7.81% 하락했고 AMD(-8.01%)·브로드컴(-7.82%) 등 반도체주가 함께 급락해 나스닥100이 2.59% 내렸습니다.",
      "sources": [
       {
-       "title": "뉴욕증시, 엔비디아·오픈AI 악재에 일제히 하락…나스닥 2.37%↓ - 경향신문",
-       "url": "https://www.khan.co.kr/article/202612050736001/"
+       "title": "fnnews 뉴욕마감 (12/5)",
+       "url": "https://www.fnnews.com/news/202612050631036478"
+      }
+     ],
+     "stars": 5
+    },
+    {
+     "text": "월스트리트저널은 오픈AI의 연환산 매출이 약 500억 달러로 두 달 전과 비슷하고 분기 내부 목표보다 20% 가까이 낮다고 보도해 AI 투자 과열 우려를 키웠습니다.",
+     "sources": [
+      {
+       "title": "Nvidia Stock Plunges Nearly 8% on Report of Delayed SEC Filing as OpenAI Revenue Worries Rattle AI Trade",
+       "url": "https://www.ibtimes.com.au/nvidia-shares-fall-expected-sec-filing-delay-1879819"
       }
      ],
      "stars": 4
     },
     {
-     "text": "WSJ는 오픈AI가 4분기 내부 매출 목표를 채우는 데 어려움을 겪는다고 전했고, 오픈AI와 대형 계약을 맺은 오라클도 9.44% 급락했습니다.",
+     "text": "12월 8~9일 연준 회의에서 25bp 금리 인상 가능성이 매우 높게 거론돼(12월 3일 기사 기준 91.5%) 위험자산에 부담이 되고 있습니다.",
      "sources": [
       {
-       "title": "엔비디아·오픈AI 악재에 뉴욕증시 휘청…나스닥 2.37% 급락 : 재경일보",
-       "url": "https://news.jkn.co.kr/post/1146557"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "11월 비농업 고용이 6,000명 줄어 예상(약 9만 명 증가)을 크게 밑돌았고, 비트코인도 5만 달러 아래로 내려가 위험자산 심리가 약해졌습니다.",
-     "sources": [
-      {
-       "title": "Bitcoin, Stocks Fail to Rally Despite US Nonfarm Payrolls Miss",
-       "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes"
+       "title": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike",
+       "url": "https://abc7chicago.com/story/jobs-report-provide-snapshot-hiring-fed-weighs-interest-rate-hike/20113244/"
       }
      ],
      "stars": 3
     }
    ],
-   "note": "AI 악재에서 시작된 쏠림 반응이라 단기 변동이 클 수 있습니다. 엔비디아의 보고서 제출 여부와 12월 8~9일로 보도된 FOMC가 다음 확인 지점입니다. 장 마감 뒤 새 속보는 확인하지 못했습니다."
+   "note": "엔비디아 보고서 제출 여부와 12월 9일 연준 결정에 따라 심리가 다시 흔들릴 수 있습니다. 장 마감 뒤 새 속보는 검색으로 확인하지 못했습니다."
   },
   {
    "key": "putCall",
    "title": "풋콜 0.77 (전날 0.74, +0.03)",
    "tone": "neutral",
    "cause": {
-    "text": "AI 반도체주 급락으로 하락에 대비한 풋옵션 수요가 늘어 풋콜 비율이 0.74에서 0.77로 소폭 올라간 것으로 보입니다.",
+    "text": "반도체·AI주 급락으로 하락에 대비한 풋옵션 수요가 조금 늘어 풋콜이 0.74에서 0.77로 오른 것으로 보입니다. 원인은 공포탐욕과 같고 변화 폭은 작은 편입니다.",
     "sources": [
      {
-      "title": "엔비디아·오픈AI 겹악재에 비명…나스닥 2.37% 급락[뉴욕마감]",
-      "url": "https://m.news.nate.com/view/20261205n01903"
+      "title": "fnnews 뉴욕마감 (12/5)",
+      "url": "https://www.fnnews.com/news/202612050631036478"
      }
     ],
     "stars": 4
    },
    "background": [
     {
-     "text": "필라델피아 반도체지수가 하루에 6.4% 빠질 만큼 충격이 반도체 전반으로 번졌습니다.",
+     "text": "3배 레버리지 반도체 ETF(SOXL)가 19.78% 폭락할 만큼 반도체 쪽 충격이 컸습니다.",
      "sources": [
       {
-       "title": "뉴욕증시, 엔비디아·오픈AI 악재에 일제히 하락…나스닥 2.37%↓ - 경향신문",
-       "url": "https://www.khan.co.kr/article/202612050736001/"
+       "title": "fnnews 뉴욕마감 (12/5)",
+       "url": "https://www.fnnews.com/news/202612050631036478"
       }
      ],
      "stars": 3
-    },
-    {
-     "text": "고용 감소에도 연준이 다음 주 금리를 올릴 것이라는 기대가 이어져 방어 심리가 남아 있다고 보도됐습니다.",
-     "sources": [
-      {
-       "title": "Jobs Shock: Payrolls Fall by 6,000 — but the Fed Hike Stays On as Tech Stocks Tumble",
-       "url": "https://que.com/jobs-shock-payrolls-fall-by-6000-but-the-fed-hike-stays-on-as-tech-stocks-tumble/"
-      }
-     ],
-     "stars": 2
     }
    ],
-   "note": "변화 폭이 작아 공포가 극단까지 간 신호는 아닌 것으로 보입니다. 이번 주 FOMC 결과 전후로 값이 어떻게 달라지는지 보시면 됩니다."
+   "note": "수치 변화가 작아 일회성 쏠림일 수 있습니다. 12월 9일 연준 결정 전후의 옵션 수요를 지켜볼 만합니다."
   },
   {
    "key": "vix",
    "title": "VIX 21.7 (전날 18.5, +3.2)",
    "tone": "neutral",
    "cause": {
-    "text": "나스닥이 하루에 2.4% 빠지고 반도체지수가 6.4% 급락하면서 변동성 보험 수요가 늘어 VIX가 18.5에서 21.7로 뛴 것으로 보입니다.",
+    "text": "엔비디아 쇼크로 나스닥이 급락하자 변동성 지수가 하루 18% 넘게 뛰어 20선 위로 올라선 것으로 보입니다(기사 기준 21.80).",
     "sources": [
      {
-      "title": "Nasdaq Index and S&P500: Nvidia Plunges 7% as AI Concerns Hit Tech Stocks",
-      "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"
+      "title": "fnnews 뉴욕마감 (12/5)",
+      "url": "https://www.fnnews.com/news/202612050631036478"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "S&P500도 1.47% 내렸고, 나스닥은 10월 고점보다 12% 넘게 낮아진 상태입니다.",
+     "text": "VIX가 4거래일 만에 20을 다시 넘었지만 기간 구조는 정상(비율 0.961)이라 공포가 단기 급등 수준에 머문 것으로 읽힙니다.",
      "sources": [
       {
-       "title": "엔비디아·오픈AI 겹악재에 비명…나스닥 2.37% 급락[뉴욕마감]",
-       "url": "https://m.news.nate.com/view/20261205n01903"
+       "title": "fnnews 뉴욕마감 (12/5)",
+       "url": "https://www.fnnews.com/news/202612050631036478"
+      }
+     ],
+     "stars": 4
+    },
+    {
+     "text": "엔비디아는 과거 분기보고서 지연으로 상장 규정 경고를 받은 적이 있어, 이번 지연이 어디까지 번질지 불확실성이 커졌습니다.",
+     "sources": [
+      {
+       "title": "Nvidia Stock Falls 10% On Prospects of New Market Shock",
+       "url": "https://beincrypto.com/nvidia-10-q-filing-delay-shares/"
       }
      ],
      "stars": 3
     },
     {
-     "text": "연말 FOMC를 앞두고 금리 결정과 점도표에 관심이 쏠려 불확실성이 큰 시기입니다.",
+     "text": "트럼프 대통령이 미국에 공장을 짓지 않으면 150~300% 관세를 물릴 수 있다고 경고한 것도 관세 불확실성을 이어가게 합니다.",
      "sources": [],
      "stars": 2
     }
    ],
-   "note": "VIX 기간 구조가 정상(0.961)이라 단기 패닉보다는 공포가 막 커지는 단계로 보입니다. 엔비디아 관련 소식과 FOMC가 변동성을 좌우할 일정입니다."
+   "note": "연준 회의, 엔비디아 보고서, 브로드컴 실적이 이번 주 줄줄이 있어 변동성이 한동안 높을 수 있습니다. 사건 중심의 급등이라 해소되면 가라앉을 수도 있습니다."
   },
   {
    "key": "ma",
    "title": "QQQ $654.41 (전날 대비 -2.6%, 200일선 대비 아래 4.5%)",
    "tone": "fear",
    "cause": {
-    "text": "엔비디아·오라클 등 AI 대형주가 급락하며 나스닥100 대표 ETF인 QQQ가 전날보다 2.6% 내렸고, 200일선 아래로 4.5% 내려간 것으로 보입니다.",
+    "text": "엔비디아 보고서 지연과 오픈AI 매출 부진 보도로 대형 기술주가 약해져 QQQ가 하루 2.6% 내린 것으로 보이며, 200일선보다 4.5% 아래입니다.",
     "sources": [
      {
-      "title": "엔비디아·오픈AI 겹악재에 비명…나스닥 2.37% 급락[뉴욕마감]",
-      "url": "https://m.news.nate.com/view/20261205n01903"
+      "title": "fnnews 뉴욕마감 (12/5)",
+      "url": "https://www.fnnews.com/news/202612050631036478"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "시장에서는 AI에 쏟아부은 투자 비용을 얼마나 빨리 수익으로 회수할지 의심하는 분위기가 이어지고 있습니다.",
+     "text": "마이크로소프트(-3.66%), 알파벳(-2.17%) 등 대형주도 함께 내려 나스닥100 낙폭을 키웠습니다.",
      "sources": [
       {
-       "title": "뉴욕증시, 엔비디아·오픈AI 악재에 일제히 하락…나스닥 2.37%↓ - 경향신문",
-       "url": "https://www.khan.co.kr/article/202612050736001/"
+       "title": "fnnews 뉴욕마감 (12/5)",
+       "url": "https://www.fnnews.com/news/202612050631036478"
       }
      ],
      "stars": 4
     },
     {
-     "text": "나스닥은 10월 고점 대비 12% 넘게 내려 약세 흐름이 이미 이어진 상태였습니다.",
+     "text": "나스닥 종합지수는 이번 주 1.19% 하락했고, 11월에도 AI 매도세로 여러 차례 급락한 흐름이 이어지고 있습니다.",
      "sources": [
       {
-       "title": "엔비디아·오픈AI 악재에 뉴욕증시 휘청…나스닥 2.37% 급락 : 재경일보",
-       "url": "https://news.jkn.co.kr/post/1146557"
+       "title": "엔비디아 랠리 하루 만에 제동…나스닥 1.5%↓ [뉴욕마감]",
+       "url": "https://news.mtn.co.kr/article/2026112507004027984"
       }
      ],
      "stars": 3
     }
    ],
-   "note": "하루 급락이 더해진 것이지만 고점 이후 하락이 길어진 점은 일회성만은 아닙니다. 200일선 회복 여부와 다음 주 FOMC를 확인하세요."
+   "note": "200일선 아래 상태가 이어지는지는 이번 주 종가로 확인해야 합니다. 12월 9일 연준 결정과 엔비디아 보고서 제출이 가까운 일정입니다. 11월 비농업 고용 -6,000명은 기사로 확인하지 못해 근거에서 뺐습니다."
   }
  ]
 }
