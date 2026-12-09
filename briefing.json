@@ -1,34 +1,58 @@
 {
- "at": 1796767240433,
- "headline": "연준 금리 결정을 앞두고 기술주가 반등했지만, 옵션 시장에서는 하락에 대비하는 수요가 조금 늘었습니다(풋콜 0.82).",
+ "at": 1796826646461,
+ "headline": "연준의 올해 마지막 금리 결정(25bp 인상 전망 우세)을 앞두고 나스닥100 선물이 약 1% 밀리면서, 풋콜 비율이 0.82에서 0.84로 소폭 올랐습니다.",
  "items": [
   {
    "key": "putCall",
-   "title": "풋콜 0.82 (전날 0.80, +0.02)",
+   "title": "풋콜 0.84 (전날 0.82, +0.02)",
    "tone": "fear",
    "cause": {
-    "text": "풋콜 비율이 0.80에서 0.82로 소폭 올랐습니다. 연준 금리 결정을 앞두고 일부 투자자가 하락에 대비한 풋옵션을 늘린 영향으로 보이지만, 이번 검색에서는 이 움직임을 직접 설명하는 기사를 찾지 못해 추정입니다.",
-    "sources": [],
-    "stars": 3
+    "text": "풋콜 비율(0.84, +0.02)이 소폭 오른 것은, 연준 금리 결정(한국시간 10일 오전 4시)을 앞두고 나스닥100 선물이 약 1% 내리자 하락에 대비하는 풋옵션 수요가 조금 늘어난 영향으로 보입니다. 다만 풋콜 비율을 직접 설명한 기사는 찾지 못해 추정입니다.",
+    "sources": [
+     {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+     },
+     {
+      "title": "Nasdaq futures -1.01% as chips slide before the Fed",
+      "url": "https://swingfolio.com/daily/us/2026-12-09/morning"
+     }
+    ],
+    "stars": 4
    },
    "background": [
     {
-     "text": "앱이 받은 뉴스 제목에 따르면 전날 나스닥은 기술주 반등으로 0.84% 올랐는데, 주가가 오르는 날에도 이벤트 전에는 보험 성격의 풋옵션 수요가 함께 늘 수 있습니다(기사 본문은 확인하지 못했습니다).",
-     "sources": [],
+     "text": "금리선물 시장은 이번 회의에서 0.25%포인트 인상 가능성을 약 95%로 반영하고 있고, 투자자들은 점도표와 워시 의장 기자회견에 주목하고 있습니다.",
+     "sources": [
+      {
+       "title": "[뉴욕마감]연준 금리 결정 앞두고 기술주 반등…나스닥 0.84% 상승 - 뉴스1",
+       "url": "https://www.news1.kr/world/usa-canada/6380435"
+      }
+     ],
+     "stars": 5
+    },
+    {
+     "text": "전날 정규장에서는 AI 투자 우려로 약했던 기술주에 저가 매수가 들어와 나스닥이 0.84% 올랐지만, 반도체지수는 0.65% 내려 업종별로 엇갈렸습니다.",
+     "sources": [
+      {
+       "title": "[뉴욕마감]연준 금리 결정 앞두고 기술주 반등…나스닥 0.84% 상승 - 뉴스1",
+       "url": "https://www.news1.kr/world/usa-canada/6380435"
+      }
+     ],
      "stars": 3
     },
     {
-     "text": "VIX 기간 구조가 정상(비율 0.957)이라 단기 공포가 급격히 커진 상태는 아니며, 0.02 정도의 변화는 큰 심리 변화라고 보기 어렵습니다.",
-     "sources": [],
-     "stars": 4
-    },
-    {
-     "text": "앱 뉴스 제목에는 무역적자 확대, 달러 강세, 빅테크 급락 뒤 반등 등이 있어 시장이 이벤트를 앞두고 경계하는 분위기로 보이지만, 풋콜과의 직접 연결은 확인하지 못했습니다.",
-     "sources": [],
+     "text": "트럼프 대통령이 금리 인하를 다시 압박하고 있고, 장 마감 후 브로드컴·어도비 실적 발표도 예정돼 있어 불확실성이 겹쳐 있습니다.",
+     "sources": [
+      {
+       "title": "Stock Market Today, Dec. 9: Futures Waver Ahead of Fed's Interest Rate Decision - TipRanks.com",
+       "url": "https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision"
+      }
+     ],
      "stars": 2
     }
    ],
-   "note": "이번 변화는 금리 결정 전 경계심에 따른 일시적 움직임일 가능성이 큽니다. 이번 검색에서는 장 마감 뒤 속보나 나스닥100 선물 동향을 확인하지 못했으니, 연준 결과 발표와 이후 풋콜 비율이 어떻게 달라지는지 직접 확인해 보세요."
+   "note": "결정 발표 전 대기 심리에 따른 일시적 움직임일 가능성이 큽니다(추정). 한국시간 10일 오전 4시 FOMC 결정·점도표·워시 의장 기자회견, 브로드컴·어도비 실적, 이후 CPI 발표를 확인하세요. 다만 이 글을 쓴 시점에는 실제 결정 결과를 확인하지 못했습니다."
   }
  ]
 }
