@@ -1,58 +1,62 @@
 {
- "at": 1796826646461,
- "headline": "연준의 올해 마지막 금리 결정(25bp 인상 전망 우세)을 앞두고 나스닥100 선물이 약 1% 밀리면서, 풋콜 비율이 0.82에서 0.84로 소폭 올랐습니다.",
+ "at": 1796853640858,
+ "headline": "연준의 추가 인상 시사와 엔비디아 공시 지연 우려가 겹쳤지만 증시가 버티면서, 옵션 시장의 풋콜 비율은 0.84로 소폭 올라 방어 수요가 조금 늘었을 뿐 공포는 크지 않은 모습입니다.",
  "items": [
   {
    "key": "putCall",
    "title": "풋콜 0.84 (전날 0.82, +0.02)",
    "tone": "fear",
    "cause": {
-    "text": "풋콜 비율(0.84, +0.02)이 소폭 오른 것은, 연준 금리 결정(한국시간 10일 오전 4시)을 앞두고 나스닥100 선물이 약 1% 내리자 하락에 대비하는 풋옵션 수요가 조금 늘어난 영향으로 보입니다. 다만 풋콜 비율을 직접 설명한 기사는 찾지 못해 추정입니다.",
+    "text": "풋콜 비율이 0.82에서 0.84로 0.02 올랐습니다. 연준이 금리를 0.25%p 올리고 내년 추가 인상까지 시사한 데다 엔비디아의 분기보고서 제출 지연 우려가 겹쳐, 하락에 대비한 풋옵션 수요가 조금 늘어난 것으로 보입니다. 다만 이 비율과 직접 연결한 기사는 찾지 못했고, 0.84는 1보다 낮아 콜옵션 거래가 여전히 더 많다는 뜻입니다.",
     "sources": [
      {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+      "title": "[굿모닝 마켓] 뉴욕증시, 연준 금리인상·워시 매파발언에 하락 (SBS Biz, 이 기사는 9월 인상 당시 내용입니다)",
+      "url": "https://biz.sbs.co.kr/amp/article/20000335150"
      },
      {
-      "title": "Nasdaq futures -1.01% as chips slide before the Fed",
-      "url": "https://swingfolio.com/daily/us/2026-12-09/morning"
+      "title": "AI 관련주 매도세에 3대 지수 일제히 하락…나스닥 2.37%↓[뉴욕마감]",
+      "url": "https://news.mtn.co.kr/article/2026120506532434134"
      }
     ],
     "stars": 4
    },
    "background": [
     {
-     "text": "금리선물 시장은 이번 회의에서 0.25%포인트 인상 가능성을 약 95%로 반영하고 있고, 투자자들은 점도표와 워시 의장 기자회견에 주목하고 있습니다.",
+     "text": "제가 읽은 기사는 지난 9월 인상 때 내용으로, 워시 의장이 금융여건이 충분히 긴축적이지 않다고 말하며 추가 인상 가능성을 열어뒀고 이후 국채금리가 뛰었습니다. 이번 12월 결정과 '내년 두 차례 추가 인상' 보도는 제목으로만 확인했고 본문은 읽지 못했습니다.",
      "sources": [
       {
-       "title": "[뉴욕마감]연준 금리 결정 앞두고 기술주 반등…나스닥 0.84% 상승 - 뉴스1",
-       "url": "https://www.news1.kr/world/usa-canada/6380435"
+       "title": "[굿모닝 마켓] 뉴욕증시, 연준 금리인상·워시 매파발언에 하락",
+       "url": "https://biz.sbs.co.kr/amp/article/20000335150"
       }
      ],
-     "stars": 5
+     "stars": 4
     },
     {
-     "text": "전날 정규장에서는 AI 투자 우려로 약했던 기술주에 저가 매수가 들어와 나스닥이 0.84% 올랐지만, 반도체지수는 0.65% 내려 업종별로 엇갈렸습니다.",
+     "text": "12월 4일 로이터를 인용한 보도에서 엔비디아가 분기보고서(10-Q) 제출 기한을 넘길 것으로 전해졌고, 반도체주가 크게 흔들리면서 나스닥이 약 2.4% 급락했습니다. 이 때문에 투자자들이 하락 대비 수요를 늘렸을 수 있습니다.",
      "sources": [
       {
-       "title": "[뉴욕마감]연준 금리 결정 앞두고 기술주 반등…나스닥 0.84% 상승 - 뉴스1",
-       "url": "https://www.news1.kr/world/usa-canada/6380435"
+       "title": "AI 관련주 매도세에 3대 지수 일제히 하락…나스닥 2.37%↓[뉴욕마감]",
+       "url": "https://news.mtn.co.kr/article/2026120506532434134"
+      },
+      {
+       "title": "법정 제출 마감 시한 못 지켜…이사회, 국가안보·수출통제 규정 위반 독립조사",
+       "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449896"
       }
      ],
      "stars": 3
     },
     {
-     "text": "트럼프 대통령이 금리 인하를 다시 압박하고 있고, 장 마감 후 브로드컴·어도비 실적 발표도 예정돼 있어 불확실성이 겹쳐 있습니다.",
+     "text": "CBOE 일일 통계에서 12월 2일 전체 풋콜 비율은 0.81, 주식만 보면 0.55였습니다. 최근 비율이 대체로 0.8대 초반이라 이번 0.84는 눈에 띄게 높은 수준은 아닙니다.",
      "sources": [
       {
-       "title": "Stock Market Today, Dec. 9: Futures Waver Ahead of Fed's Interest Rate Decision - TipRanks.com",
-       "url": "https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision"
+       "title": "CBOE 일일 옵션 시장 통계 (2026-12-02)",
+       "url": "https://www.cboe.com/markets/us/options/market-statistics/daily/?dt=2026-12-02"
       }
      ],
      "stars": 2
     }
    ],
-   "note": "결정 발표 전 대기 심리에 따른 일시적 움직임일 가능성이 큽니다(추정). 한국시간 10일 오전 4시 FOMC 결정·점도표·워시 의장 기자회견, 브로드컴·어도비 실적, 이후 CPI 발표를 확인하세요. 다만 이 글을 쓴 시점에는 실제 결정 결과를 확인하지 못했습니다."
+   "note": "+0.02 변화는 작아서 일회성 사건이라기보다 연준과 엔비디아 이슈에 대한 경계가 이어지는 정도로 보입니다. 장 마감 뒤 새로 나온 속보나 나스닥100 선물 움직임은 이번 검색에서 확인하지 못했습니다. 앞으로는 엔비디아의 실제 보고서 제출 여부, 연준 인사 발언, 다음 물가·고용 지표를 확인하시면 좋습니다."
   }
  ]
 }
