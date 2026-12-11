@@ -1,114 +1,216 @@
 {
- "at": 1796999444566,
- "headline": "연준의 추가 금리 인상 우려와 AI 데이터센터 자금난이 겹쳐 나스닥이 약 3% 급락했고, 공포탐욕지수는 극단적 공포(25)에 머물렀습니다.",
+ "at": 1797029159884,
+ "headline": "엔스케일 공사 중단 쇼크로 3% 급락했던 나스닥이 반도체 반등과 유가 급락으로 1.09% 올라 공포가 한풀 꺾였지만, 연준 추가 인상 우려는 그대로입니다.",
  "items": [
   {
    "key": "fearGreed",
-   "title": "공포탐욕 25 극단적 공포 (전날 24, +1)",
+   "title": "공포탐욕 24 극단적 공포 (전날 24, +0)",
    "tone": "fear",
    "cause": {
-    "text": "11월 CPI가 전년 대비 3.7%로 나온 데다 연준이 전날 금리를 0.25%포인트 올려, 추가 긴축 우려와 AI 자금난이 함께 터지며 나스닥이 3.03% 급락한 것이 공포를 이어 가게 한 직접 원인으로 보입니다.",
+    "text": "공포탐욕 지수는 전날과 같은 24(극단적 공포)로, 하루 반등만으로는 심리가 돌아서지 못한 것으로 보입니다. 직전 거래일 S&P500이 3% 가까이 빠진 충격이 아직 남아 있습니다.",
     "sources": [
      {
-      "title": "[뉴욕증시 마감] AI 투자 불안·연준 추가 긴축 우려에 급락…나스닥 3.03%↓",
-      "url": "https://www.ajunews.com/view/20261211071702661"
-     },
+      "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+      "url": "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+     }
+    ],
+    "stars": 4
+   },
+   "background": [
+    {
+     "text": "엔비디아가 투자한 엔스케일이 AI 데이터센터 공사를 자금 문제로 중단하면서 AI 투자 자금 조달 우려가 커졌습니다.",
+     "sources": [
+      {
+       "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+       "url": "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+      }
+     ],
+     "stars": 4
+    },
+    {
+     "text": "연준이 9일 기준금리를 0.25%p 올려 4.00~4.25%로 만들고 내년 두 차례 추가 인상을 시사했습니다.",
+     "sources": [
+      {
+       "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+       "url": "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+      }
+     ],
+     "stars": 3
+    },
+    {
+     "text": "다우와 S&P500은 이번 주까지 2주 연속 하락했고 낙폭이 3%를 넘었습니다.",
+     "sources": [
+      {
+       "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+       "url": "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+      }
+     ],
+     "stars": 2
+    }
+   ],
+   "note": "하루 반등으로 바뀐 것은 아직 없어 보이며, 연준 인상 경로와 AI 자금 조달 소식이 계속 변수입니다."
+  },
+  {
+   "key": "putCall",
+   "title": "풋콜 0.87 (전날 0.86, +0.01)",
+   "tone": "fear",
+   "cause": {
+    "text": "풋콜 비율이 0.86에서 0.87로 거의 변하지 않았습니다. 지수는 올랐지만 급락 뒤 하락 대비 수요가 크게 줄지 않은 것으로 보입니다(추정).",
+    "sources": [
      {
-      "title": "Stock indexes tumble 3% amid concerns about inflation and AI - The Washington Post",
-      "url": "https://www.washingtonpost.com/business/2026/12/10/stock-indexes-tumble-3-amid-concerns-about-inflation-ai/"
+      "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+      "url": "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+     }
+    ],
+    "stars": 3
+   },
+   "background": [
+    {
+     "text": "나스닥이 하루 전 3.03% 급락한 뒤 하루 만에 1%대 반등해 방향 확신이 약한 장이었습니다.",
+     "sources": [
+      {
+       "title": "[속보]뉴욕증시 급락…AI 투자·추가 긴축 우려에 나스닥 3.03%↓",
+       "url": "https://m.news.nate.com/view/20261211n03051"
+      }
+     ],
+     "stars": 3
+    },
+    {
+     "text": "11월 CPI 물가상승률이 연 3.7%로 높아 추가 긴축 우려가 이어지고 있습니다.",
+     "sources": [
+      {
+       "title": "뉴욕증시 프리뷰, AI 자금 조달 우려·연준 추가 긴축 전망에 선물 일제히 하락",
+       "url": "https://m.news.nate.com/view/20261211n29062"
+      }
+     ],
+     "stars": 2
+    }
+   ],
+   "note": "변화폭이 작아 일회성 신호로 보기 어렵습니다. 다음 물가 지표와 연준 발언을 지켜볼 만합니다."
+  },
+  {
+   "key": "vix",
+   "title": "VIX 23.3 (전날 26.2, -3.0)",
+   "tone": "neutral",
+   "cause": {
+    "text": "VIX가 26.2에서 23.3으로 내린 것은 반도체 저가 매수로 나스닥이 1.09% 오르고 유가가 급락해 불안이 일부 풀린 영향으로 보입니다.",
+    "sources": [
+     {
+      "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+      "url": "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "엔비디아가 투자한 AI 인프라 기업 엔스케일이 자금 조달 차질로 웨스트버지니아 데이터센터 공사를 멈추겠다고 밝히면서 AI 투자 심리가 얼어붙은 것으로 보입니다.",
+     "text": "이스라엘에서 네타냐후 총리가 물러나는 쪽으로 정치 상황이 바뀌고 미 하원의 이란 군사행동 중단 결의안이 나오면서 이란 갈등 완화 기대가 커져 유가가 크게 내렸습니다.",
      "sources": [
       {
-       "title": "뉴욕증시 3% 안팎 급락…AI 자금난·연준 긴축 우려 동반 폭발",
-       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497032"
-      }
-     ],
-     "stars": 5
-    },
-    {
-     "text": "엔비디아는 약 5.5% 떨어지고 반도체지수는 4%대 하락해, 대표 AI 종목이 낙폭을 키웠습니다.",
-     "sources": [
-      {
-       "title": "AI 자금난·긴축 우려에 뉴욕증시 3% 안팎 급락…반도체지수 4.69%↓[투자360] - 헤럴드경제",
-       "url": "https://biz.heraldcorp.com/article/10966264"
+       "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+       "url": "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
       }
      ],
      "stars": 4
     },
     {
-     "text": "트럼프 대통령이 하락의 책임을 연준에 돌렸다는 보도가 나와 정책 불확실성도 커졌습니다.",
-     "sources": [],
-     "stars": 2
-    }
-   ],
-   "note": "CPI와 금리 인상 반응이 겹친 사건성 하락이라 지속 여부는 아직 불확실합니다. 이후 물가·고용 지표, 연준 발언, AI 기업 자금 조달 소식을 확인하세요. 장 마감 뒤 나스닥100 선물 움직임은 날짜가 확인된 기사를 찾지 못했습니다."
-  },
-  {
-   "key": "putCall",
-   "title": "풋콜 0.85 (전날 0.86, -0.01)",
-   "tone": "fear",
-   "cause": {
-    "text": "풋콜 비율이 0.85로 전날(0.86)과 거의 같았는데, 이는 급락 속에서도 옵션 시장의 방어적 쏠림이 크게 늘지 않았다는 뜻으로 보입니다. 다만 이 수치의 구체적 원인을 설명하는 기사는 찾지 못해 추정입니다.",
-    "sources": [],
-    "stars": 2
-   },
-   "background": [
-    {
-     "text": "하락이 CPI와 금리 인상 뒤 하루에 몰려 나타나 헤지 수요가 한쪽으로만 늘기보다 콜·풋 거래가 함께 늘었을 가능성이 있습니다(기사로 확인되지는 않았습니다).",
-     "sources": [],
-     "stars": 1
-    },
-    {
-     "text": "같은 원인(긴축 우려와 AI 자금난)으로 지수가 3% 안팎 빠졌다는 점은 확인됩니다.",
+     "text": "마이크론, 메타, 아마존이 올라 기술주 반등을 이끌었습니다.",
      "sources": [
       {
-       "title": "[뉴욕마감]AI 자금난·추가 긴축 공포에 급락…다우 3.13%↓ - 뉴스1",
-       "url": "https://www.news1.kr/world/international-economy/6383338"
+       "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+       "url": "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+      }
+     ],
+     "stars": 4
+    },
+    {
+     "text": "전날은 나스닥 3.03% 급락으로 VIX가 높았던 상태였습니다.",
+     "sources": [
+      {
+       "title": "[속보]뉴욕증시 급락…AI 투자·추가 긴축 우려에 나스닥 3.03%↓",
+       "url": "https://m.news.nate.com/view/20261211n03051"
       }
      ],
      "stars": 3
     }
    ],
-   "note": "변화폭(-0.01)이 작아 의미를 크게 두기는 어렵습니다. 다음 거래일에 급락 뒤 반등이 나오는지와 함께 풋콜이 오르는지 확인하세요."
+   "note": "급락 다음 날의 되돌림 성격이 강해 일회성일 수 있습니다. 엔비디아가 정규장 뒤 시간외에서 1.2% 정도 내리는 등 불안 요인이 남아 있습니다."
   },
   {
    "key": "rsi",
-   "title": "QQQ RSI 57.6 (전날 46.9, +10.7)",
+   "title": "QQQ RSI 59.3 (전날 46.9, +12.4)",
    "tone": "neutral",
    "cause": {
-    "text": "QQQ RSI가 46.9에서 57.6으로 크게 오른 것은 나스닥이 3% 급락한 어제 흐름과 맞지 않아 보입니다. 앱 값을 그대로 적지만, 계산 시점 차이일 가능성이 있고 기사로 원인을 확인하지 못했습니다.",
-    "sources": [],
-    "stars": 2
+    "text": "QQQ RSI가 46.9에서 59.3으로 크게 오른 것은 급락 뒤 반도체와 대형 기술주가 강하게 반등한 결과로 보입니다.",
+    "sources": [
+     {
+      "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+      "url": "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+     }
+    ],
+    "stars": 4
    },
    "background": [
     {
-     "text": "어제 하락은 나스닥 3.03%, 나스닥100 3%대 하락으로 보도돼 단기 과열이 아니라 급락 국면이었습니다.",
+     "text": "마이크론 등 반도체주 저가 매수가 들어왔습니다.",
      "sources": [
       {
-       "title": "[뉴욕증시 마감] AI 투자 불안·연준 추가 긴축 우려에 급락…나스닥 3.03%↓",
-       "url": "https://www.ajunews.com/view/20261211071702661"
+       "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+       "url": "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
       }
      ],
      "stars": 3
     },
     {
-     "text": "하락 직전 며칠간 AI 종목 반등이 있었다는 보도가 있어, 그 반등이 RSI를 끌어올렸을 수 있습니다.",
+     "text": "그래도 나스닥은 주간으로는 2% 넘게 내려 약세 흐름 안의 반등입니다.",
      "sources": [
       {
-       "title": "Nasdaq Futures Plunge as AI Rebound Falters After Jensen Huang's Testimony",
-       "url": "https://www.webull.com/news/16023845844247552"
+       "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+       "url": "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
       }
      ],
      "stars": 2
     }
    ],
-   "note": "RSI는 과거 가격을 평균한 값이라 급락이 다음 값에 늦게 반영될 수 있습니다. 다음 거래일 RSI가 내려오는지 확인하세요."
+   "note": "하루 반등이 만든 수치라 지속 여부는 불확실합니다. 엔비디아 시간외 흐름과 다음 주 시장 반응을 확인하세요."
+  },
+  {
+   "key": "ma",
+   "title": "QQQ $640.57 (전날 대비 +1.3%, 200일선 대비 아래 6.6%)",
+   "tone": "greed",
+   "cause": {
+    "text": "QQQ가 $640.57로 1.3% 오른 것은 기술주 반등 때문으로 보이며, 여전히 200일선보다 6.6% 아래입니다.",
+    "sources": [
+     {
+      "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+      "url": "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+     }
+    ],
+    "stars": 4
+   },
+   "background": [
+    {
+     "text": "엔비디아가 정규장에서 약 5% 내려 올해 두 번째로 낮은 종가를 기록할 만큼 대형주 부담이 컸습니다.",
+     "sources": [
+      {
+       "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+       "url": "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+      }
+     ],
+     "stars": 3
+    },
+    {
+     "text": "시카고 연은 총재가 서비스 물가 등 인플레이션 진전이 멈췄다고 말해 금리 부담이 이어지고 있습니다.",
+     "sources": [
+      {
+       "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+       "url": "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+      }
+     ],
+     "stars": 3
+    }
+   ],
+   "note": "200일선 아래라는 위치는 하루 반등으로 달라지지 않았습니다. 연준 발언과 AI 자금 조달 관련 뉴스를 확인할 일입니다."
   }
  ]
 }
