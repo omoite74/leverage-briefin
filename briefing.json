@@ -1,215 +1,195 @@
 {
- "at": 1797085866083,
- "headline": "전날 급락 뒤 반도체 중심 반발 매수와 유가 급락으로 나스닥이 1.1% 올라 VIX는 내렸지만, 투자 심리(공포탐욕 24)는 아직 극단적 공포에 머물러 있습니다.",
+ "at": 1797112853347,
+ "headline": "연준 금리 인상과 AI 자금난 우려로 급락했던 증시가 유가 급락과 반도체 반발 매수로 반등하면서 VIX가 26.2에서 23.3으로 내려왔지만, 공포탐욕은 여전히 극단적 공포(24)입니다.",
  "items": [
   {
    "key": "fearGreed",
    "title": "공포탐욕 24 극단적 공포 (전날 24, +0)",
    "tone": "fear",
    "cause": {
-    "text": "하루 반등만으로는 심리가 풀리지 않아 극단적 공포 24가 그대로인 것으로 보입니다. 전날 급락의 충격과 AI 데이터센터 자금 조달 우려가 아직 남아 있습니다.",
+    "text": "공포탐욕 지수는 전날과 같은 24로, 하루 반등에도 불구하고 극단적 공포 구간에 그대로 머물러 있습니다. 이번 주 연준 금리 인상과 AI 자금난으로 커진 불안이 아직 다 풀리지 않았기 때문으로 보입니다.",
     "sources": [
      {
-      "title": "뉴욕증시 유가 급락 속 혼조 마감…기술주 반등에 나스닥 1%대 상승",
-      "url": "https://www.sidae.com/article/2026121207493160867"
+      "title": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
      }
     ],
     "stars": 4
    },
    "background": [
     {
-     "text": "엔비디아가 신용 보증을 해 주는 논의가 길어지면서 엔스케일이 앤트로픽용 웨스트버지니아 데이터센터 공사를 멈췄고, 이 소식이 AI 인프라주 하락으로 이어졌습니다.",
+     "text": "다우 -3.5%, S&P500 -3.2%, 나스닥 -2.5%로 11월 20일 이후 가장 나쁜 한 주를 보냈습니다.",
      "sources": [
       {
-       "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites (TechCrunch)",
-       "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+       "title": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
       }
      ],
      "stars": 4
     },
     {
-     "text": "연준은 12월 9일 기준금리를 0.25%포인트 올려 4.00~4.25%로 정했고, 중앙값 기준 2027년 두 차례 추가 인상이 전망됐다고 보도됐습니다.",
+     "text": "엔비디아가 한때 11월 20일 저점 아래로 내려가 지난 10월 최고가의 거의 절반 수준까지 떨어진 점도 심리를 눌렀습니다.",
      "sources": [
       {
-       "title": "US Fed raises interest rates despite extraordinary Trump pressure (Korea Times)",
-       "url": "https://koreatimes.co.kr/world/20261210/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure"
-      }
-     ],
-     "stars": 3
-    },
-    {
-     "text": "코어위브(-7.24%)와 네비우스(-6.58%)는 11일에도 자금 조달 우려로 계속 내렸습니다.",
-     "sources": [
-      {
-       "title": "뉴욕증시 혼조 마감…나스닥 1.1% 상승, 유가 급락에 기술주 반발매수",
-       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497509"
+       "title": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
       }
      ],
      "stars": 3
     }
    ],
-   "note": "지수가 하루 올랐어도 심리 지표는 천천히 움직이는 편이라, 반등이 이어지는지 다음 주 흐름을 지켜볼 필요가 있습니다. 장 마감 뒤 새 속보와 나스닥100 선물 움직임은 검색으로 확인하지 못했습니다."
+   "note": "이틀 연속 같은 값이라 반등이 심리까지 바꾸지는 못했다는 뜻입니다. 다음 주 시장이 안정되는지 지켜볼 필요가 있습니다."
   },
   {
    "key": "putCall",
    "title": "풋콜 0.87 (전날 0.86, +0.01)",
    "tone": "fear",
    "cause": {
-    "text": "풋콜 0.87은 전날 0.86과 거의 같아, 주가가 올랐어도 하락 대비 수요가 크게 줄지 않은 것으로 보입니다. 이를 직접 설명하는 기사는 찾지 못했습니다.",
+    "text": "풋콜 비율은 0.86에서 0.87로 거의 변하지 않았습니다. 지수는 반등했지만 하락에 대비한 옵션 수요가 크게 줄지는 않은 것으로 보입니다.",
     "sources": [],
     "stars": 2
    },
    "background": [
     {
-     "text": "AI 인프라 자금 조달 우려가 남아 있어 투자자들이 방어용 옵션을 쉽게 거두지 않은 것으로 추정됩니다.",
+     "text": "연준 관계자들이 추가 인상 가능성을 언급해 금리 부담이 이어지고 있습니다.",
      "sources": [
       {
-       "title": "뉴욕증시 혼조 마감…나스닥 1.1% 상승, 유가 급락에 기술주 반발매수",
-       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497509"
+       "title": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
       }
      ],
-     "stars": 2
-    },
-    {
-     "text": "연준의 금리 인상 뒤 추가 인상 전망이 나와 불확실성이 이어지고 있습니다.",
-     "sources": [
-      {
-       "title": "US Fed raises interest rates despite extraordinary Trump pressure (Korea Times)",
-       "url": "https://koreatimes.co.kr/world/20261210/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure"
-      }
-     ],
-     "stars": 2
+     "stars": 3
     }
    ],
-   "note": "변화폭이 0.01로 작아 의미 있는 신호라고 보기는 어렵습니다. 다음 거래일 풋콜이 어느 쪽으로 움직이는지 보시면 됩니다."
+   "note": "변동폭이 작아 별다른 신호로 보기는 어렵습니다. 반등이 이어지는지에 따라 달라질 것입니다."
   },
   {
    "key": "vix",
    "title": "VIX 23.3 (전날 26.2, -3.0)",
    "tone": "neutral",
    "cause": {
-    "text": "전날 급락 뒤 반도체 중심 반발 매수가 들어오고 국제유가가 약 4개월 만의 최저로 떨어져 인플레이션 걱정이 줄면서 VIX가 26.2에서 23.3으로 내린 것으로 보입니다.",
+    "text": "VIX가 26.2에서 23.3으로 내려온 것은 국제유가가 4개월 만의 최저로 떨어지고 반도체주가 반등하면서 급락 뒤 불안이 가라앉았기 때문으로 보입니다.",
     "sources": [
      {
-      "title": "뉴욕증시 유가 급락 속 혼조 마감…기술주 반등에 나스닥 1%대 상승",
-      "url": "https://www.sidae.com/article/2026121207493160867"
+      "title": "뉴욕증시, 기술주 반발 매수ㆍ유가급락에 혼조 마감... 나스닥 1.1%↑",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890478"
      },
      {
-      "title": "뉴욕증시 혼조 마감…나스닥 1.1% 상승, 유가 급락에 기술주 반발매수",
-      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497509"
+      "title": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "브렌트유는 약 6%, WTI는 5.75% 하락했고, 이란과의 긴장 완화 기대가 배경으로 풀이됩니다.",
+     "text": "WTI가 약 6% 떨어진 77달러 안팎이 되어 인플레이션과 연준 긴축 걱정이 일부 줄었습니다.",
      "sources": [
       {
-       "title": "뉴욕증시 혼조 마감…나스닥 1.1% 상승, 유가 급락에 기술주 반발매수",
-       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497509"
+       "title": "뉴욕증시, 기술주 반발 매수ㆍ유가급락에 혼조 마감... 나스닥 1.1%↑",
+       "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890478"
       }
      ],
      "stars": 4
     },
     {
-     "text": "미국 하원이 의회 승인 없는 대이란 군사 행동을 제한하는 결의안을 통과시켰다고 보도됐습니다.",
+     "text": "전날 VIX를 26 위로 끌어올린 것은 연준 금리 인상과 AI 데이터센터 자금난 우려였습니다.",
      "sources": [
       {
-       "title": "뉴욕증시 혼조 마감…나스닥 1.1% 상승, 유가 급락에 기술주 반발매수",
-       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497509"
+       "title": "S&P 500 falls 2.9% as AI financing fears and a Fed rate hike hit stocks",
+       "url": "https://primexbt.com/news/sp-500-falls-2-9-as-ai-financing-fears-and-a-fed-rate-hike-hit-stocks/"
       }
      ],
-     "stars": 3
+     "stars": 4
     },
     {
-     "text": "10년물 국채 수익률이 4.882%로 0.046%포인트 내려 금리 부담도 조금 줄었습니다.",
+     "text": "장 마감 뒤 QQQ는 시간외에서 642.40달러로 소폭 올랐다는 자료가 있으나, 선물이나 속보는 확인하지 못했습니다.",
      "sources": [
       {
-       "title": "뉴욕증시 유가 급락 속 혼조 마감…기술주 반등에 나스닥 1%대 상승",
-       "url": "https://www.sidae.com/article/2026121207493160867"
+       "title": "NASDAQ-100 After Hours – stockmarketwatch",
+       "url": "https://stockmarketwatch.com/indices/nasdaq100/afterhours"
       }
      ],
-     "stars": 3
+     "stars": 2
     }
    ],
-   "note": "공포가 꺾인 첫날이라 일회성 되돌림일 수도 있고, 유가와 이란 관련 소식에 따라 다시 흔들릴 수 있습니다. 앞으로 유가 흐름과 12월 CPI 발표를 확인하시면 됩니다."
+   "note": "하루 안정이라 일회성 반등일 수 있습니다. 연준의 1월 추가 인상 가능성과 AI 자금 조달 소식을 확인해야 합니다."
   },
   {
    "key": "rsi",
    "title": "QQQ RSI 59.3 (전날 46.9, +12.4)",
    "tone": "neutral",
    "cause": {
-    "text": "나스닥이 1.1% 오르고 필라델피아 반도체지수가 4.24% 뛴 반등으로 QQQ RSI가 46.9에서 59.3으로 크게 올라간 것으로 보입니다.",
+    "text": "QQQ RSI가 46.9에서 59.3으로 크게 오른 것은 전날 급락 뒤 반도체와 대형 기술주가 강하게 반등했기 때문으로 보입니다.",
     "sources": [
      {
-      "title": "뉴욕증시 유가 급락 속 혼조 마감…기술주 반등에 나스닥 1%대 상승",
-      "url": "https://www.sidae.com/article/2026121207493160867"
+      "title": "뉴욕증시, 기술주 반발 매수ㆍ유가급락에 혼조 마감... 나스닥 1.1%↑",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890478"
      }
     ],
     "stars": 4
    },
    "background": [
     {
-     "text": "마이크론 6.62%, AMD 3.15%, 엔비디아 1.45% 상승 등 반도체 대형주가 반등을 이끌었습니다.",
+     "text": "필라델피아 반도체지수가 4.24%, 마이크론이 6.62%, 메타가 5.85% 올랐습니다.",
      "sources": [
       {
-       "title": "뉴욕증시 유가 급락 속 혼조 마감…기술주 반등에 나스닥 1%대 상승",
-       "url": "https://www.sidae.com/article/2026121207493160867"
+       "title": "뉴욕증시, 기술주 반발 매수ㆍ유가급락에 혼조 마감... 나스닥 1.1%↑",
+       "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890478"
       }
      ],
      "stars": 4
     },
     {
-     "text": "RSI는 최근 가격 변화로 계산하는 값이라 하루 큰 반등에도 숫자가 크게 뛸 수 있습니다. 이는 일반적인 계산 방식에 따른 설명입니다.",
-     "sources": [],
-     "stars": 2
+     "text": "반면 코어위브와 네비우스 같은 네오클라우드 기업은 자금 조달 우려로 하락해 반등이 고르지 않았습니다.",
+     "sources": [
+      {
+       "title": "뉴욕증시, 기술주 반발 매수ㆍ유가급락에 혼조 마감... 나스닥 1.1%↑",
+       "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890478"
+      }
+     ],
+     "stars": 3
     }
    ],
-   "note": "RSI 상승은 반등 폭이 컸다는 뜻이지 추세가 바뀌었다는 뜻은 아닙니다. 다음 며칠 동안 반등이 이어지는지 확인하시면 됩니다."
+   "note": "하루 사이 12포인트 넘게 오른 것은 급락 뒤 반발 성격이 강합니다. 다음 주 반등 지속 여부를 봐야 합니다."
   },
   {
    "key": "ma",
    "title": "QQQ $640.57 (전날 대비 +1.3%, 200일선 대비 아래 6.6%)",
    "tone": "greed",
    "cause": {
-    "text": "반도체주 중심의 기술주 반발 매수로 QQQ가 1.3% 올라 $640.57이 됐지만, 200일선보다는 여전히 6.6% 아래인 것으로 보입니다.",
+    "text": "QQQ가 640.57달러로 1.3% 오른 것은 반도체 중심 반발 매수와 유가 급락에 따른 인플레이션 부담 완화 때문으로 보입니다. 그래도 200일선보다 6.6% 아래입니다.",
     "sources": [
      {
-      "title": "뉴욕증시, 유가급락 속 기술주 반발매수 유입…나스닥 1.1%↑(종합)",
-      "url": "https://www.koreatimes.com/article/11635056"
+      "title": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
      }
     ],
     "stars": 4
    },
    "background": [
     {
-     "text": "전날 엔스케일 공사 중단 소식으로 AI 인프라주가 급락했던 터라 반등 폭이 컸던 면이 있습니다.",
+     "text": "나스닥종합지수는 1.09% 올랐지만 한 주 기준으로는 2.48% 하락했습니다.",
      "sources": [
       {
-       "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites (TechCrunch)",
-       "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+       "title": "뉴욕증시, 기술주 반발 매수ㆍ유가급락에 혼조 마감... 나스닥 1.1%↑",
+       "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890478"
       }
      ],
      "stars": 3
     },
     {
-     "text": "엔스케일은 자금 조달이 2027년 1분기에 이뤄질 것으로 보고 있어, AI 투자 자금 문제는 한동안 남을 수 있습니다.",
+     "text": "월러 이사는 연준이 내년에 두세 차례 더 올릴 신호를 줬다고 말해 금리 부담이 남아 있습니다.",
      "sources": [
       {
-       "title": "Nscale pauses work on Anthropic data center in West Virginia, expects financing in Q1 2027",
-       "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
+       "title": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
       }
      ],
      "stars": 3
-    },
-    {
-     "text": "기사 제목에 나온 미 무역대표의 한국 관련 발언과 데이비드 색스의 무역전쟁 전망은 본문을 확인하지 못해 영향을 판단하지 않았습니다.",
-     "sources": [],
-     "stars": 1
     }
    ],
-   "note": "200일선 회복까지는 아직 거리가 있어 이번 반등은 아직 추세 전환으로 보기 어렵습니다. 장 마감 뒤 소식과 선물 움직임은 확인하지 못했으니 월요일 개장 흐름을 보시면 됩니다."
+   "note": "하루 반등으로 200일선 아래 상태가 바뀌지는 않았습니다. 1월 연준 회의와 AI 기업 자금 조달 소식을 확인해야 합니다."
   }
  ]
 }
