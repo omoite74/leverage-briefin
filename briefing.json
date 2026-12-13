@@ -1,175 +1,166 @@
 {
- "at": 1797172262318,
- "headline": "연준 금리 인상과 AI 투자 불안으로 목요일 급락했던 시장이 금요일 유가 하락과 반도체 반등으로 한숨 돌리며 VIX가 26.2에서 23.3으로 내려왔습니다.",
+ "at": 1797199261014,
+ "headline": "연준 금리 인상과 AI주 급락으로 한 주 내내 눌렸던 시장이 금요일 유가 급락과 반도체 반등으로 숨을 돌리며 VIX는 내렸지만, 공포탐욕은 여전히 극단적 공포 구간입니다.",
  "items": [
   {
    "key": "fearGreed",
    "title": "공포탐욕 24 극단적 공포 (전날 24, +0)",
    "tone": "fear",
    "cause": {
-    "text": "공포탐욕지수가 24로 전날과 같은 극단적 공포인 것은, 금요일 반등이 있었어도 한 주 전체는 나스닥 -2.5%, S&P 500 -3.2%로 마감해 주간 낙폭이 컸기 때문으로 보입니다.",
+    "text": "지난주 연준 금리 인상과 AI 관련주 급락으로 주간 낙폭이 컸던 영향이 아직 남아 있어, 금요일 반등에도 지수가 24 그대로 극단적 공포에 머문 것으로 보입니다.",
     "sources": [
      {
-      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
-     }
-    ],
-    "stars": 4
-   },
-   "background": [
-    {
-     "text": "수요일 연준이 금리를 0.25%p 올렸고, 이후 연준 인사들이 내년 추가 인상 가능성을 언급해 긴축 부담이 이어지고 있습니다.",
-     "sources": [
-      {
-       "title": "Stock Futures Tumbled Wednesday Night After the Fed's Rate Hike",
-       "url": "https://247wallst.com/investing/2026/12/10/stock-futures-tumbled-wednesday-night-after-the-feds-rate-hike/"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "목요일 반도체 지수가 4.7% 급락한 것은 AI 데이터센터 투자와 관련된 부채 우려가 다시 커졌기 때문으로 보도됐습니다.",
-     "sources": [
-      {
-       "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
-      }
-     ],
-     "stars": 3
-    }
-   ],
-   "note": "하루 반등만으로 심리가 바뀌지는 않았습니다. 다음 주 화요일 PPI, 수요일 소매판매 발표가 심리 변화의 확인 지점입니다."
-  },
-  {
-   "key": "putCall",
-   "title": "풋콜 0.87 (전날 0.86, +0.01)",
-   "tone": "fear",
-   "cause": {
-    "text": "풋콜 비율이 0.87로 거의 그대로인 것은 하락 대비 수요가 남아 있는 가운데 급락 직후의 경계가 이어진 것으로 보이나, 이 수치를 직접 설명한 기사는 찾지 못했습니다.",
-    "sources": [],
-    "stars": 2
-   },
-   "background": [
-    {
-     "text": "연준이 내년에도 추가 인상을 시사해 투자자들이 방어적 포지션을 쉽게 거두지 못하는 것으로 추정됩니다.",
-     "sources": [
-      {
-       "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
-      }
-     ],
-     "stars": 2
-    }
-   ],
-   "note": "변화폭이 0.01로 작아 의미를 크게 두기 어렵습니다. 12월 18일 옵션 만기일 전후로 수치가 흔들릴 수 있습니다."
-  },
-  {
-   "key": "vix",
-   "title": "VIX 23.3 (전날 26.2, -3.0)",
-   "tone": "neutral",
-   "cause": {
-    "text": "VIX가 26.2에서 23.3으로 내려온 것은 금요일 반도체 지수가 4.2% 반등하고 유가가 급락하면서 목요일의 급락 충격이 일부 가라앉았기 때문으로 보입니다.",
-    "sources": [
-     {
-      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
-     },
-     {
-      "title": "The Weekly Debrief: The Fed raised rates and the S&P 500 moved 1 point. On CPI day it fell 211.",
-      "url": "https://thetadesk.substack.com/p/the-weekly-debrief-the-fed-raised"
+      "title": "[뉴욕증시 주간전망] '산타랠리' 대신 공포 덮치나…마이크론·러트닉 청문회 촉각",
+      "url": "https://www.g-enews.com/article/World/2026/12/202612140641002377e250e8e188_1"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "목요일에는 단기 변동성이 장기보다 높은 역전 상태(VIX9D 28.3, VIX 26.2)였다가 금요일에 정상 구조로 돌아왔습니다.",
+     "text": "연준이 12월 9일 기준금리를 0.25%포인트 올려 4.00~4.25%로 조정했고, 점도표로 매파적 기조를 재확인했습니다.",
      "sources": [
       {
-       "title": "The Weekly Debrief: The Fed raised rates and the S&P 500 moved 1 point. On CPI day it fell 211.",
-       "url": "https://thetadesk.substack.com/p/the-weekly-debrief-the-fed-raised"
+       "title": "[뉴욕증시 주간전망] 연준 금리 인상 후폭풍…오라클·마이크론 실적 주목",
+       "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97425"
       }
      ],
-     "stars": 5
+     "stars": 4
     },
     {
-     "text": "브렌트유가 6% 내린 것은 미국 하원의 이란 전쟁 제한 표결과 네타냐후 총리 퇴진으로 지정학 위험이 일부 줄었기 때문으로 보도됐습니다.",
+     "text": "엔비디아 투자 데이터센터 업체가 앤스로픽 관련 데이터센터 규모를 줄였다는 소식에 AI 관련주가 크게 팔려, 지난주 주요 지수가 3% 안팎 떨어졌습니다.",
      "sources": [
       {
-       "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+       "title": "[뉴욕증시 주간전망] '산타랠리' 대신 공포 덮치나…마이크론·러트닉 청문회 촉각",
+       "url": "https://www.g-enews.com/article/World/2026/12/202612140641002377e250e8e188_1"
       }
      ],
      "stars": 4
     }
    ],
-   "note": "공포가 꺾였지만 금요일 장 후반 연준 발언으로 상승폭이 줄었던 만큼 일회성 안도일 수 있습니다. 월요일 오라클 실적, 목요일 마이크론 실적, 12월 18일 옵션 만기를 확인하세요."
+   "note": "하루 반등으로 심리가 바로 풀리지는 않았고, 이번 주 PPI(15일)·소매판매(16일)·마이크론 실적과 러트닉 청문회(17일)를 보며 달라질 수 있습니다. 장 마감 뒤 새로 확인된 속보는 찾지 못했습니다."
   },
   {
-   "key": "rsi",
-   "title": "QQQ RSI 59.3 (전날 46.9, +12.4)",
-   "tone": "neutral",
+   "key": "putCall",
+   "title": "풋콜 0.87 (전날 0.86, +0.01)",
+   "tone": "fear",
    "cause": {
-    "text": "QQQ RSI가 46.9에서 59.3으로 크게 오른 것은 최근 낙폭 뒤 반등 폭이 컸던 영향으로 보이나, 이 수치 자체를 다룬 기사는 찾지 못했습니다.",
+    "text": "풋콜 비율이 0.86에서 0.87로 거의 그대로여서, 하락에 대비한 옵션 수요가 크게 줄지 않았던 것으로 보입니다.",
     "sources": [
      {
-      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+      "title": "[뉴욕증시 주간전망] 연준 금리 인상 후폭풍…오라클·마이크론 실적 주목",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97425"
      }
     ],
     "stars": 3
    },
    "background": [
     {
-     "text": "나스닥100은 목요일 3.25% 급락했다가 금요일 반등했고, 반도체주 반등이 기술주 상승을 이끌었습니다.",
+     "text": "연준의 추가 긴축 가능성과 메모리 사이클 정점론 등 이번 주 불확실성이 남아 있어 투자자들이 보호용 옵션을 유지한 것으로 추정되지만, 옵션 거래를 직접 다룬 기사는 확인하지 못했습니다.",
      "sources": [
       {
-       "title": "The Weekly Debrief: The Fed raised rates and the S&P 500 moved 1 point. On CPI day it fell 211.",
-       "url": "https://thetadesk.substack.com/p/the-weekly-debrief-the-fed-raised"
+       "title": "[뉴욕증시 주간전망] '산타랠리' 대신 공포 덮치나…마이크론·러트닉 청문회 촉각",
+       "url": "https://www.g-enews.com/article/World/2026/12/202612140641002377e250e8e188_1"
+      }
+     ],
+     "stars": 2
+    }
+   ],
+   "note": "변화폭이 작아 의미를 크게 두기는 어렵습니다. 오라클 실적(14일), PPI(15일), 마이크론 실적(17일) 전후로 달라지는지 보시면 됩니다."
+  },
+  {
+   "key": "vix",
+   "title": "VIX 23.3 (전날 26.2, -3.0)",
+   "tone": "neutral",
+   "cause": {
+    "text": "금요일 국제유가가 급락해 인플레이션 부담과 미국 국채금리가 내려가면서 기술주가 반등했고, 이에 VIX가 26.2에서 23.3으로 내린 것으로 보입니다.",
+    "sources": [
+     {
+      "title": "[뉴욕증시 주간전망] 연준 금리 인상 후폭풍…오라클·마이크론 실적 주목",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97425"
+     }
+    ],
+    "stars": 5
+   },
+   "background": [
+    {
+     "text": "브렌트유가 장중 약 6% 떨어졌고, 나스닥은 1.09% 올라 23,587.96에 마감했습니다.",
+     "sources": [
+      {
+       "title": "[뉴욕증시 주간전망] 연준 금리 인상 후폭풍…오라클·마이크론 실적 주목",
+       "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97425"
+      }
+     ],
+     "stars": 4
+    },
+    {
+     "text": "다만 한 주 전체로는 S&P500이 3.2%, 나스닥이 2.5% 내려, VIX가 내렸어도 낙폭을 다 되돌린 것은 아닙니다.",
+     "sources": [
+      {
+       "title": "[뉴욕증시 주간전망] 연준 금리 인상 후폭풍…오라클·마이크론 실적 주목",
+       "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97425"
       }
      ],
      "stars": 3
     }
    ],
-   "note": "RSI는 가격 흐름을 계산한 값이라 반등이 꺾이면 빠르게 되돌 수 있습니다. 다음 주 PPI와 마이크론 실적 반응을 지켜볼 만합니다."
+   "note": "유가 하락에 따른 반응이라 일회성일 수 있습니다. 월요일 G20 트럼프-시진핑 회동 관련 보도(제목만 확인)와 이번 주 PPI·마이크론 실적이 다음 확인 지점입니다."
   },
   {
-   "key": "ma",
-   "title": "QQQ $640.57 (전날 대비 +1.3%, 200일선 대비 아래 6.6%)",
-   "tone": "greed",
+   "key": "rsi",
+   "title": "QQQ RSI 59.3 (전날 46.9, +12.4)",
+   "tone": "neutral",
    "cause": {
-    "text": "QQQ가 $640.57로 1.3% 오른 것은 금요일 반도체 반등과 유가 하락에 따른 위험선호 회복 덕분으로 보입니다.",
+    "text": "금요일 QQQ가 하루 +1.3% 오르며 RSI가 46.9에서 59.3으로 크게 뛴 것으로 보입니다. 앞선 하락 구간이 RSI 계산에서 빠지는 효과도 있었을 수 있습니다.",
     "sources": [
      {
-      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+      "title": "[뉴욕증시 주간전망] 연준 금리 인상 후폭풍…오라클·마이크론 실적 주목",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97425"
      }
     ],
     "stars": 4
    },
    "background": [
     {
-     "text": "QQQ는 연준 결정일 종가 $653.69에서 이번 주 하락해 200일선 아래 6.6% 구간에 머물러 있습니다.",
+     "text": "반도체·AI 관련주 반등이 나스닥 상승을 이끌었다는 보도가 있었지만, 반도체만의 별도 호재는 기사에서 확인하지 못했습니다.",
      "sources": [
       {
-       "title": "Stock Futures Tumbled Wednesday Night After the Fed's Rate Hike",
-       "url": "https://247wallst.com/investing/2026/12/10/stock-futures-tumbled-wednesday-night-after-the-feds-rate-hike/"
-      }
-     ],
-     "stars": 3
-    },
-    {
-     "text": "연준 인사들이 내년 2~3회 추가 인상을 언급해 금리 부담이 주가 회복을 누르는 요인으로 꼽힙니다.",
-     "sources": [
-      {
-       "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+       "title": "[뉴욕증시 주간전망] 연준 금리 인상 후폭풍…오라클·마이크론 실적 주목",
+       "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97425"
       }
      ],
      "stars": 3
     }
    ],
-   "note": "200일선 아래라는 위치는 그대로여서 하루 반등을 추세 전환으로 보기는 이릅니다. 월요일 오라클 실적과 수요일 소매판매가 다음 확인 지점입니다."
+   "note": "RSI 59.3은 과열권이 아니라 중립 위쪽이며, 하루 반등으로 오른 값이라 지속 여부는 불확실합니다. 마이크론 실적(17일)이 반도체 흐름의 시험대입니다."
+  },
+  {
+   "key": "ma",
+   "title": "QQQ $640.57 (전날 대비 +1.3%, 200일선 대비 아래 6.6%)",
+   "tone": "greed",
+   "cause": {
+    "text": "QQQ가 하루 +1.3% 올라 $640.57이 됐지만, 한 주 낙폭이 커서 200일선보다는 아직 6.6% 아래에 있는 것으로 보입니다.",
+    "sources": [
+     {
+      "title": "[뉴욕증시 주간전망] '산타랠리' 대신 공포 덮치나…마이크론·러트닉 청문회 촉각",
+      "url": "https://www.g-enews.com/article/World/2026/12/202612140641002377e250e8e188_1"
+     }
+    ],
+    "stars": 4
+   },
+   "background": [
+    {
+     "text": "연준 금리 인상 후 이번 주 나스닥이 2.5% 하락하면서 장기 추세선과의 거리가 벌어졌습니다.",
+     "sources": [
+      {
+       "title": "[뉴욕증시 주간전망] 연준 금리 인상 후폭풍…오라클·마이크론 실적 주목",
+       "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97425"
+      }
+     ],
+     "stars": 3
+    }
+   ],
+   "note": "200일선 회복까지는 아직 거리가 있어 이번 반등만으로 추세가 바뀌었다고 보기는 어렵습니다. 이번 주 PPI·소매판매·마이크론 실적 뒤 지수 방향을 확인하시면 됩니다."
   }
  ]
 }
