@@ -1,96 +1,171 @@
 {
- "at": 1797372059725,
- "headline": "연준의 추가 금리 인상 우려와 AI 투자 부담으로 15일 미국 증시가 다시 내려 공포탐욕은 22로 소폭 낮아졌고, 풋콜은 0.89로 올랐습니다.",
+ "at": 1797431454248,
+ "headline": "연준 추가 인상 우려와 엔비디아 약세로 15일 정규장은 크게 밀렸지만, 장 마감 뒤에는 기술주 저가 매수로 나스닥100 선물이 1% 안팎 반등했습니다.",
  "items": [
   {
    "key": "fearGreed",
-   "title": "공포탐욕 22 극단적 공포 (전날 24, -2)",
+   "title": "공포탐욕 24 극단적 공포 (전날 22, +2)",
    "tone": "fear",
    "cause": {
-    "text": "15일 정규장에서 예상보다 높은 근원 도매물가와 윌리엄스 뉴욕 연은 총재의 '내년 금리 추가 인상 필요' 발언이 겹쳐 다우 -1.62%, S&P500 -1.30%, 나스닥 -0.87%로 마감했고, 이것이 지수를 극단적 공포 구간에 붙잡아 둔 것으로 보입니다. 다만 거래량이 크게 늘지 않아 패닉보다는 '매수 관망'에 가깝다는 분석도 있습니다.",
+    "text": "15일 정규장에서 연준의 추가 금리 인상 우려로 S&P500이 1.30%, 나스닥100이 약 0.9% 내리고 다우가 올해 상승분을 모두 반납하면서 공포탐욕이 극단적 공포(24)에 머문 것으로 보입니다. 다만 장 마감 뒤 나스닥100 선물이 1% 안팎 오르며 전날보다 2포인트 소폭 올랐습니다.",
     "sources": [
      {
-      "title": "뉴욕증시, 오라클 급등에도 연준 긴축 우려에 하락…다우 1.62%↓",
-      "url": "https://www.newspim.com/news/view/20261216000049"
+      "title": "Wall Street falls on rate hike fears···Nvidia shares halve from peak",
+      "url": "https://www.khan.co.kr/en/article/202612160901107/"
+     },
+     {
+      "title": "Dow Jones futures climb as tech stocks rebound, Oracle surges",
+      "url": "https://www.fxstreet.com/news/dow-jones-futures-climb-as-tech-stocks-rebound-oracle-surges-202612160834"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "연준은 이달 9일 기준금리를 0.25%포인트 올렸고(올해 두 번째), 선물시장은 1월에도 인상할 확률을 82.7%로 반영해 긴축 부담이 계속되고 있습니다.",
+     "text": "뉴욕 연은 윌리엄스 총재가 내년에도 추가 인상이 필요할 수 있다고 말했고, CME FedWatch상 1월 27일 회의 25bp 인상 확률은 80% 넘게 반영됐습니다.",
      "sources": [
       {
-       "title": "뉴욕증시, 오라클 급등에도 연준 긴축 우려에 하락…다우 1.62%↓",
-       "url": "https://www.newspim.com/news/view/20261216000049"
-      },
+       "title": "Dow Jones futures climb as tech stocks rebound, Oracle surges",
+       "url": "https://www.fxstreet.com/news/dow-jones-futures-climb-as-tech-stocks-rebound-oracle-surges-202612160834"
+      }
+     ],
+     "stars": 5
+    },
+    {
+     "text": "엔비디아가 3.56% 내린 119.22달러로 52주 최저를 기록해 10월 6일 사상 최고가 대비 약 절반이 됐고, 중국 출하 중단 보도와 수출통제 조사가 부담이 됐습니다.",
+     "sources": [
       {
-       "title": "Stock Futures Tumbled Wednesday Night After the Fed's Rate Hike",
-       "url": "https://247wallst.com/investing/2026/12/10/stock-futures-tumbled-wednesday-night-after-the-feds-rate-hike/"
+       "title": "Wall Street falls on rate hike fears···Nvidia shares halve from peak",
+       "url": "https://www.khan.co.kr/en/article/202612160901107/"
       }
      ],
      "stars": 4
     },
     {
-     "text": "엔비디아가 3.56% 내려 올해 최저가를 새로 썼고 10월 최고 종가보다 약 50% 낮아, AI 투자 부담이 나스닥100 심리를 계속 누르고 있습니다.",
+     "text": "오라클이 실적 호조로 약 9.9% 올랐지만 반도체지수는 0.5% 내려 AI 수요에 대한 의구심을 완전히 지우지는 못했습니다.",
      "sources": [
       {
-       "title": "뉴욕증시, 오라클 급등에도 연준 긴축 우려에 하락…다우 1.62%↓",
-       "url": "https://www.newspim.com/news/view/20261216000049"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "달러지수가 약 21개월 만의 최고 수준으로 올라 위험자산 부담이 커졌습니다.",
-     "sources": [
-      {
-       "title": "달러 21개월 만에 최고…연준 긴축에 강세 지속",
-       "url": "https://m.news.nate.com/view/20261215n16602"
+       "title": "뉴욕증시 프리뷰, 기술주 저가 매수에 나스닥 선물 1.4% 상승…소매판매·PMI 주목",
+       "url": "https://www.newspim.com/news/view/20261216001207"
       }
      ],
      "stars": 3
     }
    ],
-   "note": "일회성보다는 금리 인상 우려가 이어지는 흐름으로 보이며, 장 마감 뒤 속보나 선물 움직임은 이번 검색에서 확인하지 못했습니다. 16일 소매판매, 17일 마이크론 실적, 이번 주 ECB·BOE·BOJ 금리 결정을 확인해 보세요."
+   "note": "선물 반등은 낙폭 뒤 저가 매수 성격이 커 보여, 지속 여부는 아직 확인되지 않았습니다. 16일 미국 12월 PMI 잠정치와 1월 27일 연준 회의를 확인하세요."
   },
   {
    "key": "putCall",
-   "title": "풋콜 0.89 (전날 0.86, +0.03)",
+   "title": "풋콜 0.85 (전날 0.89, -0.04)",
    "tone": "fear",
    "cause": {
-    "text": "증시 하락과 연준 추가 인상 전망이 이어지면서 하락 방어(풋옵션) 수요가 조금 늘어 풋콜이 0.86에서 0.89로 오른 것으로 보입니다. 풋콜 변동 자체를 직접 다룬 기사는 찾지 못해 추정입니다.",
+    "text": "풋콜 비율이 0.89에서 0.85로 소폭 내린 것은 장 마감 뒤 기술주가 반등하면서 하락 방어용 풋 수요가 조금 줄어든 영향으로 보이지만, 이를 직접 설명하는 기사는 찾지 못했습니다.",
     "sources": [
      {
-      "title": "뉴욕증시, 오라클 급등에도 연준 긴축 우려에 하락…다우 1.62%↓",
-      "url": "https://www.newspim.com/news/view/20261216000049"
+      "title": "뉴욕증시 프리뷰, 기술주 저가 매수에 나스닥 선물 1.4% 상승…소매판매·PMI 주목",
+      "url": "https://www.newspim.com/news/view/20261216001207"
      }
     ],
     "stars": 3
    },
    "background": [
     {
-     "text": "S&P500은 이달 들어 9% 넘게 내려 4개월 연속 하락 가능성이 있어, 투자자들이 헤지를 늘릴 만한 환경입니다.",
+     "text": "높은 국채금리(10년물 약 4.87%)와 AI 투자 수익성 우려가 남아 있어 변동성이 다시 커질 수 있다는 분석이 나왔습니다.",
      "sources": [
       {
-       "title": "뉴욕증시, 오라클 급등에도 연준 긴축 우려에 하락…다우 1.62%↓",
-       "url": "https://www.newspim.com/news/view/20261216000049"
+       "title": "미국증시 선물 나스닥 0.8% 반등…급락 뒤 상승세 이어질까, 이유는?",
+       "url": "https://www.topstarnews.net/news/articleView.html?idxno=16302646"
       }
      ],
-     "stars": 2
+     "stars": 3
     },
     {
-     "text": "9일 금리 인상 직후 나스닥100 선물이 밤사이 크게 밀렸던 일이 있어 금리 이벤트에 대한 경계심이 남아 있는 것으로 보입니다.",
+     "text": "연준 인상 경계감이 이어지는 점은 공포탐욕 항목과 같은 배경입니다.",
+     "sources": [],
+     "stars": 2
+    }
+   ],
+   "note": "0.85는 하루 변화가 작아 일회성 반응일 수 있습니다. 소매판매·PMI 발표 뒤 옵션 수요가 어떻게 바뀌는지 보시면 됩니다."
+  },
+  {
+   "key": "rsi",
+   "title": "QQQ RSI 50.5 (전날 45.6, +4.9)",
+   "tone": "neutral",
+   "cause": {
+    "text": "QQQ RSI가 45.6에서 50.5로 오른 것은 하락 뒤 저가 매수로 반등한 흐름이 반영된 것으로 보입니다. 다만 15일 정규장은 내렸고, 앞서 반등한 날의 영향이 계산된 값일 수 있습니다.",
+    "sources": [
+     {
+      "title": "뉴욕증시 프리뷰, 기술주 저가 매수에 나스닥 선물 1.4% 상승…소매판매·PMI 주목",
+      "url": "https://www.newspim.com/news/view/20261216001207"
+     }
+    ],
+    "stars": 4
+   },
+   "background": [
+    {
+     "text": "오라클 급등과 AI 관련주 반등이 기술주 심리를 일부 지탱했다고 도이체방크가 평가했습니다.",
      "sources": [
       {
-       "title": "Stock Futures Tumbled Wednesday Night After the Fed's Rate Hike",
-       "url": "https://247wallst.com/investing/2026/12/10/stock-futures-tumbled-wednesday-night-after-the-feds-rate-hike/"
+       "title": "Dow Jones futures climb as tech stocks rebound, Oracle surges",
+       "url": "https://www.fxstreet.com/news/dow-jones-futures-climb-as-tech-stocks-rebound-oracle-surges-202612160834"
+      }
+     ],
+     "stars": 3
+    },
+    {
+     "text": "엔비디아 약세와 연준 긴축 우려는 반등의 지속성을 제한하는 요인입니다.",
+     "sources": [
+      {
+       "title": "Wall Street falls on rate hike fears···Nvidia shares halve from peak",
+       "url": "https://www.khan.co.kr/en/article/202612160901107/"
       }
      ],
      "stars": 2
     }
    ],
-   "note": "0.03 포인트 변화는 작아서 큰 심리 변화로 보기는 어렵습니다. 16일 소매판매와 17일 마이크론 실적 뒤 옵션 수요가 달라지는지 확인해 보세요."
+   "note": "RSI 50 부근은 중립 구간이라 추세 신호는 약합니다. 선물 반등이 정규장에서도 이어지는지 확인하세요."
+  },
+  {
+   "key": "ma",
+   "title": "QQQ $635.39 (전날 대비 +1.4%, 200일선 대비 아래 7.4%)",
+   "tone": "greed",
+   "cause": {
+    "text": "QQQ가 전날 대비 +1.4%인 635.39달러를 기록한 것은 기술주 저가 매수와 선물 반등(나스닥100 선물 약 1~1.4% 상승)이 반영된 것으로 보입니다. 그래도 200일선보다 7.4% 아래입니다.",
+    "sources": [
+     {
+      "title": "뉴욕증시 프리뷰, 기술주 저가 매수에 나스닥 선물 1.4% 상승…소매판매·PMI 주목",
+      "url": "https://www.newspim.com/news/view/20261216001207"
+     },
+     {
+      "title": "Dow Jones futures climb as tech stocks rebound, Oracle surges",
+      "url": "https://www.fxstreet.com/news/dow-jones-futures-climb-as-tech-stocks-rebound-oracle-surges-202612160834"
+     }
+    ],
+    "stars": 4
+   },
+   "background": [
+    {
+     "text": "연준이 지난주 25bp를 올리고 2027년 두 번 더 인상을 예상한 점이 주가의 상단을 누르고 있습니다.",
+     "sources": [
+      {
+       "title": "Dow Jones futures climb as tech stocks rebound, Oracle surges",
+       "url": "https://www.fxstreet.com/news/dow-jones-futures-climb-as-tech-stocks-rebound-oracle-surges-202612160834"
+      }
+     ],
+     "stars": 4
+    },
+    {
+     "text": "엔비디아가 고점 대비 절반 수준이고 AI 투자 수익성 의구심이 커진 점이 200일선 아래 위치의 배경입니다.",
+     "sources": [
+      {
+       "title": "Wall Street falls on rate hike fears···Nvidia shares halve from peak",
+       "url": "https://www.khan.co.kr/en/article/202612160901107/"
+      }
+     ],
+     "stars": 3
+    }
+   ],
+   "note": "하루 반등으로 200일선과의 거리가 크게 줄지는 않았습니다. 1월 27일 연준 회의 전까지 물가와 PMI 지표가 변수입니다."
   }
  ]
 }
