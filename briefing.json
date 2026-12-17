@@ -1,39 +1,33 @@
 {
- "at": 1797517867155,
- "headline": "전날 반도체 반등으로 나스닥이 1.48% 오르고 오늘 선물도 강세를 보이며 공포 지표가 조금 누그러졌지만, 금리인상 우려와 마이크론 실적(17일 장 마감 후)이 남아 있어 공포탐욕은 아직 극단적 공포 구간입니다.",
+ "at": 1797548260166,
+ "headline": "미중 반도체 협력 기대로 나스닥이 4.14% 급등해 VIX는 내리고 공포는 줄었지만, 장 마감 뒤 마이크론이 실적 호조에도 시간외에서 4~6% 밀려 오늘 반도체 상승세가 이어질지 시험대에 올랐습니다.",
  "items": [
   {
    "key": "fearGreed",
-   "title": "공포탐욕 25 극단적 공포 (전날 23, +2)",
-   "tone": "fear",
+   "title": "공포탐욕 32 공포 (전날 23, +9)",
+   "tone": "neutral",
    "cause": {
-    "text": "AI 투자 자금·수익성 우려로 급락했던 반도체주가 이틀째 반등하면서 나스닥이 1.48% 올라, 지수가 2포인트 오른 것으로 보입니다. 다만 아직 극단적 공포 구간입니다.",
+    "text": "장 마감 뒤 마이크론이 실적이 예상보다 좋았는데도 시간외에서 4~6%대 하락했지만, 지수 자체는 정규장에서 나스닥이 4.14% 오르며 두 달간의 AI주 매도 뒤 매수세가 돌아와 공포 점수가 23에서 32로 올라온 것으로 보입니다.",
     "sources": [
      {
-      "title": "뉴욕증시 프리뷰, 美 주가지수 선물 일제히 상승…반도체주 반등에 나스닥 선물 1.9%↑",
-      "url": "https://newspim.com/news/view/20261217001345"
+      "title": "[종합] 뉴욕증시, 엔비디아 폭등에 3대 지수 일제히 급등…나스닥 4.14%↑ (뉴스핌)",
+      "url": "https://newspim.com/news/view/20261218000064"
      },
      {
-      "title": "[속보]뉴욕증시, 기술주 반등에 일제히 상승 마감",
-      "url": "https://view.asiae.co.kr/article/2026121706092104026"
+      "title": "Micron Revenue Jumps to $63.6bn, Shares Dip After Hours",
+      "url": "https://www.asktraders.com/analysis/micron-revenue-jumps-to-63-6bn-shares-dip-after-hours/"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "S&P500이 5거래일 연속 하락 뒤 처음 올랐지만 여전히 최고 종가보다 약 11% 낮아, 투자 심리 회복은 더딘 편입니다.",
+     "text": "트럼프 대통령이 시진핑 주석에게 중국에 반도체를 더 팔 의향을 밝혔다고 중국 측이 전하면서 엔비디아가 11.75%, 필라델피아 반도체지수가 8.65% 올랐습니다.",
      "sources": [
       {
-       "title": "Nasdaq futures jump for a second day as tech stocks attempt late 2026 comeback: Live updates",
-       "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "CME 페드워치 기준 내년 1월 연준 25bp 금리인상 확률이 약 80%로 거론되고, 10년물 국채금리가 4.9%대여서 긴축 부담이 계속 심리를 누르고 있습니다.",
-     "sources": [
+       "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
+       "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html"
+      },
       {
        "title": "뉴욕증시 프리뷰, 美 주가지수 선물 일제히 상승…반도체주 반등에 나스닥 선물 1.9%↑",
        "url": "https://newspim.com/news/view/20261217001345"
@@ -42,154 +36,162 @@
      "stars": 4
     },
     {
-     "text": "마이크론·애플 85억 달러 메모리 공급 계약 보도가 반도체 투자심리를 거들었습니다.",
+     "text": "금리 인상 전망(1월 인상 확률 약 82.7%라는 보도)과 AI 투자 우려가 남아 있어 점수는 여전히 '공포' 구간입니다.",
      "sources": [
       {
-       "title": "뉴욕증시 프리뷰, 美 주가지수 선물 일제히 상승…반도체주 반등에 나스닥 선물 1.9%↑",
-       "url": "https://newspim.com/news/view/20261217001345"
+       "title": "Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge",
+       "url": "https://invezz.com/ng/news/2026/12/17/nasdaq-jumps-41percent-as-nvidia-leads-wall-street-rally-chip-stocks-surge/"
       }
      ],
-     "stars": 3
+     "stars": 2
     }
    ],
-   "note": "급락 뒤 기술적 반등 성격이 커서 한 번에 판단하기 어렵습니다. 17일 장 마감 후 마이크론 실적과 23일 11월 PCE 물가가 다음 확인거리입니다.}"
+   "note": "하루 급반등이라 일회성일 수 있습니다. 마이크론 시간외 반응과 이어지는 미중 반도체 규제 관련 발표, 1월 FOMC를 확인해 보세요."
   },
   {
    "key": "putCall",
-   "title": "풋콜 0.85 (전날 0.91, -0.06)",
+   "title": "풋콜 0.88 (전날 0.91, -0.03)",
    "tone": "fear",
    "cause": {
-    "text": "주가가 반등하면서 하락 대비 보험(풋) 수요가 줄어 풋콜이 0.91에서 0.85로 내린 것으로 보입니다. 이 수치를 직접 설명하는 기사는 찾지 못했습니다.",
+    "text": "주가가 급등하면서 하락 대비용 풋 수요가 조금 줄어 풋콜이 0.91에서 0.88로 소폭 내려간 것으로 보입니다.",
     "sources": [
      {
-      "title": "[속보]뉴욕증시, 기술주 반등에 일제히 상승 마감",
-      "url": "https://view.asiae.co.kr/article/2026121706092104026"
+      "title": "[종합] 뉴욕증시, 엔비디아 폭등에 3대 지수 일제히 급등…나스닥 4.14%↑ (뉴스핌)",
+      "url": "https://newspim.com/news/view/20261218000064"
      }
     ],
     "stars": 3
    },
    "background": [
     {
-     "text": "저점 매수세가 들어오며 엔비디아 등 대형 기술주가 장전에서 4~5% 오른 점이 콜 매수 쪽 분위기와 맞닿아 있어 보입니다.",
+     "text": "엔비디아 등 반도체주가 크게 오르며 매수 심리가 살아났지만, 중국 수출 규제의 구체안이 나오지 않아 헤지 수요가 완전히 사라지지는 않은 것으로 보입니다.",
      "sources": [
       {
-       "title": "미국증시 전망, 나스닥 선물 1.9% 급등…엔비디아 5% 상승에도 변수는?",
-       "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303471"
+       "title": "뉴욕증시 프리뷰, 美 주가지수 선물 일제히 상승…반도체주 반등에 나스닥 선물 1.9%↑",
+       "url": "https://newspim.com/news/view/20261217001345"
       }
      ],
-     "stars": 3
-    },
-    {
-     "text": "마이크론 실적 발표를 앞두고 옵션 포지션이 움직였을 가능성이 있으나 기사로 확인하지는 못했습니다.",
-     "sources": [],
-     "stars": 1
+     "stars": 2
     }
    ],
-   "note": "실적 발표 전후로 옵션 쏠림이 바뀔 수 있어 일회성일 가능성이 큽니다. 17일 장 마감 후 마이크론 실적 반응을 보시면 됩니다."
+   "note": "변화 폭이 작아 뚜렷한 신호로 보기는 어렵습니다. 마이크론 이후 시장 반응에 따라 다시 움직일 수 있습니다."
   },
   {
    "key": "vix",
-   "title": "VIX 22.0 (전날 23.8, -1.7)",
+   "title": "VIX 20.4 (전날 23.8, -3.4)",
    "tone": "neutral",
    "cause": {
-    "text": "반도체·기술주 반등으로 증시 급락 걱정이 한풀 꺾이면서 VIX가 23.8에서 22.0으로 내린 것으로 보입니다. 선물도 나스닥100이 약 1.9% 올랐습니다.",
+    "text": "나스닥이 4% 넘게 급등하며 하락 불안이 누그러져 VIX가 23.8에서 20.4로 내린 것으로 보입니다.",
     "sources": [
      {
-      "title": "Nasdaq futures jump for a second day as tech stocks attempt late 2026 comeback: Live updates",
-      "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+      "title": "Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge",
+      "url": "https://invezz.com/ng/news/2026/12/17/nasdaq-jumps-41percent-as-nvidia-leads-wall-street-rally-chip-stocks-surge/"
      },
      {
-      "title": "뉴욕증시 프리뷰, 美 주가지수 선물 일제히 상승…반도체주 반등에 나스닥 선물 1.9%↑",
-      "url": "https://newspim.com/news/view/20261217001345"
+      "title": "[종합] 뉴욕증시, 엔비디아 폭등에 3대 지수 일제히 급등…나스닥 4.14%↑ (뉴스핌)",
+      "url": "https://newspim.com/news/view/20261218000064"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "오라클의 호실적이 기술주 매수세를 불렀다는 분석이 나왔습니다.",
+     "text": "전날 엔비디아가 중국 출하 중단 보도로 52주 신저가를 쓸 만큼 불안했던 터라 반등 폭이 컸습니다.",
      "sources": [
       {
-       "title": "Nasdaq futures jump for a second day as tech stocks attempt late 2026 comeback: Live updates",
-       "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "중국에 칩 수출을 더 허용할 수 있다는 중국 매체 보도가 나왔지만 미국 정부의 구체적 발표는 없었고, 베선트 장관은 H200보다 앞선 AI칩은 팔지 않겠다고 밝혔습니다.",
-     "sources": [
-      {
-       "title": "뉴욕증시 프리뷰, 美 주가지수 선물 일제히 상승…반도체주 반등에 나스닥 선물 1.9%↑",
-       "url": "https://newspim.com/news/view/20261217001345"
-      }
-     ],
-     "stars": 2
-    },
-    {
-     "text": "유가 상승(브렌트 약 88달러)과 페르시아만 유조선 공격 소식은 불안 요인으로 남아 있습니다.",
-     "sources": [
-      {
-       "title": "뉴욕증시 프리뷰, 美 주가지수 선물 일제히 상승…반도체주 반등에 나스닥 선물 1.9%↑",
-       "url": "https://newspim.com/news/view/20261217001345"
-      }
-     ],
-     "stars": 2
-    }
-   ],
-   "note": "VIX 기간 구조가 정상으로 돌아와 급한 공포는 줄었지만 22대는 낮은 수준이 아닙니다. 17일 마이크론 실적, 러트닉 장관 청문회 발언, 23일 PCE 발표를 확인하세요."
-  },
-  {
-   "key": "ma",
-   "title": "QQQ $650.72 (전날 대비 +1.8%, 200일선 대비 아래 5.2%)",
-   "tone": "greed",
-   "cause": {
-    "text": "반도체주 반등과 저가 매수로 QQQ가 하루 1.8% 오른 것으로 보입니다. 그래도 200일선보다는 5.2% 아래입니다.",
-    "sources": [
-     {
-      "title": "[속보]뉴욕증시, 기술주 반등에 일제히 상승 마감",
-      "url": "https://view.asiae.co.kr/article/2026121706092104026"
-     },
-     {
-      "title": "뉴욕증시 프리뷰, 美 주가지수 선물 일제히 상승…반도체주 반등에 나스닥 선물 1.9%↑",
-      "url": "https://newspim.com/news/view/20261217001345"
-     }
-    ],
-    "stars": 5
-   },
-   "background": [
-    {
-     "text": "AI 인프라 투자 자금과 수익성 우려로 엔비디아가 이끈 AI 매매가 흔들리며 200일선 아래로 밀렸던 것으로 보입니다.",
-     "sources": [
-      {
-       "title": "Nasdaq futures jump for a second day as tech stocks attempt late 2026 comeback: Live updates",
-       "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "금리인상 우려로 10년물 금리가 4.9%대까지 올라 기술주 가치 부담이 이어지고 있습니다.",
-     "sources": [
-      {
-       "title": "뉴욕증시 프리뷰, 美 주가지수 선물 일제히 상승…반도체주 반등에 나스닥 선물 1.9%↑",
-       "url": "https://newspim.com/news/view/20261217001345"
+       "title": "[美증시 특징주] 엔비디아 또 급락, 52주 신저가…규제예외 반도체도 중국수출 중단",
+       "url": "https://www.mediapen.com/news/view/1144991"
       }
      ],
      "stars": 3
     },
     {
-     "text": "TSMC가 미국 텍사스에 226억 달러 규모 공장 건설 계획을 확인해 장 마감 후 소폭 올랐습니다.",
-     "sources": [
-      {
-       "title": "Nasdaq futures jump for a second day as tech stocks attempt late 2026 comeback: Live updates",
-       "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
-      }
-     ],
-     "stars": 1
+     "text": "기간 구조가 정상(비율 0.926)이라 단기 공포가 장기 불안보다 낮은 안정적인 모습입니다. 이 비율은 앱 값이며 기사로 확인한 것은 아닙니다.",
+     "sources": [],
+     "stars": 2
     }
    ],
-   "note": "200일선 회복까지는 5%대 거리가 남아 있어 반등이 이어질지는 더 지켜봐야 합니다. 17일 마이크론 실적과 23일 PCE가 다음 일정입니다."
+   "note": "급등 뒤 하락이라 되돌림 가능성이 있습니다. 마이크론 시간외 약세, 미국 중국 반도체 규제 소식, 1월 FOMC를 지켜보세요."
+  },
+  {
+   "key": "rsi",
+   "title": "QQQ RSI 55.5 (전날 51.8, +3.7)",
+   "tone": "neutral",
+   "cause": {
+    "text": "QQQ가 하루에 크게 오르며 RSI가 51.8에서 55.5로 올라 과열도 과매도도 아닌 중립 구간에 있는 것으로 보입니다.",
+    "sources": [
+     {
+      "title": "뉴욕증시, AI·반도체주 강세에 급등 마감…나스닥 4.14%↑",
+      "url": "https://bloomingbit.io/feed/news/126845"
+     }
+    ],
+    "stars": 4
+   },
+   "background": [
+    {
+     "text": "S&P 500 기술 업종이 5.5% 오르고 삼성의 최대 1,330억 달러 미국 반도체 투자 발표 등 호재가 겹쳤습니다.",
+     "sources": [
+      {
+       "title": "[종합] 뉴욕증시, 엔비디아 폭등에 3대 지수 일제히 급등…나스닥 4.14%↑ (뉴스핌)",
+       "url": "https://newspim.com/news/view/20261218000064"
+      }
+     ],
+     "stars": 3
+    },
+    {
+     "text": "분석가들은 앞서 매도가 지나쳤다고 보고 낙폭 큰 종목을 사들인 것으로 전해졌습니다.",
+     "sources": [
+      {
+       "title": "[종합] 뉴욕증시, 엔비디아 폭등에 3대 지수 일제히 급등…나스닥 4.14%↑ (뉴스핌)",
+       "url": "https://newspim.com/news/view/20261218000064"
+      }
+     ],
+     "stars": 3
+    }
+   ],
+   "note": "하루 반등으로 오른 수치라 지속성은 더 지켜봐야 합니다. 오늘 마이크론 시간외 약세가 개장 흐름에 어떻게 반영되는지 보세요."
+  },
+  {
+   "key": "ma",
+   "title": "QQQ $667.39 (전날 대비 +4.5%, 200일선 대비 아래 2.8%)",
+   "tone": "greed",
+   "cause": {
+    "text": "반도체와 AI주 반등으로 QQQ가 하루 +4.5% 올라 667.39달러가 됐지만, 200일선은 아직 2.8% 위에 있습니다.",
+    "sources": [
+     {
+      "title": "Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge",
+      "url": "https://invezz.com/ng/news/2026/12/17/nasdaq-jumps-41percent-as-nvidia-leads-wall-street-rally-chip-stocks-surge/"
+     },
+     {
+      "title": "뉴욕증시, AI·반도체주 강세에 급등 마감…나스닥 4.14%↑",
+      "url": "https://bloomingbit.io/feed/news/126845"
+     }
+    ],
+    "stars": 5
+   },
+   "background": [
+    {
+     "text": "두 달간 이어진 AI주 매도와 금리 인상 우려로 가격이 200일선 아래로 내려와 있었습니다.",
+     "sources": [
+      {
+       "title": "[종합] 뉴욕증시, 엔비디아 폭등에 3대 지수 일제히 급등…나스닥 4.14%↑ (뉴스핌)",
+       "url": "https://newspim.com/news/view/20261218000064"
+      }
+     ],
+     "stars": 3
+    },
+    {
+     "text": "신규 실업수당 청구가 18만1천 건으로 약 57년 만의 최저였지만, 사이버 공격으로 일부 주 시스템이 멈춰 통계 왜곡 우려가 있고 수입물가 상승, 주택착공 감소 등 다른 지표는 약했습니다.",
+     "sources": [
+      {
+       "title": "[종합] 뉴욕증시, 엔비디아 폭등에 3대 지수 일제히 급등…나스닥 4.14%↑ (뉴스핌)",
+       "url": "https://newspim.com/news/view/20261218000064"
+      }
+     ],
+     "stars": 2
+    }
+   ],
+   "note": "200일선 회복 여부가 다음 확인점이며, 정책 기대에 기댄 급등이라 변동성이 남아 있습니다. 중국 반도체 수출 규제의 구체안과 마이크론 이후 흐름을 보세요."
   }
  ]
 }
