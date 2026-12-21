@@ -1,166 +1,91 @@
 {
- "at": 1797807259744,
- "headline": "마이크론 실적 호조와 AI 반도체 반등으로 증시가 사흘째 오르며 공포 지표가 누그러졌지만, 연준 추가 금리 인상 우려와 23일 PCE 발표가 남아 있습니다.",
+ "at": 1797863433470,
+ "headline": "지난주 나스닥이 5.5% 오른 데다 월요일 선물도 0.5% 안팎 오르며 투자 심리가 공포에서 중립으로 올라왔고, 하락 베팅(풋) 수요는 줄었습니다.",
  "items": [
   {
    "key": "fearGreed",
-   "title": "공포탐욕 40 공포 (전날 32, +8)",
+   "title": "공포탐욕 46 중립 (전날 39, +7)",
    "tone": "neutral",
    "cause": {
-    "text": "마이크론의 분기 실적과 다음 분기 전망이 예상을 웃돌면서 AI·반도체주가 크게 올라 나스닥이 1.9% 뛰었고, 이 영향으로 공포탐욕 지수가 32에서 40으로 올라온 것으로 보입니다.",
+    "text": "지난 한 주 나스닥이 5.5%, S&P500이 3.3% 오른 3일 연속 상승에, 월요일 개장 전 나스닥100 선물도 약 0.5% 올라 투자 심리가 39에서 46 중립으로 회복된 것으로 보입니다. 엔비디아 등 반도체·대형 기술주 강세와 산타랠리 기대가 이를 이끈 것으로 보입니다.",
     "sources": [
      {
-      "title": "'네 마녀의 날'도 넘었다…산타랠리 시동, 사흘째 강세[뉴욕마감]",
-      "url": "https://m.news.nate.com/view/20261219n03215"
+      "title": "[뉴욕증시 프리뷰] 美 주가지수 선물 상승…반도체·빅테크 강세에 '산타 랠리' 기대",
+      "url": "https://www.newspim.com/news/view/20261221001201"
      },
      {
-      "title": "[뉴욕마감]나스닥 4% 급등…AI 반도체 주도 산타랠리 기대감",
-      "url": "https://www.news1.kr/world/international-economy/6390961"
+      "title": "Stock futures climb on Monday, extending last week's 3-day Wall Street rally: Live updates",
+      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "최근 두 달가량 이어진 기술주 매도세가 마무리됐다는 해석이 나오면서 저가 매수와 연말 산타랠리 기대가 커졌습니다.",
-     "sources": [
-      {
-       "title": "'네 마녀의 날'도 넘었다…산타랠리 시동, 사흘째 강세[뉴욕마감]",
-       "url": "https://m.news.nate.com/view/20261219n03215"
-      }
-     ],
-     "stars": 4
+     "text": "미중 반도체 갈등이 풀릴 것이라는 기대가 지난주 3일 연속 상승의 배경으로 거론됐습니다(제목으로 확인, 본문은 읽지 못했습니다).",
+     "sources": [],
+     "stars": 3
     },
     {
-     "text": "이번 달 연준이 금리를 올리고 2027년에도 추가 인상 가능성을 내비쳐, 심리가 아직 '공포' 구간에 머물러 있습니다.",
+     "text": "11월 PCE 물가가 23일 발표되는데, 근원 PCE가 전년 대비 3.3% 오를 것으로 예상돼 시장이 결과를 지켜보는 중입니다.",
      "sources": [
       {
-       "title": "Stock Futures Tumbled Wednesday Night After the Fed's Rate Hike",
-       "url": "https://247wallst.com/investing/2026/12/10/stock-futures-tumbled-wednesday-night-after-the-feds-rate-hike/"
+       "title": "[뉴욕증시 주간전망] 연말 '산타 랠리' 올까…23일 PCE 물가 발표에 촉각 - 글로벌이코노믹",
+       "url": "https://www.g-enews.com/article/World/2026/12/202612210653231631e250e8e188_1"
       }
      ],
      "stars": 3
+    },
+    {
+     "text": "미 10년물 금리가 5% 안팎이고 시장이 1월 금리 인상 가능성을 약 83%로 보고 있어, 심리 회복에는 아직 부담이 남아 있습니다.",
+     "sources": [
+      {
+       "title": "미국증시 전망, 선물 동반 상승…엔비디아 강세·마이크론 약세, 국채금리 5% 변수",
+       "url": "https://www.topstarnews.net/news/articleView.html?idxno=16306281"
+      }
+     ],
+     "stars": 2
     }
    ],
-   "note": "반등 폭이 커서 단기 심리 회복은 일시적일 수 있습니다. 23일 밤 PCE 물가 발표가 다음 방향을 가를 변수로 꼽힙니다. 토요일 이후 장 마감 뒤 속보는 검색에서 확인하지 못했습니다."
+   "note": "주가 반등에 따른 변화라 PCE 결과에 따라 쉽게 되돌려질 수 있습니다. 23일 PCE 발표, 24일 조기 폐장, 25일 휴장 일정을 확인하세요."
   },
   {
    "key": "putCall",
-   "title": "풋콜 0.84 (전날 0.88, -0.04)",
-   "tone": "fear",
+   "title": "풋콜 0.73 (전날 0.84, -0.11)",
+   "tone": "neutral",
    "cause": {
-    "text": "증시가 사흘 연속 오르고 반도체 중심으로 위험 선호가 살아나면서 하락 대비 풋옵션 수요가 줄어, 풋콜 비율이 0.88에서 0.84로 내려간 것으로 보입니다.",
+    "text": "기술주 중심 상승세가 이어지면서 하락에 대비한 풋옵션 수요가 줄어 풋콜 비율이 0.84에서 0.73으로 내려간 것으로 보입니다. 이는 위험 선호가 살아났다는 신호로 읽힙니다.",
     "sources": [
      {
-      "title": "'네 마녀의 날'도 넘었다…산타랠리 시동, 사흘째 강세[뉴욕마감]",
-      "url": "https://m.news.nate.com/view/20261219n03215"
+      "title": "[뉴욕증시 프리뷰] 美 주가지수 선물 상승…반도체·빅테크 강세에 '산타 랠리' 기대",
+      "url": "https://www.newspim.com/news/view/20261221001201"
      }
     ],
     "stars": 4
    },
    "background": [
     {
-     "text": "옵션 만기가 겹치는 '네 마녀의 날'을 무사히 넘기면서 단기 불확실성이 줄었다는 보도가 있었습니다.",
+     "text": "연준 의장 워시가 금리 점도표를 바꾸거나 없앨 가능성을 열어둬, 연준 소통 방식은 앞으로 변동성 요인으로 꼽힙니다.",
      "sources": [
       {
-       "title": "'네 마녀의 날'도 넘었다…산타랠리 시동, 사흘째 강세[뉴욕마감]",
-       "url": "https://m.news.nate.com/view/20261219n03215"
+       "title": "Was that the Fed's last dot plot? 3 ways a Warsh rethink could change trading in 2027",
+       "url": "https://investinglive.com/central-banks/was-that-the-fed-s-last-dot-plot-3-ways-a-warsh-rethink-could-change-trading-in-2027/"
       }
      ],
-     "stars": 3
+     "stars": 2
     },
     {
-     "text": "1월 금리 인상 확률이 80%를 넘는다는 보도가 있어 헤지 수요가 완전히 사라지지는 않은 것으로 보입니다.",
+     "text": "S&P500이 4개월 연속 하락할 수 있다는 우려가 있어 연말 반등 기대와 경계가 함께 나타납니다.",
      "sources": [
       {
-       "title": "산타랠리 멀어지나…다우 연간 마이너스 전환 [뉴욕증시 전략]",
-       "url": "https://biz.sbs.co.kr/article/20000353240"
+       "title": "산타랠리 절실한 월가…85년 만에 연말 4개월 연속 하락 위기[월가프리뷰] - 뉴스1",
+       "url": "https://www.news1.kr/world/international-economy/6393014"
       }
      ],
      "stars": 2
     }
    ],
-   "note": "0.84는 큰 변화는 아니어서 방향 전환이라 단정하기는 어렵습니다. 23일 PCE 결과 뒤 옵션 수요가 다시 바뀌는지 볼 필요가 있습니다."
-  },
-  {
-   "key": "vix",
-   "title": "VIX 17.4 (전날 20.4, -3.0)",
-   "tone": "neutral",
-   "cause": {
-    "text": "주요 지수가 사흘 연속 오르며 급락 불안이 줄어 VIX가 20.4에서 17.4로 내려온 것으로 보입니다.",
-    "sources": [
-     {
-      "title": "'네 마녀의 날'도 넘었다…산타랠리 시동, 사흘째 강세[뉴욕마감]",
-      "url": "https://m.news.nate.com/view/20261219n03215"
-     }
-    ],
-    "stars": 5
-   },
-   "background": [
-    {
-     "text": "이번 주 나스닥이 약 5.5% 오르는 등 기술주 낙폭을 되돌리면서 변동성 프리미엄이 빠졌습니다.",
-     "sources": [
-      {
-       "title": "'네 마녀의 날'도 넘었다…산타랠리 시동, 사흘째 강세[뉴욕마감]",
-       "url": "https://m.news.nate.com/view/20261219n03215"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "연준이 2027년에도 추가 인상을 시사한 점은 변동성이 다시 커질 수 있는 부담으로 남아 있습니다.",
-     "sources": [
-      {
-       "title": "Nasdaq-100 futures fall 1.12% as Fed hikes rates and signals it may raise them twice more in 2027",
-       "url": "https://primexbt.com/news/nasdaq-100-futures-fall-1-12-as-fed-hikes-rates-and-signals-it-may-raise-them-tw/"
-      }
-     ],
-     "stars": 2
-    }
-   ],
-   "note": "VIX 기간 구조가 정상(0.857)이라 단기 공포가 먼저 가라앉은 모습입니다. 다만 PCE 발표와 연말 얇은 거래 시기에는 변동성이 다시 오를 수 있습니다."
-  },
-  {
-   "key": "ma",
-   "title": "QQQ $677.90 (전날 대비 +1.6%, 200일선 대비 아래 1.3%)",
-   "tone": "greed",
-   "cause": {
-    "text": "반도체·AI 대형주 반등이 나스닥100을 끌어올려 QQQ가 하루 1.6% 올랐지만, 여전히 200일선 아래 1.3%에 머물러 있는 것으로 보입니다.",
-    "sources": [
-     {
-      "title": "[뉴욕마감]나스닥 4% 급등…AI 반도체 주도 산타랠리 기대감",
-      "url": "https://www.news1.kr/world/international-economy/6390961"
-     },
-     {
-      "title": "'네 마녀의 날'도 넘었다…산타랠리 시동, 사흘째 강세[뉴욕마감]",
-      "url": "https://m.news.nate.com/view/20261219n03215"
-     }
-    ],
-    "stars": 5
-   },
-   "background": [
-    {
-     "text": "엔비디아 2.5%, ASML 2.7% 등 반도체 대형주가 함께 올라 지수를 끌어올렸습니다.",
-     "sources": [
-      {
-       "title": "'네 마녀의 날'도 넘었다…산타랠리 시동, 사흘째 강세[뉴욕마감]",
-       "url": "https://m.news.nate.com/view/20261219n03215"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "연준의 금리 인상과 추가 인상 신호가 두 달간의 기술주 약세와 200일선 아래 위치의 배경으로 보입니다.",
-     "sources": [
-      {
-       "title": "Stock Futures Tumbled Wednesday Night After the Fed's Rate Hike",
-       "url": "https://247wallst.com/investing/2026/12/10/stock-futures-tumbled-wednesday-night-after-the-feds-rate-hike/"
-      }
-     ],
-     "stars": 3
-    }
-   ],
-   "note": "200일선 회복 여부가 가까운 확인 지점입니다. 23일 밤 PCE 물가 발표가 일정상 가장 큰 변수입니다."
+   "note": "풋콜은 하루 사이에도 크게 변하는 지표라 하루 변화만으로 추세를 단정하기 어렵습니다. 23일 PCE 발표 뒤 값이 다시 올라가는지 확인하세요."
   }
  ]
 }
