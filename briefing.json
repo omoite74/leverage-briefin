@@ -1,128 +1,133 @@
 {
- "at": 1798122694386,
- "headline": "전날 반도체 수출통제 충격으로 떨어졌던 기술주가 23일 미중 무역휴전 연장 소식에 반등하면서, 근원 물가가 3년 만에 최고인데도 공포탐욕은 중립(53)으로, 풋콜은 0.67로 내려 투자심리가 한결 편안해졌습니다.",
+ "at": 1798160324925,
+ "headline": "미중 무역휴전 6개월 연장과 산타랠리 기대로 지수가 오르며 심리는 중립 안에서 살아났지만, 금리 인상 우려와 반도체 수출통제 변수는 남아 있습니다.",
  "items": [
   {
    "key": "fearGreed",
-   "title": "공포탐욕 53 중립 (전날 49, +4)",
+   "title": "공포탐욕 54 중립 (전날 49, +5)",
    "tone": "neutral",
    "cause": {
-    "text": "미 의회의 대중 반도체 수출통제 법안 충격으로 22일 떨어졌던 엔비디아 등 반도체주가 23일 약 4% 반등했고, 장 마감 직전 미중 무역휴전 연장 소식까지 더해져 나스닥100이 약 1.2% 오른 것이 지수를 49에서 53으로 끌어올린 것으로 보입니다.",
+    "text": "장 마감 뒤에도 큰 악재 없이 미중 무역휴전 6개월 연장(내년 7월 10일까지)과 산타랠리 기대가 이어지며 투자심리가 49에서 54로 올라온 것으로 보입니다. 성탄 전날 조기 폐장일에 다우 0.86%, S&P500 0.71%, 나스닥 0.63%가 올랐습니다.",
     "sources": [
      {
-      "title": "[뉴욕증시 마감] 근원물가 3년래 최고에도 반도체주 반등…다우 5만선 회복",
-      "url": "https://www.blockmedia.co.kr/archives/1183130"
+      "title": "뉴욕증시, 산타랠리 첫날 상승 마감…미중 무역휴전 연장에 투자심리 회복",
+      "url": "https://www.newspim.com/news/view/20261225000006"
      },
      {
-      "title": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+      "title": "뉴욕증시, '산타 랠리' 기대감 속 일제히 상승 마감",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909314"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "22일에는 수출통제 법안 통과와 S&P의 엔비디아 신용등급 강등(AA→AA-)으로 필라델피아 반도체지수가 4% 넘게 빠졌고, 23일 반등은 이 낙폭을 되돌린 성격이 큽니다.",
+     "text": "11월 PCE 물가가 전년 대비 3.8%로 예상(3.7%)보다 높았고 근원 PCE도 3년 만의 최고인 3.4%여서, 1월 금리 인상 확률이 85% 안팎으로 올라 심리가 더 오르는 것은 제한된 것으로 보입니다.",
      "sources": [
       {
-       "title": "美 반도체 수출통제 강화에 휘청…엔비디아 4.6%↓[뉴욕마감]",
-       "url": "https://www.mt.co.kr/world/2026/12/23/2026122306532768399"
+       "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+       "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
       },
       {
-       "title": "美의회, 대중 반도체 수출 통제 초당적 가결 후폭풍 [마켓 브리핑]",
-       "url": "https://biz.sbs.co.kr/amp/article/20000354529"
+       "title": "Dow Jones futures advance as chipmakers rally despite Fed rate hike odds",
+       "url": "https://www.fxstreet.com/news/dow-jones-futures-advance-as-chipmakers-rally-despite-fed-rate-hike-odds-202612240900"
       }
      ],
      "stars": 4
     },
     {
-     "text": "11월 근원 PCE가 전년 대비 3.4%로 2023년 11월 이후 가장 높았고 1월 추가 금리 인상 가능성이 거론되지만, 시장은 이를 크게 악재로 받아들이지 않았습니다.",
+     "text": "트럼프 대통령이 중국 AI 반도체 접근을 제한하는 수출통제 법안에 서명하겠다고 밝혀 필라델피아 반도체지수가 0.90% 내렸고, 중국의 보복 가능성이 남아 있습니다.",
      "sources": [
       {
-       "title": "[뉴욕증시 마감] 근원물가 3년래 최고에도 반도체주 반등…다우 5만선 회복",
-       "url": "https://www.blockmedia.co.kr/archives/1183130"
+       "title": "뉴욕증시, 산타랠리 첫날 상승 마감…미중 무역휴전 연장에 투자심리 회복",
+       "url": "https://www.newspim.com/news/view/20261225000006"
       }
      ],
      "stars": 3
     },
     {
-     "text": "22일 발표된 12월 소비자신뢰지수(92.2)가 한 달 새 10포인트 넘게 떨어진 점은 심리를 누르는 요인으로 남아 있습니다.",
+     "text": "10년물 국채금리가 5%를 웃돌아 성장주 부담으로 지적되지만, 지수 상승을 막지는 못했습니다.",
      "sources": [
       {
-       "title": "美의회, 대중 반도체 수출 통제 초당적 가결 후폭풍 [마켓 브리핑]",
-       "url": "https://biz.sbs.co.kr/amp/article/20000354529"
+       "title": "Treasury yields edge up as PCE inflation runs hotter than expected",
+       "url": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326"
       }
      ],
      "stars": 2
     }
    ],
-   "note": "반등이 하루 만에 나온 만큼 이번 변화는 낙폭 되돌림 성격이 강해 보입니다. 장 마감 뒤 새로 확인된 큰 속보는 찾지 못했으며, 24일(미국 시간)은 단축 거래일이고 25일은 휴장이라 연말 산타랠리 여부와 1월 금리 전망을 지켜볼 만합니다."
+   "note": "휴전 연장은 이미 반영된 일회성 호재에 가깝고, 금리와 물가가 더 큰 변수로 보입니다. 오늘(12/25)은 미국 증시 휴장이며, 다음 거래일 개장 때 선물 흐름과 1월 FOMC를 확인하세요."
   },
   {
    "key": "putCall",
-   "title": "풋콜 0.67 (전날 0.75, -0.08)",
+   "title": "풋콜 0.69 (전날 0.75, -0.06)",
    "tone": "neutral",
    "cause": {
-    "text": "반도체주가 반등하고 다우가 5만선을 되찾으면서 하락을 대비한 풋 매수 부담이 줄고 콜 비중이 늘어, 풋콜이 0.75에서 0.67로 내려간 것으로 보입니다.",
+    "text": "휴전 연장과 산타랠리 기대로 하락 베팅(풋) 수요가 줄어 풋콜이 0.75에서 0.69로 내려간 것으로 보입니다.",
     "sources": [
      {
-      "title": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+      "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…'산타랠리' 기대감",
+      "url": "https://m.news.nate.com/view/20261225n00771"
      }
     ],
     "stars": 4
    },
    "background": [
     {
-     "text": "22일 수출통제 충격 때 늘었던 방어성 수요가 미중 무역휴전 연장 소식으로 일부 풀린 것으로 보이며, 이는 기사로 직접 확인된 수치는 아닌 추정입니다.",
+     "text": "엔비디아가 4.4% 오르는 등 대형 반도체주가 반등해 콜옵션 매수가 늘기 쉬운 분위기였던 것으로 보입니다.",
      "sources": [
       {
-       "title": "[뉴욕증시 마감] 근원물가 3년래 최고에도 반도체주 반등…다우 5만선 회복",
-       "url": "https://www.blockmedia.co.kr/archives/1183130"
-      }
-     ],
-     "stars": 2
-    },
-    {
-     "text": "연말 마지막 5거래일과 새해 첫 2거래일에 주가가 오르는 ‘산타랠리’ 기대가 있다는 분석이 함께 나왔습니다.",
-     "sources": [
-      {
-       "title": "뉴욕증시, 기대 웃도는 PCE 물가에도 상승 출발…나스닥 0.5%↑",
-       "url": "https://news.nate.com/view/20261224n00245"
-      }
-     ],
-     "stars": 2
-    }
-   ],
-   "note": "휴일 앞 거래량이 적은 시기라 옵션 비율이 쉽게 흔들릴 수 있어 일회성일 가능성도 있습니다. 연휴 뒤 첫 거래일의 풋콜 흐름을 확인해 보시면 좋겠습니다."
-  },
-  {
-   "key": "rsi",
-   "title": "QQQ RSI 59.3 (전날 51.7, +7.6)",
-   "tone": "neutral",
-   "cause": {
-    "text": "QQQ가 22일 하락 뒤 23일 약 1.2% 오르며 단기 상승폭이 커져 RSI가 51.7에서 59.3으로 올라간 것으로 보입니다.",
-    "sources": [
-     {
-      "title": "[뉴욕증시 마감] 근원물가 3년래 최고에도 반도체주 반등…다우 5만선 회복",
-      "url": "https://www.blockmedia.co.kr/archives/1183130"
-     }
-    ],
-    "stars": 4
-   },
-   "background": [
-    {
-     "text": "엔비디아가 약 4% 올라 전날 낙폭 대부분을 회복하며 지수 반등을 이끌었습니다.",
-     "sources": [
-      {
-       "title": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+       "title": "Dow Jones futures advance as chipmakers rally despite Fed rate hike odds",
+       "url": "https://www.fxstreet.com/news/dow-jones-futures-advance-as-chipmakers-rally-despite-fed-rate-hike-odds-202612240900"
       }
      ],
      "stars": 3
+    },
+    {
+     "text": "휴일 앞 얇은 거래량에서는 옵션 비율이 크게 흔들릴 수 있다는 점은 참고하셔야 합니다(기사로 확인된 내용은 아닙니다).",
+     "sources": [],
+     "stars": 1
     }
    ],
-   "note": "RSI 59.3은 중립권 상단으로 과열 구간은 아닙니다. 단기 반등 지속 여부는 24일 단축장과 연휴 뒤 반도체주 흐름에서 확인할 수 있습니다."
+   "note": "휴장 전 조기 폐장일의 일시적 낙관일 가능성이 있습니다. 거래가 정상으로 돌아오는 다음 거래일 이후 값이 유지되는지 보세요."
+  },
+  {
+   "key": "rsi",
+   "title": "QQQ RSI 59.8 (전날 51.7, +8.1)",
+   "tone": "neutral",
+   "cause": {
+    "text": "QQQ가 이틀 연속 오르며(나스닥은 주간 1.20% 상승, 2주 연속 오름) RSI가 51.7에서 59.8로 올라 과열 구간 직전까지 온 것으로 보입니다.",
+    "sources": [
+     {
+      "title": "뉴욕증시, 산타랠리 첫날 상승 마감…미중 무역휴전 연장에 투자심리 회복",
+      "url": "https://www.newspim.com/news/view/20261225000006"
+     }
+    ],
+    "stars": 4
+   },
+   "background": [
+    {
+     "text": "엔비디아 등 반도체 대형주 반등이 나스닥100 상승을 이끈 것으로 보이지만, 반도체지수는 마감 기준 0.90% 하락해 종목별 엇갈림이 있었습니다.",
+     "sources": [
+      {
+       "title": "Dow Jones futures advance as chipmakers rally despite Fed rate hike odds",
+       "url": "https://www.fxstreet.com/news/dow-jones-futures-advance-as-chipmakers-rally-despite-fed-rate-hike-odds-202612240900"
+      }
+     ],
+     "stars": 3
+    },
+    {
+     "text": "장 마감 뒤 나스닥100 선물은 약보합(-0.1%)과 소폭 상승 보도가 엇갈려 방향이 뚜렷하지 않았습니다.",
+     "sources": [
+      {
+       "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
+       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528"
+      }
+     ],
+     "stars": 2
+    }
+   ],
+   "note": "RSI는 최근 며칠 가격 상승을 반영하는 지표라 급등 뒤에는 쉬어가기도 합니다. 금리 인상 기대와 국채금리 5% 안팎 흐름이 다음 확인 사항입니다."
   }
  ]
 }
