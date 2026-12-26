@@ -1,134 +1,122 @@
 {
- "at": 1798295453670,
- "headline": "미·중 무역휴전 6개월 연장과 연말 산타 랠리 기대로 주가가 올라 공포탐욕은 중립(54)으로, QQQ RSI는 59.8로 올랐고, 풋콜은 0.69로 낮아져 불안 심리가 줄었습니다.",
+ "at": 1798322470528,
+ "headline": "미·중 무역휴전 연장과 반도체 반등으로 지수가 올랐지만, 반도체 수출통제 법안과 연준 금리 인상 우려는 그대로 남아 있습니다.",
  "items": [
   {
    "key": "fearGreed",
    "title": "공포탐욕 54 중립 (전날 49, +5)",
    "tone": "neutral",
    "cause": {
-    "text": "미국과 중국이 무역휴전을 6개월(2027년 7월 10일까지) 연장하기로 한 뒤, 크리스마스 이브 단축장에서 3대 지수가 모두 올라 투자심리가 나아진 것으로 보입니다. 다만 장 마감 뒤에는 트럼프 대통령이 중국 AI 반도체 수출통제 법안에 서명하겠다고 밝혀, 중국이 '단호한 대응'을 예고한 점이 새 변수입니다.",
+    "text": "미·중이 무역휴전을 내년 7월 10일까지 6개월 연장했고, 전날 크게 빠졌던 반도체·AI주에 저가 매수가 들어오면서 심리가 중립 쪽으로 올라온 것으로 보입니다. 12월 24일 단축 거래에서도 나스닥이 0.63% 올라 25,187.15, S&P500이 7,430.93으로 마감했습니다.",
     "sources": [
      {
-      "title": "US stocks close early on Christmas Eve but not without a few gifts for the bulls",
-      "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
+      "title": "뉴욕 증시 3대 지수 상승 마감…'산타 랠리' 시작 (네이트 뉴스)",
+      "url": "https://news.nate.com/view/20261225n02313"
      },
      {
-      "title": "미중 무역휴전 연장에 3대 지수 상승…산타랠리 기대감↑[뉴욕마감]",
-      "url": "https://news.mtn.co.kr/article/2026122503304891402"
+      "title": "[뉴욕증시 마감] 반도체주 반등에 일제히 상승…나스닥 1.14%↑ (아주경제)",
+      "url": "https://www.ajunews.com/view/20261224073049293"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "12월 24일 S&P500은 0.71%, 나스닥 종합은 0.63%, 다우는 0.86% 올랐고, S&P500 11개 업종이 모두 상승해 시장 전반이 고르게 올랐습니다.",
+     "text": "앞서 중국의 첨단 반도체 확보를 막는 법안과 엔비디아 강등으로 필라델피아반도체지수가 4.57% 떨어졌다가, 이후 엔비디아가 4.36% 오르는 등 반등했습니다.",
      "sources": [
       {
-       "title": "US stocks close early on Christmas Eve but not without a few gifts for the bulls",
-       "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
+       "title": "[뉴욕마감]나스닥 1.08%↓…반도체 수출 규제·엔비디아 강등에 나흘 랠리 종료 (뉴스1)",
+       "url": "https://www.news1.kr/world/international-economy/6395823"
+      },
+      {
+       "title": "[뉴욕증시 마감] 반도체주 반등에 일제히 상승…나스닥 1.14%↑ (아주경제)",
+       "url": "https://www.ajunews.com/view/20261224073049293"
       }
      ],
      "stars": 4
     },
     {
-     "text": "트럼프 대통령은 이 법안이 '많은 문제를 일으킬 수 있다'면서도 서명하겠다고 했고, 법안은 하원 331대 0으로 통과됐습니다. 휴전 합의에는 수출통제가 빠져 있어 중국이 보복할 수 있다는 지적이 있습니다.",
+     "text": "11월 PCE 물가가 전년 대비 3.8%로 예상(3.7%)보다 높았고, 시장은 1월 연준 0.25%p 인상 가능성을 약 85%로 보고 있어 상승폭을 제한하는 부담이 됩니다.",
      "sources": [
       {
-       "title": "Trump to sign AI chip export ban despite fears of renewed trade war with China",
-       "url": "https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/"
+       "title": "[뉴욕증시 마감] 반도체주 반등에 일제히 상승…나스닥 1.14%↑ (아주경제)",
+       "url": "https://www.ajunews.com/view/20261224073049293"
       }
      ],
      "stars": 3
     },
     {
-     "text": "최근 3년간 산타 랠리가 나타나지 않았던 만큼, 올해 연말 반등이 새해까지 이어질지 시장이 지켜보고 있습니다.",
+     "text": "연말에는 거래량이 적어 작은 재료에도 지수가 움직이기 쉽습니다.",
      "sources": [
       {
-       "title": "미중 무역휴전 연장에 3대 지수 상승…산타랠리 기대감↑[뉴욕마감]",
-       "url": "https://news.mtn.co.kr/article/2026122503304891402"
+       "title": "美 증시, 성탄절 전날 단축 거래서 상승…거래량 회복은 별개",
+       "url": "https://tokenpost.kr/news/market/460278"
       }
      ],
      "stars": 2
     }
    ],
-   "note": "휴전 연장은 한 번의 호재 성격이 크고, 반도체 수출통제법 서명과 중국의 대응 여부가 다음 확인 대상입니다. 또 연말 5거래일과 새해 첫 2거래일을 가리키는 산타 랠리 기간(2027년 1월 초까지)의 흐름을 지켜보세요."
+   "note": "휴전 연장은 큰 재료지만 반도체 수출통제 법안이 남아 있어 다시 흔들릴 수 있습니다. 미국 증시는 28일 재개되고, 연준 12월 FOMC 의사록은 30일 공개될 예정입니다."
   },
   {
    "key": "putCall",
    "title": "풋콜 0.69 (전날 0.75, -0.06)",
    "tone": "neutral",
    "cause": {
-    "text": "무역휴전 연장으로 주가가 오르면서 하락에 대비한 풋옵션 수요가 줄어, 풋콜 비율이 0.75에서 0.69로 내려간 것으로 보입니다(옵션 수급을 직접 다룬 기사는 확인하지 못해 추정입니다).",
+    "text": "반도체 급락 뒤 반등과 휴전 연장으로 급한 하락에 대한 대비 수요가 줄어, 풋(하락 베팅) 비중이 낮아진 것으로 보입니다. 다만 이 연결은 기사로 직접 확인한 것은 아니고 추정입니다.",
     "sources": [
      {
-      "title": "미중 무역휴전 연장에 3대 지수 상승…산타랠리 기대감↑[뉴욕마감]",
-      "url": "https://news.mtn.co.kr/article/2026122503304891402"
+      "title": "[뉴욕증시 마감] 반도체주 반등에 일제히 상승…나스닥 1.14%↑ (아주경제)",
+      "url": "https://www.ajunews.com/view/20261224073049293"
      }
     ],
-    "stars": 4
+    "stars": 3
    },
    "background": [
     {
-     "text": "크리스마스 이브에 다우와 S&P500이 사상 최고치로 마감해 시장 분위기가 낙관적이었던 것으로 보입니다.",
+     "text": "미·중 휴전은 연장됐지만 트럼프 대통령이 수출통제 법안에 거부권을 쓸지 밝히지 않았고, 중국은 희토류 수출 전면 금지를 검토 중이라고 보도돼 불확실성이 남아 있습니다.",
      "sources": [
       {
-       "title": "Dow and S&P 500 closed at record highs on Christmas Eve",
-       "url": "https://seekingalpha.com/news/4535076-wall-street-dow-sp500-nasdaq"
+       "title": "미중, 무역휴전 6개월 연장…'반도체-희토류' 전면전시 붕괴 가능성도 (뉴시스)",
+       "url": "https://www.newsis.com/view/NISX20261224_0003923356"
       }
      ],
      "stars": 3
-    },
-    {
-     "text": "장 마감 뒤 나온 중국 AI 반도체 수출통제 법안 서명 예고는 아직 옵션 수치에 반영되지 않았을 수 있습니다.",
-     "sources": [
-      {
-       "title": "Trump to sign AI chip export ban despite fears of renewed trade war with China",
-       "url": "https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/"
-      }
-     ],
-     "stars": 2
     }
    ],
-   "note": "휴일 얇은 거래 때문에 옵션 비율이 쉽게 흔들릴 수 있어 일회성 변동 가능성이 있습니다. 거래가 정상화되는 새해 첫 주에 0.7 안팎이 유지되는지 확인하세요."
+   "note": "풋콜 0.69는 심리가 한결 느긋해졌다는 뜻이지만 연말 거래가 적어 일시적일 수 있습니다. 법안 서명 여부와 30일 FOMC 의사록 전후로 다시 달라질 수 있습니다."
   },
   {
    "key": "rsi",
    "title": "QQQ RSI 59.8 (전날 51.7, +8.1)",
    "tone": "neutral",
    "cause": {
-    "text": "QQQ가 휴전 연장 뒤 오르면서 RSI가 51.7에서 59.8로 올라, 중립에서 다소 강한 쪽으로 움직인 것으로 보입니다. 같은 이유라 짧게 적습니다.",
+    "text": "나스닥이 12월 23일 1.14%, 24일 0.63% 오르며 이틀 연속 상승해 QQQ의 RSI가 51.7에서 59.8로 올라간 것으로 보입니다.",
     "sources": [
      {
-      "title": "US stocks close early on Christmas Eve but not without a few gifts for the bulls",
-      "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
+      "title": "[뉴욕증시 마감] 반도체주 반등에 일제히 상승…나스닥 1.14%↑ (아주경제)",
+      "url": "https://www.ajunews.com/view/20261224073049293"
+     },
+     {
+      "title": "뉴욕 증시 3대 지수 상승 마감…'산타 랠리' 시작 (네이트 뉴스)",
+      "url": "https://news.nate.com/view/20261225n02313"
      }
     ],
     "stars": 4
    },
    "background": [
     {
-     "text": "마이크로소프트(+1.43%)와 알파벳(+1.21%) 등 대형 기술주는 올랐지만, 마벨(-3.03%)과 인텔(-1.45%) 같은 반도체주는 내려 종목별로 엇갈렸습니다.",
+     "text": "엔비디아 4.36%, 브로드컴 2.75%, AMD 2.52% 등 대형 반도체주가 한꺼번에 올라 지수를 끌어올렸습니다.",
      "sources": [
       {
-       "title": "US stocks close early on Christmas Eve but not without a few gifts for the bulls",
-       "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
+       "title": "[뉴욕증시 마감] 반도체주 반등에 일제히 상승…나스닥 1.14%↑ (아주경제)",
+       "url": "https://www.ajunews.com/view/20261224073049293"
       }
      ],
      "stars": 3
-    },
-    {
-     "text": "나스닥 종합은 이번 주 1.2% 올라 S&P500(+1.8%)보다 상승폭이 작았습니다.",
-     "sources": [
-      {
-       "title": "US stocks close early on Christmas Eve but not without a few gifts for the bulls",
-       "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
-      }
-     ],
-     "stars": 2
     }
    ],
-   "note": "RSI 59.8은 아직 과열 구간과는 거리가 있지만, 반도체주가 수출통제 뉴스에 민감해 다음 거래일 흐름이 중요합니다. 연준 의사록(보도된 일정 기준 수요일)과 연말 거래 흐름도 확인하세요."
+   "note": "RSI 59.8은 보통 과열로 보는 70에는 못 미치지만 상승 탄력이 붙은 상태입니다. 28일 정규장 재개 후 흐름을 확인하시면 됩니다."
   }
  ]
 }
