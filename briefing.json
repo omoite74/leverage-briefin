@@ -1,114 +1,100 @@
 {
- "at": 1798381894700,
- "headline": "미·중 무역휴전 6개월 연장과 연말 AI·기술주 저가 매수로 나스닥이 반등해 심리 지표가 중립으로 올라왔지만, 대중 반도체 수출통제법 서명과 중국의 대응 경고가 남아 있습니다.",
+ "at": 1798408863500,
+ "headline": "미중 무역휴전 연장과 크리스마스 이브까지 이어진 반등에 지표가 모두 낙관 쪽으로 움직였고, 이제 30일 FOMC 의사록과 AI 칩 법안 시한이 시험대입니다.",
  "items": [
   {
    "key": "fearGreed",
    "title": "공포탐욕 54 중립 (전날 49, +5)",
    "tone": "neutral",
    "cause": {
-    "text": "미·중 무역휴전이 6개월 연장되고 크리스마스이브(24일) 장에서 AI·기술주 저가 매수가 들어와 3대 지수가 올랐고, 이 영향으로 공포탐욕이 49에서 54로 올라온 것으로 보입니다. 다만 장 막판 트럼프 대통령이 대중 반도체 수출통제법에 서명하겠다고 밝혀 반도체주는 상승분을 반납했습니다.",
+    "text": "미국과 중국이 무역휴전을 내년 7월 10일까지 6개월 연장하기로 하면서 대형 기술주와 반도체주가 올랐고, 이것이 심리를 중립 위로 끌어올린 것으로 보입니다.",
     "sources": [
      {
-      "title": "산타 랠리 첫날 맞은 뉴욕 증시 동반 상승 마감 (YTN)",
-      "url": "https://www.ytn.co.kr/_ln/0104_202612250647291161"
+      "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "직전 22일에는 대중 반도체 규제 법안 통과와 엔비디아 신용등급 강등으로 나스닥이 1.08% 내려 심리가 위축돼 있었기 때문에, 이번 반등 폭이 더 크게 보인 면이 있습니다.",
+     "text": "트럼프 대통령이 중국 판매 제한을 엔비디아 블랙웰 등 고성능 칩에 맞춘 좁은 범위로 말해, 반도체 타격이 제한적일 것이라는 해석이 나왔습니다.",
      "sources": [
       {
-       "title": "[뉴욕증시 마감] 美 대중 반도체 규제에 일제히 하락…나스닥 1.08%↓ (아주경제)",
-       "url": "https://www.ajunews.com/view/20261223071959030"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "미 10년물 국채금리가 5%대에 머물고 유가가 오르는 등 금리 부담은 그대로여서 심리가 크게 낙관으로 가지는 못한 것으로 보입니다.",
-     "sources": [
-      {
-       "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목 (공감신문)",
-       "url": "https://www.gokorea.kr/news/articleView.html?idxno=890627"
+       "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html"
       }
      ],
      "stars": 3
+    },
+    {
+     "text": "지난주 다우는 1.95%, S&P500은 1.78%, 나스닥종합은 1.20% 올랐지만 24일 거래량은 최근 평균을 크게 밑돌아 힘이 얼마나 단단한지는 더 봐야 합니다.",
+     "sources": [
+      {
+       "title": "뉴욕증시, 연준 의사록·대중 AI 칩 규제 촉각…연말 랠리 시험대",
+       "url": "https://www.betanews.net/article/view/beta202612270004"
+      }
+     ],
+     "stars": 2
     }
    ],
-   "note": "무역휴전 연장은 이미 반영된 일회성 호재에 가깝습니다. 28일 정규장 재개와 국채 입찰, 30일 FOMC 의사록, 1월 1일 칩 법안 서명 시한을 확인해 보시면 좋습니다."
+   "note": "휴전 연장은 한 번의 호재라 효과가 이어질지는 불확실합니다. 어제 정규장 마감 뒤 새 속보는 찾지 못했고, 30일 FOMC 의사록과 내년 1월 1일 AI 칩 법안 서명·거부권 시한을 확인하세요."
   },
   {
    "key": "putCall",
    "title": "풋콜 0.69 (전날 0.75, -0.06)",
    "tone": "neutral",
    "cause": {
-    "text": "반등 장세에서 옵션 시장의 하락 대비(풋) 수요가 줄고 상승 베팅(콜) 비중이 늘어 풋콜 비율이 0.75에서 0.69로 내려간 것으로 보입니다. 이 부분을 직접 설명하는 옵션 시장 기사는 찾지 못해 위 장세 흐름에 따른 추정입니다.",
+    "text": "반등이 이어지고 무역휴전 같은 불안 요인이 줄면서 하락에 대비한 풋옵션 수요가 줄어 풋콜이 0.75에서 0.69로 내려간 것으로 보입니다.",
     "sources": [
      {
-      "title": "뉴욕증시, 성탄절 이브 ‘산타랠리’ 기대에 일제히 상승 (생생투데이)",
-      "url": "https://www.sstoday.co.kr/news/1045519"
-     }
-    ],
-    "stars": 3
-   },
-   "background": [
-    {
-     "text": "연말 연휴 거래가 얇은 가운데 산타 랠리 기대가 퍼져 있어 단기 상승에 무게를 둔 거래가 늘어난 것으로 보입니다.",
-     "sources": [
-      {
-       "title": "산타 랠리 출발한 뉴욕증시, 이번 주 FOMC 의사록 주목 (JKN)",
-       "url": "https://news.jkn.co.kr/post/1199386"
-      }
-     ],
-     "stars": 2
-    }
-   ],
-   "note": "풋콜 하락은 연휴 기간 거래량이 적어 과장될 수 있습니다. 칩 법안 서명과 중국 대응 여부에 따라 되돌려질 수 있어 연초 거래 재개 후 흐름을 보시는 것이 좋습니다."
-  },
-  {
-   "key": "rsi",
-   "title": "QQQ RSI 59.8 (전날 51.7, +8.1)",
-   "tone": "neutral",
-   "cause": {
-    "text": "22일 나스닥 1.08% 하락 뒤 23~24일 반등이 이어지며 QQQ RSI가 51.7에서 59.8로 올라, 과열 기준인 70에는 못 미치는 상승 쪽 흐름으로 보입니다. 24일 나스닥 종합은 0.63% 올랐습니다.",
-    "sources": [
-     {
-      "title": "산타 랠리 첫날 맞은 뉴욕 증시 동반 상승 마감 (YTN)",
-      "url": "https://www.ytn.co.kr/_ln/0104_202612250647291161"
-     },
-     {
-      "title": "[뉴욕증시 마감] 美 대중 반도체 규제에 일제히 하락…나스닥 1.08%↓ (아주경제)",
-      "url": "https://www.ajunews.com/view/20261223071959030"
+      "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html"
      }
     ],
     "stars": 4
    },
    "background": [
     {
-     "text": "반도체 업종은 22일 필라델피아 반도체지수가 4.57% 급락했다가 24일에도 0.9% 내려 QQQ 안에서 상승을 이끈 쪽은 대형 빅테크로 보입니다.",
+     "text": "연말 얇은 거래량 속에서 대형주 중심으로 오르며 헤지 필요성이 낮아졌다는 추정입니다. 옵션 거래 자체를 다룬 기사는 확인하지 못했습니다.",
      "sources": [
       {
-       "title": "[뉴욕증시 마감] 美 대중 반도체 규제에 일제히 하락…나스닥 1.08%↓ (아주경제)",
-       "url": "https://www.ajunews.com/view/20261223071959030"
-      }
-     ],
-     "stars": 3
-    },
-    {
-     "text": "내년 1월 5일 앤트로픽 보호예수 해제 물량과 투자은행들의 S&P500 목표치 격차(7,000~9,000)처럼 연초 변동성 요인도 거론됩니다.",
-     "sources": [
-      {
-       "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목 (공감신문)",
-       "url": "https://www.gokorea.kr/news/articleView.html?idxno=890627"
+       "title": "뉴욕증시, 연준 의사록·대중 AI 칩 규제 촉각…연말 랠리 시험대",
+       "url": "https://www.betanews.net/article/view/beta202612270004"
       }
      ],
      "stars": 2
     }
    ],
-   "note": "RSI는 가격 흐름을 따라 빠르게 움직이는 지표라 며칠 새 다시 바뀔 수 있습니다. 28일 장 재개 후 반도체주 반응과 30일 FOMC 의사록을 확인해 보시면 좋습니다."
+   "note": "풋콜 하락은 낙관이 커졌다는 뜻이지만 연휴 거래량이 적어 수치가 쉽게 흔들릴 수 있습니다. 30일 의사록 전후로 다시 오르는지 보세요."
+  },
+  {
+   "key": "rsi",
+   "title": "QQQ RSI 59.8 (전날 51.7, +8.1)",
+   "tone": "neutral",
+   "cause": {
+    "text": "크리스마스 전후 이틀 연속 반등과 반도체·대형 기술주 상승으로 QQQ 가격이 올라 RSI가 51.7에서 59.8로 뛴 것으로 보입니다.",
+    "sources": [
+     {
+      "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html"
+     }
+    ],
+    "stars": 4
+   },
+   "background": [
+    {
+     "text": "이번 주 초 의회가 중국의 첨단 AI 칩 접근을 제한하는 법안을 통과시켜 반도체주가 먼저 내렸다가, 휴전 연장 소식에 되돌린 흐름입니다.",
+     "sources": [
+      {
+       "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html"
+      }
+     ],
+     "stars": 3
+    }
+   ],
+   "note": "RSI 59.8은 과열 구간(보통 70 이상)과는 거리가 있습니다. 단기 흐름은 30일 FOMC 의사록과 AI 칩 법안 결과에 달려 있습니다."
   }
  ]
 }
