@@ -1,100 +1,100 @@
 {
- "at": 1798408863500,
- "headline": "미중 무역휴전 연장과 크리스마스 이브까지 이어진 반등에 지표가 모두 낙관 쪽으로 움직였고, 이제 30일 FOMC 의사록과 AI 칩 법안 시한이 시험대입니다.",
+ "at": 1798468269700,
+ "headline": "미국의 쿠바 공습과 대중 반도체 수출통제법 발효 소식에 나스닥100 선물이 1% 안팎 밀리며 불안이 조금 커졌지만, VIX 기간 구조는 아직 정상 범위입니다.",
  "items": [
   {
-   "key": "fearGreed",
-   "title": "공포탐욕 54 중립 (전날 49, +5)",
+   "key": "putCall",
+   "title": "풋콜 0.73 (전날 0.69, +0.04)",
    "tone": "neutral",
    "cause": {
-    "text": "미국과 중국이 무역휴전을 내년 7월 10일까지 6개월 연장하기로 하면서 대형 기술주와 반도체주가 올랐고, 이것이 심리를 중립 위로 끌어올린 것으로 보입니다.",
+    "text": "28일 장 시작 전 미국의 쿠바 공습과 대중 반도체 수출통제법 발효 소식으로 선물이 내리자, 하락에 대비하는 풋옵션 수요가 조금 늘어 풋콜이 0.69에서 0.73으로 오른 것으로 보입니다. 다만 기사들이 풋콜 수치를 직접 다루지는 않아 추정입니다.",
     "sources": [
      {
-      "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html"
+      "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment"
+     },
+     {
+      "title": "Futures Fall After Trump Strikes Cuba and Refuses to Veto China Chip Bill - TipRanks",
+      "url": "https://www.tipranks.com/news/futures-fall-as-trump-lets-china-chip-bill-advance-and-attacks-cuba"
+     }
+    ],
+    "stars": 4
+   },
+   "background": [
+    {
+     "text": "엔비디아, 인텔, AMD, 마이크론 등 반도체주가 장 시작 전 내렸고 엔비디아는 보도에 따라 약 2~2.7% 하락했습니다.",
+     "sources": [
+      {
+       "title": "Nasdaq Futures Fall Over 1% as US Strikes Cuba; China Chip Export Curbs Put Technology Stocks Under Pressure",
+       "url": "https://www.kotakneo.com/news/global-markets/nasdaq-futures-fall-over-1-percent-as-us-strikes-cuba-china-chip-export-curbs-put-technology-stocks-under-pressure/"
+      }
+     ],
+     "stars": 4
+    },
+    {
+     "text": "수출통제법은 1월 1일 발효가 유력하고 중국에 파는 첨단 AI 칩·장비 규제를 강화하는 내용이며, 중국이 희토류 수출 제한으로 맞설 수 있다는 보도도 있었습니다.",
+     "sources": [
+      {
+       "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite - Reuters",
+       "url": "https://za.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-4643949"
+      }
+     ],
+     "stars": 3
+    },
+    {
+     "text": "크리스마스 연휴라 거래량이 적고 시장 반응은 비교적 차분하다는 블룸버그 진단이 전해졌습니다.",
+     "sources": [
+      {
+       "title": "쿠바 공습 발표 5분 만에 美 선물 급락...삼전닉스도 낙폭 키워",
+       "url": "https://hankyung.com/article/202612286683i"
+      }
+     ],
+     "stars": 2
+    }
+   ],
+   "note": "공습과 법 발효 소식에 따른 일회성 반응일 가능성이 있지만, 1월 1일 수출통제법 발효와 중국의 대응 여부가 이어질 변수입니다. 정규장 개장 후 선물 낙폭이 유지되는지도 확인하세요."
+  },
+  {
+   "key": "vix",
+   "title": "VIX 16.9 (전날 14.8, +2.0)",
+   "tone": "neutral",
+   "cause": {
+    "text": "같은 두 악재(쿠바 공습, 대중 반도체 규제)로 나스닥 선물이 최대 1.4%까지 밀리며 불안이 커져 VIX가 14.8에서 16.9로 오른 것으로 보입니다. 달러와 미국 국채가 강세를 보인 점도 안전자산 선호를 보여줍니다.",
+    "sources": [
+     {
+      "title": "트럼프 쿠바 공습에 나스닥 선물 1%대 하락",
+      "url": "https://news.mtn.co.kr/article/2026122818272528841"
+     },
+     {
+      "title": "예상 밖 '쿠바 공습'에…달러 강세·나스닥 선물 1%대↓",
+      "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280177"
      }
     ],
     "stars": 5
    },
    "background": [
     {
-     "text": "트럼프 대통령이 중국 판매 제한을 엔비디아 블랙웰 등 고성능 칩에 맞춘 좁은 범위로 말해, 반도체 타격이 제한적일 것이라는 해석이 나왔습니다.",
+     "text": "공습 소식 전부터 대중 AI 반도체 수출 규제 우려로 선물이 약했다고 전해졌습니다.",
      "sources": [
       {
-       "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html"
+       "title": "트럼프 쿠바 공습에 나스닥 선물 1%대 하락",
+       "url": "https://news.mtn.co.kr/article/2026122818272528841"
       }
      ],
-     "stars": 3
+     "stars": 4
     },
     {
-     "text": "지난주 다우는 1.95%, S&P500은 1.78%, 나스닥종합은 1.20% 올랐지만 24일 거래량은 최근 평균을 크게 밑돌아 힘이 얼마나 단단한지는 더 봐야 합니다.",
+     "text": "비트코인이 3% 넘게 내리고 원/달러 환율이 한때 1,340원을 넘는 등 다른 시장도 위험 회피로 움직였지만, 국제유가는 비교적 안정적이었습니다.",
      "sources": [
       {
-       "title": "뉴욕증시, 연준 의사록·대중 AI 칩 규제 촉각…연말 랠리 시험대",
-       "url": "https://www.betanews.net/article/view/beta202612270004"
-      }
-     ],
-     "stars": 2
-    }
-   ],
-   "note": "휴전 연장은 한 번의 호재라 효과가 이어질지는 불확실합니다. 어제 정규장 마감 뒤 새 속보는 찾지 못했고, 30일 FOMC 의사록과 내년 1월 1일 AI 칩 법안 서명·거부권 시한을 확인하세요."
-  },
-  {
-   "key": "putCall",
-   "title": "풋콜 0.69 (전날 0.75, -0.06)",
-   "tone": "neutral",
-   "cause": {
-    "text": "반등이 이어지고 무역휴전 같은 불안 요인이 줄면서 하락에 대비한 풋옵션 수요가 줄어 풋콜이 0.75에서 0.69로 내려간 것으로 보입니다.",
-    "sources": [
-     {
-      "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html"
-     }
-    ],
-    "stars": 4
-   },
-   "background": [
-    {
-     "text": "연말 얇은 거래량 속에서 대형주 중심으로 오르며 헤지 필요성이 낮아졌다는 추정입니다. 옵션 거래 자체를 다룬 기사는 확인하지 못했습니다.",
-     "sources": [
-      {
-       "title": "뉴욕증시, 연준 의사록·대중 AI 칩 규제 촉각…연말 랠리 시험대",
-       "url": "https://www.betanews.net/article/view/beta202612270004"
-      }
-     ],
-     "stars": 2
-    }
-   ],
-   "note": "풋콜 하락은 낙관이 커졌다는 뜻이지만 연휴 거래량이 적어 수치가 쉽게 흔들릴 수 있습니다. 30일 의사록 전후로 다시 오르는지 보세요."
-  },
-  {
-   "key": "rsi",
-   "title": "QQQ RSI 59.8 (전날 51.7, +8.1)",
-   "tone": "neutral",
-   "cause": {
-    "text": "크리스마스 전후 이틀 연속 반등과 반도체·대형 기술주 상승으로 QQQ 가격이 올라 RSI가 51.7에서 59.8로 뛴 것으로 보입니다.",
-    "sources": [
-     {
-      "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html"
-     }
-    ],
-    "stars": 4
-   },
-   "background": [
-    {
-     "text": "이번 주 초 의회가 중국의 첨단 AI 칩 접근을 제한하는 법안을 통과시켜 반도체주가 먼저 내렸다가, 휴전 연장 소식에 되돌린 흐름입니다.",
-     "sources": [
-      {
-       "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html"
+       "title": "美 쿠바 공습에 달러 강세…비트코인 3% 넘게 하락",
+       "url": "https://m.news.nate.com/view/20261228n31167"
       }
      ],
      "stars": 3
     }
    ],
-   "note": "RSI 59.8은 과열 구간(보통 70 이상)과는 거리가 있습니다. 단기 흐름은 30일 FOMC 의사록과 AI 칩 법안 결과에 달려 있습니다."
+   "note": "VIX 기간 구조(비율 0.901)가 정상이라 공포가 크게 번진 단계는 아닙니다. 공습 이후 전개와 1월 1일 법 발효, 중국 대응을 지켜볼 필요가 있습니다."
   }
  ]
 }
