@@ -1,100 +1,66 @@
 {
- "at": 1798468269700,
- "headline": "미국의 쿠바 공습과 대중 반도체 수출통제법 발효 소식에 나스닥100 선물이 1% 안팎 밀리며 불안이 조금 커졌지만, VIX 기간 구조는 아직 정상 범위입니다.",
+ "at": 1798495269819,
+ "headline": "쿠바 공습, 대중 AI 반도체 수출통제법 발효, 트럼프의 연준 압박이 겹쳐 28일 나스닥은 0.38% 내리고 선물도 약세였지만, QQQ RSI는 앞선 연말 상승 흐름이 남아 63.6으로 올랐습니다.",
  "items": [
   {
-   "key": "putCall",
-   "title": "풋콜 0.73 (전날 0.69, +0.04)",
+   "key": "rsi",
+   "title": "QQQ RSI 63.6 (전날 59.8, +3.8)",
    "tone": "neutral",
    "cause": {
-    "text": "28일 장 시작 전 미국의 쿠바 공습과 대중 반도체 수출통제법 발효 소식으로 선물이 내리자, 하락에 대비하는 풋옵션 수요가 조금 늘어 풋콜이 0.69에서 0.73으로 오른 것으로 보입니다. 다만 기사들이 풋콜 수치를 직접 다루지는 않아 추정입니다.",
+    "text": "RSI는 최근 며칠간 오른 폭이 내린 폭보다 컸다는 뜻이라, 63.6으로의 상승은 앞선 연말 강세(산타랠리) 흐름이 반영된 결과로 보입니다. 반면 28일(현지시간) 나스닥은 쿠바 공습과 대중 반도체 규제 우려로 0.38% 내린 2만5090.63에 마감해, 이 하락은 RSI에 아직 크게 반영되지 않았거나 다음 값부터 반영될 수 있습니다(기사에서 RSI 변화를 직접 설명한 내용은 확인하지 못했습니다).",
     "sources": [
      {
-      "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment"
+      "title": "뉴욕증시, 미국 쿠바 공격ㆍ대중 반도체 규제에 하락⋯나스닥 0.38%↓ [상보] - 이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2666084"
      },
      {
-      "title": "Futures Fall After Trump Strikes Cuba and Refuses to Veto China Chip Bill - TipRanks",
-      "url": "https://www.tipranks.com/news/futures-fall-as-trump-lets-china-chip-bill-advance-and-attacks-cuba"
+      "title": "트럼프의 쿠바 공습…산타랠리 급제동 [박신영의 개장전 요것만]",
+      "url": "https://www.hankyung.com/article/202612297029i"
      }
     ],
-    "stars": 4
+    "stars": 3
    },
    "background": [
     {
-     "text": "엔비디아, 인텔, AMD, 마이크론 등 반도체주가 장 시작 전 내렸고 엔비디아는 보도에 따라 약 2~2.7% 하락했습니다.",
+     "text": "트럼프 대통령이 28일 쿠바 아바나 항구의 해군 시설과 군 조선소를 정밀 타격했다고 밝혔고, 이 소식에 나스닥 선물이 내리고 달러는 강세, 비트코인은 하락했습니다.",
      "sources": [
       {
-       "title": "Nasdaq Futures Fall Over 1% as US Strikes Cuba; China Chip Export Curbs Put Technology Stocks Under Pressure",
-       "url": "https://www.kotakneo.com/news/global-markets/nasdaq-futures-fall-over-1-percent-as-us-strikes-cuba-china-chip-export-curbs-put-technology-stocks-under-pressure/"
+       "title": "미국 쿠바 공습에 미국증시 나스닥 선물 하락…엔비디아·마이크론 약세, 한국증시 영향은",
+       "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312208"
+      },
+      {
+       "title": "미국, 쿠바 공습에 증시·비트코인 동반 하락",
+       "url": "https://www.blockmedia.co.kr/archives/1184396"
+      }
+     ],
+     "stars": 5
+    },
+    {
+     "text": "트럼프 대통령이 중국 대상 첨단 반도체 수출통제법에 서명하지 않되 법이 발효되도록 두기로 하면서, 마이크론이 1.81% 내리는 등 반도체주에 부담이 됐습니다.",
+     "sources": [
+      {
+       "title": "뉴욕증시, 미국 쿠바 공격ㆍ대중 반도체 규제에 하락⋯나스닥 0.38%↓ [상보] - 이투데이",
+       "url": "https://www.etoday.co.kr/news/view/2666084"
       }
      ],
      "stars": 4
     },
     {
-     "text": "수출통제법은 1월 1일 발효가 유력하고 중국에 파는 첨단 AI 칩·장비 규제를 강화하는 내용이며, 중국이 희토류 수출 제한으로 맞설 수 있다는 보도도 있었습니다.",
+     "text": "트럼프 대통령이 연준을 미국의 가장 위험한 적이라 부르며 금리 인하를 다시 압박했지만, 연준은 12월 9일 금리를 0.25%포인트 올려 4.00~4.25%로 정한 상태라 금리 부담은 이어지고 있습니다.",
      "sources": [
       {
-       "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite - Reuters",
-       "url": "https://za.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-4643949"
-      }
-     ],
-     "stars": 3
-    },
-    {
-     "text": "크리스마스 연휴라 거래량이 적고 시장 반응은 비교적 차분하다는 블룸버그 진단이 전해졌습니다.",
-     "sources": [
+       "title": "트럼프 “美 가장 위험한 적은 연준”…금리 인하 재차 압박",
+       "url": "https://www.metroseoul.co.kr/article/20261228500892"
+      },
       {
-       "title": "쿠바 공습 발표 5분 만에 美 선물 급락...삼전닉스도 낙폭 키워",
-       "url": "https://hankyung.com/article/202612286683i"
-      }
-     ],
-     "stars": 2
-    }
-   ],
-   "note": "공습과 법 발효 소식에 따른 일회성 반응일 가능성이 있지만, 1월 1일 수출통제법 발효와 중국의 대응 여부가 이어질 변수입니다. 정규장 개장 후 선물 낙폭이 유지되는지도 확인하세요."
-  },
-  {
-   "key": "vix",
-   "title": "VIX 16.9 (전날 14.8, +2.0)",
-   "tone": "neutral",
-   "cause": {
-    "text": "같은 두 악재(쿠바 공습, 대중 반도체 규제)로 나스닥 선물이 최대 1.4%까지 밀리며 불안이 커져 VIX가 14.8에서 16.9로 오른 것으로 보입니다. 달러와 미국 국채가 강세를 보인 점도 안전자산 선호를 보여줍니다.",
-    "sources": [
-     {
-      "title": "트럼프 쿠바 공습에 나스닥 선물 1%대 하락",
-      "url": "https://news.mtn.co.kr/article/2026122818272528841"
-     },
-     {
-      "title": "예상 밖 '쿠바 공습'에…달러 강세·나스닥 선물 1%대↓",
-      "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280177"
-     }
-    ],
-    "stars": 5
-   },
-   "background": [
-    {
-     "text": "공습 소식 전부터 대중 AI 반도체 수출 규제 우려로 선물이 약했다고 전해졌습니다.",
-     "sources": [
-      {
-       "title": "트럼프 쿠바 공습에 나스닥 선물 1%대 하락",
-       "url": "https://news.mtn.co.kr/article/2026122818272528841"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "비트코인이 3% 넘게 내리고 원/달러 환율이 한때 1,340원을 넘는 등 다른 시장도 위험 회피로 움직였지만, 국제유가는 비교적 안정적이었습니다.",
-     "sources": [
-      {
-       "title": "美 쿠바 공습에 달러 강세…비트코인 3% 넘게 하락",
-       "url": "https://m.news.nate.com/view/20261228n31167"
+       "title": "트럼프 \"中·러 아닌 연준이 美 최대의 적\"…금리 인하 재차 압박 - 파이낸셜뉴스",
+       "url": "https://www.fnnews.com/news/202612281241506131"
       }
      ],
      "stars": 3
     }
    ],
-   "note": "VIX 기간 구조(비율 0.901)가 정상이라 공포가 크게 번진 단계는 아닙니다. 공습 이후 전개와 1월 1일 법 발효, 중국 대응을 지켜볼 필요가 있습니다."
+   "note": "쿠바 공습과 반도체 규제는 단발 이벤트일 수도, 지정학·미중 갈등으로 이어질 수도 있어 아직 단정하기 어렵습니다. 선물 흐름, 쿠바 관련 추가 소식, 반도체 규제 후속 조치와 연준 관련 발언을 확인해 보시기 바랍니다."
   }
  ]
 }
