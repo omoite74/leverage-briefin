@@ -1,66 +1,58 @@
 {
- "at": 1798495269819,
- "headline": "쿠바 공습, 대중 AI 반도체 수출통제법 발효, 트럼프의 연준 압박이 겹쳐 28일 나스닥은 0.38% 내리고 선물도 약세였지만, QQQ RSI는 앞선 연말 상승 흐름이 남아 63.6으로 올랐습니다.",
+ "at": 1798554641832,
+ "headline": "미국의 쿠바 공습과 반도체 수출통제로 나스닥이 0.4% 내렸지만 낙폭을 줄였고, 아시아 시간대 선물은 보합권이라 풋콜 비율도 0.67로 낮아져 헤지 수요가 다소 줄어든 모습입니다.",
  "items": [
   {
-   "key": "rsi",
-   "title": "QQQ RSI 63.6 (전날 59.8, +3.8)",
+   "key": "putCall",
+   "title": "풋콜 0.67 (전날 0.71, -0.04)",
    "tone": "neutral",
    "cause": {
-    "text": "RSI는 최근 며칠간 오른 폭이 내린 폭보다 컸다는 뜻이라, 63.6으로의 상승은 앞선 연말 강세(산타랠리) 흐름이 반영된 결과로 보입니다. 반면 28일(현지시간) 나스닥은 쿠바 공습과 대중 반도체 규제 우려로 0.38% 내린 2만5090.63에 마감해, 이 하락은 RSI에 아직 크게 반영되지 않았거나 다음 값부터 반영될 수 있습니다(기사에서 RSI 변화를 직접 설명한 내용은 확인하지 못했습니다).",
+    "text": "공습 직후 나스닥이 장중 1.2%까지 밀렸다가 낙폭을 크게 줄였고, 유가도 잠깐 오른 뒤 되밀리면서 '충격이 크지 않다'는 인식이 퍼져 하락에 대비한 풋 매수 쏠림이 약해진 것으로 보입니다. 다만 풋콜 비율을 직접 설명한 기사는 찾지 못했습니다.",
     "sources": [
      {
-      "title": "뉴욕증시, 미국 쿠바 공격ㆍ대중 반도체 규제에 하락⋯나스닥 0.38%↓ [상보] - 이투데이",
-      "url": "https://www.etoday.co.kr/news/view/2666084"
+      "title": "Cuba Strike, Chip Curbs Drag Wall Street Lower; Nasdaq Falls 0.4%",
+      "url": "https://en.sedaily.com/world/2026/12/29/cuba-strike-chip-curbs-drag-wall-street-lower-nasdaq-falls"
      },
      {
-      "title": "트럼프의 쿠바 공습…산타랠리 급제동 [박신영의 개장전 요것만]",
-      "url": "https://www.hankyung.com/article/202612297029i"
+      "title": "Stock market sinks after U.S. airstrikes against Cuba",
+      "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
      }
     ],
-    "stars": 3
+    "stars": 4
    },
    "background": [
     {
-     "text": "트럼프 대통령이 28일 쿠바 아바나 항구의 해군 시설과 군 조선소를 정밀 타격했다고 밝혔고, 이 소식에 나스닥 선물이 내리고 달러는 강세, 비트코인은 하락했습니다.",
+     "text": "쿠바는 주요 산유국이 아니고 에너지 공급 위험이 작다고 보는 시각이 있어 지정학 불안이 오래가지 않았습니다.",
      "sources": [
       {
-       "title": "미국 쿠바 공습에 미국증시 나스닥 선물 하락…엔비디아·마이크론 약세, 한국증시 영향은",
-       "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312208"
-      },
-      {
-       "title": "미국, 쿠바 공습에 증시·비트코인 동반 하락",
-       "url": "https://www.blockmedia.co.kr/archives/1184396"
-      }
-     ],
-     "stars": 5
-    },
-    {
-     "text": "트럼프 대통령이 중국 대상 첨단 반도체 수출통제법에 서명하지 않되 법이 발효되도록 두기로 하면서, 마이크론이 1.81% 내리는 등 반도체주에 부담이 됐습니다.",
-     "sources": [
-      {
-       "title": "뉴욕증시, 미국 쿠바 공격ㆍ대중 반도체 규제에 하락⋯나스닥 0.38%↓ [상보] - 이투데이",
-       "url": "https://www.etoday.co.kr/news/view/2666084"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "트럼프 대통령이 연준을 미국의 가장 위험한 적이라 부르며 금리 인하를 다시 압박했지만, 연준은 12월 9일 금리를 0.25%포인트 올려 4.00~4.25%로 정한 상태라 금리 부담은 이어지고 있습니다.",
-     "sources": [
-      {
-       "title": "트럼프 “美 가장 위험한 적은 연준”…금리 인하 재차 압박",
-       "url": "https://www.metroseoul.co.kr/article/20261228500892"
-      },
-      {
-       "title": "트럼프 \"中·러 아닌 연준이 美 최대의 적\"…금리 인하 재차 압박 - 파이낸셜뉴스",
-       "url": "https://www.fnnews.com/news/202612281241506131"
+       "title": "Stock market sinks after U.S. airstrikes against Cuba",
+       "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
       }
      ],
      "stars": 3
+    },
+    {
+     "text": "대중국 반도체 수출통제 이슈가 있었지만 필라델피아 반도체지수는 0.8% 올라 반도체 쪽 불안도 한풀 꺾였습니다.",
+     "sources": [
+      {
+       "title": "Cuba Strike, Chip Curbs Drag Wall Street Lower; Nasdaq Falls 0.4%",
+       "url": "https://en.sedaily.com/world/2026/12/29/cuba-strike-chip-curbs-drag-wall-street-lower-nasdaq-falls"
+      }
+     ],
+     "stars": 3
+    },
+    {
+     "text": "연준이 12월에 금리를 4.00~4.25%로 올렸고 추가 인상 기대가 남아 있어, 연말 거래가 한산한 가운데서도 금리 부담은 계속 시장의 변수입니다.",
+     "sources": [
+      {
+       "title": "Wall Street Slips as Cuba Strike, Fed Hikes Pressure Markets",
+       "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-28-2026-cuba-strike-and-chip-bill-send-dow-and-nasdaq-lower/"
+      }
+     ],
+     "stars": 2
     }
    ],
-   "note": "쿠바 공습과 반도체 규제는 단발 이벤트일 수도, 지정학·미중 갈등으로 이어질 수도 있어 아직 단정하기 어렵습니다. 선물 흐름, 쿠바 관련 추가 소식, 반도체 규제 후속 조치와 연준 관련 발언을 확인해 보시기 바랍니다."
+   "note": "공습 충격이 빨리 가라앉아 생긴 일시적 변화일 가능성이 큽니다. 앞으로 연준 12월 회의록(수요일 공개 예정), 쿠바 상황 추가 전개, 반도체 수출통제 후속 소식을 확인하시면 좋습니다."
   }
  ]
 }
