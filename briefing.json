@@ -1,104 +1,49 @@
 {
- "at": 1798581693807,
- "headline": "미국 10년물 국채금리가 5%를 넘고 AI·반도체 불안과 구글 해킹까지 겹쳐 나스닥이 이틀 연속 내렸지만, 공포탐욕은 49로 중립을 지켰습니다.",
+ "at": 1798641047710,
+ "headline": "연준 의사록 공개와 금리 인상 경계감 속에서도 옵션 시장의 풋콜 비율은 0.66으로 낮아져, 하락 대비보다 상승 베팅이 더 많은 모습입니다.",
  "items": [
   {
-   "key": "fearGreed",
-   "title": "공포탐욕 49 중립 (전날 52, -3)",
+   "key": "putCall",
+   "title": "풋콜 0.66 (전날 0.73, -0.07)",
    "tone": "neutral",
    "cause": {
-    "text": "12월 29일 10년물 국채금리가 장중 5.105%까지 올라 12월 4일 이후 최고가 되었고 나스닥이 0.62% 내리며 이틀 연속 약세를 보인 것이, 공포탐욕을 52에서 49로 낮춘 것으로 보입니다.",
+    "text": "풋콜 비율이 0.73에서 0.66으로 내려간 것은 연말 단축 거래 속에 하락 대비용 풋 거래가 줄고 콜 거래 비중이 늘었기 때문으로 보입니다. 다만 이 수치 변화를 직접 설명하는 기사는 찾지 못해, 추정입니다.",
     "sources": [
      {
-      "title": "U.S. Treasury Yield Tops 5% on AI Investment Worries; Nasdaq Falls 0.66%",
-      "url": "https://en.sedaily.com/world/2026/12/30/us-treasury-yield-tops-5-percent-on-ai-investment-worries"
-     },
-     {
-      "title": "구글 해킹·국채금리 부담에 뉴욕증시 이틀째 하락-[글로벌 마감 시황]",
-      "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300006"
+      "title": "CBOE 일별 시장통계 (2026-12-04)",
+      "url": "https://www.cboe.com/markets/us/options/market-statistics/daily?dt=2026-12-04"
      }
     ],
-    "stars": 5
+    "stars": 3
    },
    "background": [
     {
-     "text": "440억 달러 규모 7년물 국채 입찰의 응찰률이 2.3배로 2021년 12월 이후 가장 낮아, 국채 공급 부담이 장기금리를 끌어올린 것으로 보도됐습니다.",
+     "text": "12월 28일 개장 전 나스닥100 선물이 0.97% 하락하고 VIX가 17.18로 올랐는데, 트럼프 대통령이 중국 대상 반도체 수출 통제 강화법에 서명 없이 발효를 두면서 기술주 부담이 커졌다는 보도가 있었습니다.",
      "sources": [
       {
-       "title": "구글 해킹·국채금리 부담에 뉴욕증시 이틀째 하락-[글로벌 마감 시황]",
-       "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300006"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "AI 인프라에 쓴 빚을 빅테크가 회수할 수 있을지 의문이 이어지는 가운데, 구글이 제미나이 모델 코드 유출을 밝혀 알파벳이 1.59% 내렸습니다.",
-     "sources": [
-      {
-       "title": "U.S. Treasury Yield Tops 5% on AI Investment Worries; Nasdaq Falls 0.66%",
-       "url": "https://en.sedaily.com/world/2026/12/30/us-treasury-yield-tops-5-percent-on-ai-investment-worries"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "쿠바 공습과 대중국 반도체 규제 우려도 거론됐지만, 시장 영향은 제한적이었다는 평가가 있습니다.",
-     "sources": [
-      {
-       "title": "Stocks Drop as Treasury Yields Rise: Stock Market Today",
-       "url": "https://www.kiplinger.com/investing/stocks/stocks-drop-as-treasury-yields-rise-stock-market-today"
-      },
-      {
-       "title": "Wall Street slides as Treasury yields stay above 5%",
-       "url": "https://www.newsminimalist.com/articles/wall-street-slides-as-treasury-yields-stay-above-5percent-685b167b"
-      }
-     ],
-     "stars": 2
-    }
-   ],
-   "note": "금리와 AI 불안이 겹친 흐름이라 하루로 끝날지는 아직 알 수 없습니다. 12월 30일 공개되는 12월 FOMC 의사록과 10년물 5% 유지 여부를 확인하세요. 이번 조사에서 장 마감 후 나스닥 선물 소식은 찾지 못했습니다."
-  },
-  {
-   "key": "rsi",
-   "title": "QQQ RSI 60.0 (전날 63.6, -3.6)",
-   "tone": "neutral",
-   "cause": {
-    "text": "QQQ가 이틀 연속 내리면서(나스닥 -0.62%, 필라델피아 반도체지수 -1.94%, 엔비디아 -1.23%) 최근 상승 힘이 약해져 RSI가 63.6에서 60.0으로 내려간 것으로 보입니다. 반도체와 대형 기술주 약세가 직접 원인으로 보입니다.",
-    "sources": [
-     {
-      "title": "구글 해킹·국채금리 부담에 뉴욕증시 이틀째 하락-[글로벌 마감 시황]",
-      "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300006"
-     },
-     {
-      "title": "[뉴욕증시 마감] 기술주 부진에 나스닥 0.61%↓…산타랠리 기대 약화",
-      "url": "https://www.blockmedia.co.kr/archives/1184893"
-     }
-    ],
-    "stars": 5
-   },
-   "background": [
-    {
-     "text": "미 국방부가 창신메모리를 '중국 군사기업' 명단에서 제외하면서 경쟁 심화 우려가 커져 마이크론이 4.5% 내려 7거래일 연속 하락했습니다.",
-     "sources": [
-      {
-       "title": "구글 해킹·국채금리 부담에 뉴욕증시 이틀째 하락-[글로벌 마감 시황]",
-       "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300006"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "금리 상승은 성장주 가치를 낮추는 부담이라 기술·통신 업종이 가장 약했습니다.",
-     "sources": [
-      {
-       "title": "Stocks Drop as Treasury Yields Rise: Stock Market Today",
-       "url": "https://www.kiplinger.com/investing/stocks/stocks-drop-as-treasury-yields-rise-stock-market-today"
+       "title": "Stock Market Today: Nasdaq and Dow futures slip after Trump clears path for China chip curbs",
+       "url": "https://journalarta.com/en/2026/12/28/stock-market-today-nasdaq-and-dow-futures-slip-after-trump-clears-path-for-china-chip-curbs/"
       }
      ],
      "stars": 3
+    },
+    {
+     "text": "한국 시간 12월 31일 새벽(미국 동부 12월 30일 오후 2시)에 연준 의사록이 공개될 예정이어서, 금리 인상 단서를 경계하는 분위기가 시장에 있습니다.",
+     "sources": [
+      {
+       "title": "Stock Market Today: Nasdaq and Dow futures slip after Trump clears path for China chip curbs",
+       "url": "https://journalarta.com/en/2026/12/28/stock-market-today-nasdaq-and-dow-futures-slip-after-trump-clears-path-for-china-chip-curbs/"
+      }
+     ],
+     "stars": 4
+    },
+    {
+     "text": "현재 VIX 기간 구조는 정상(비율 0.845)이라, 옵션 시장에서 공포가 크게 번지지 않은 국면과 풋콜 비율 하락이 같은 방향으로 보입니다.",
+     "sources": [],
+     "stars": 2
     }
    ],
-   "note": "RSI 60은 아직 과열도 침체도 아닌 중간대입니다. 12월 30일 FOMC 의사록과 반도체주 반등 여부가 다음 확인거리입니다."
+   "note": "풋콜 비율은 하루 단위로 흔들리기 쉬워 일회성 변동일 수 있습니다. 확인할 일정은 한국 시간 12월 31일 새벽의 연준 의사록 공개와 연초 수출통제법 발효(1월 1일)입니다. 검색으로 12월 29~30일 장 마감 후 속보와 당일 풋콜 원인 기사는 확인하지 못했습니다."
   }
  ]
 }
