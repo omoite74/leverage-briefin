@@ -1,104 +1,133 @@
 {
- "at": 1798668059087,
- "headline": "연준 의사록의 추가 인상 신호와 국채금리 5% 부담, AI 반도체 우려로 나스닥이 사흘째 내리며 공포탐욕은 공포권(44)으로, QQQ RSI는 56.3으로 내려왔습니다.",
+ "at": 1798727500359,
+ "headline": "연준 의사록의 추가 금리 인상 신호와 AI 우려로 미국 증시가 3거래일 연속 밀렸고, 31일 장 전에는 이란 공습 검토 보도에 유가와 금리가 오르며 선물도 약했습니다.",
  "items": [
   {
    "key": "fearGreed",
-   "title": "공포탐욕 44 공포 (전날 49, -5)",
+   "title": "공포탐욕 47 중립 (전날 44, +3)",
    "tone": "neutral",
    "cause": {
-    "text": "12월 30일 공개된 연준 의사록에서 거의 모든 위원이 추가 금리 인상이 적절하다고 본 것으로 알려지면서 증시가 사흘 연속 내렸고(나스닥100 -0.72%, VIX +8.3%), 이 영향으로 공포탐욕이 49에서 44로 내려간 것으로 보입니다. 장 마감 뒤 새 속보나 선물 동향은 확인하지 못했습니다.",
+    "text": "공포탐욕 지수가 44에서 47로 소폭 올라 중립권에 머물렀습니다. 같은 기간 증시는 3거래일 연속 내렸고 31일 장 전 선물도 약했기 때문에, 이 반등은 시장 분위기가 좋아졌다기보다 지수를 이루는 일부 항목의 변화로 보입니다. 이 부분은 기사로 직접 확인하지 못했습니다.",
     "sources": [
      {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
-     },
-     {
-      "title": "[뉴욕증시] 연준 추가 인상 예고 속 사흘 내리 하락…엔비디아, 2.5%↓ - 파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612310619177433"
+      "title": "Wall Street's last test of 2026 (CNBC)",
+      "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
      }
     ],
-    "stars": 5
+    "stars": 2
    },
    "background": [
     {
-     "text": "10년물 국채금리가 약 5.06%까지 올라 주식에 부담을 줬고, 달러는 22개월 최고 수준으로 보도됐습니다.",
+     "text": "12월 FOMC 의사록에서 거의 모든 위원이 2027년 추가 금리 인상이 필요하다고 봤고, 일부는 50bp 인상도 검토했다고 전해졌습니다.",
      "sources": [
       {
-       "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+       "title": "Wall Street's last test of 2026 (CNBC)",
+       "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+      },
+      {
+       "title": "Fed December minutes signal more rate hikes in 2027 amid inflation concern",
+       "url": "https://business-standard.com/amp/world-news/fed-december-minutes-signal-more-rate-hikes-in-2027-amid-inflation-concern-126123100141_1.html"
       }
      ],
      "stars": 4
     },
     {
-     "text": "오라클의 OpenAI 전용 칩 구매 보도로 엔비디아가 2.46% 내리는 등 반도체주가 약했고, 중국 대상 칩 수출 규제 법안도 올해 안에 법이 될 예정이라 부담이 이어졌습니다.",
+     "text": "30일 다우는 약 1%, S&P500과 나스닥은 각각 0.8% 내렸고, S&P500에는 약세 신호인 '데스크로스'가 나타나 산타랠리 기대가 꺾였습니다.",
      "sources": [
       {
-       "title": "[뉴욕증시] 연준 추가 인상 예고 속 사흘 내리 하락…엔비디아, 2.5%↓ - 파이낸셜뉴스",
-       "url": "https://www.fnnews.com/news/202612310619177433"
+       "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
       }
      ],
      "stars": 3
     },
     {
-     "text": "S&P500에 '데스크로스' 신호가 나타나고 연말 산타랠리 기대가 약해진 점도 심리를 눌렀다는 보도가 있습니다.",
-     "sources": [
-      {
-       "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
-      }
-     ],
+     "text": "VIX 기간 구조는 정상(0.919)이라 단기 공포가 급하게 커진 상태는 아닙니다.",
+     "sources": [],
      "stars": 2
     }
    ],
-   "note": "의사록은 이미 나온 재료라 일회성 성격이 크지만, 금리 인상 기대와 국채금리 5% 부담은 이어질 수 있습니다. 오늘(12/31)이 올해 마지막 거래일이고, 1월 1일은 휴장, 1월 4일 거래가 재개됩니다."
+   "note": "일회성보다 금리 인상 기조가 이어지는 흐름 속의 작은 변화로 보입니다. 31일 신규 실업수당 청구(예상 19만 건)와 2027년 1월 26~27일 FOMC를 확인하세요."
   },
   {
-   "key": "rsi",
-   "title": "QQQ RSI 56.3 (전날 60.0, -3.7)",
+   "key": "putCall",
+   "title": "풋콜 0.72 (전날 0.75, -0.03)",
    "tone": "neutral",
    "cause": {
-    "text": "QQQ가 사흘 연속 내리면서 단기 상승 강도를 재는 RSI가 60.0에서 56.3으로 낮아진 것으로 보입니다. 같은 원인인 연준 추가 인상 신호와 기술주 약세 때문입니다.",
-    "sources": [
-     {
-      "title": "뉴욕증시 사흘째 하락…다우 493포인트 내려 5만선 붕괴 - 경북매일",
-      "url": "https://www.kbmaeil.com/article/20261231500024"
-     },
-     {
-      "title": "[뉴욕증시] 연준 추가 인상 예고 속 사흘 내리 하락…엔비디아, 2.5%↓ - 파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612310619177433"
-     }
-    ],
-    "stars": 5
+    "text": "풋콜 비율이 0.75에서 0.72로 조금 내려, 하락에 대비한 풋 매수 비중이 약간 줄어든 것으로 보입니다. 다만 이 변화의 직접 원인을 설명한 기사는 찾지 못했습니다.",
+    "sources": [],
+    "stars": 2
    },
    "background": [
     {
-     "text": "엔비디아(-2.46%), 마이크론, 브로드컴 등 대형 반도체주가 함께 밀리며 나스닥100 하락폭(-0.72%)을 키웠습니다.",
+     "text": "연말 마지막 거래일을 앞두고 증시가 3거래일 연속 하락한 가운데서도 옵션 수치 변화는 크지 않았습니다.",
      "sources": [
       {
-       "title": "[뉴욕증시] 연준 추가 인상 예고 속 사흘 내리 하락…엔비디아, 2.5%↓ - 파이낸셜뉴스",
-       "url": "https://www.fnnews.com/news/202612310619177433"
+       "title": "Wall Street's last test of 2026 (CNBC)",
+       "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+      }
+     ],
+     "stars": 2
+    },
+    {
+     "text": "0.72는 극단적인 풋 쏠림과는 거리가 있어, 시장이 매파적 의사록과 AI 우려를 아직 큰 공포로 받아들이지는 않았다는 뜻으로 읽힙니다.",
+     "sources": [],
+     "stars": 2
+    }
+   ],
+   "note": "하루 변화폭이 작아 일회성 잡음일 가능성이 큽니다. 새해 거래가 시작되고 1월 FOMC가 가까워질 때 풋 수요가 늘어나는지 보시면 됩니다."
+  },
+  {
+   "key": "rsi",
+   "title": "QQQ RSI 66.7 (전날 56.3, +10.4)",
+   "tone": "neutral",
+   "cause": {
+    "text": "QQQ RSI가 56.3에서 66.7로 크게 올랐지만, 같은 기간 나스닥이 3거래일 연속 내렸다는 보도와는 방향이 맞지 않습니다. 정확한 원인은 기사로 확인하지 못했고, 이 값의 계산 시점이나 기준이 보도 시점과 다를 수 있어 보입니다.",
+    "sources": [
+     {
+      "title": "Wall Street's last test of 2026 (CNBC)",
+      "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+     }
+    ],
+    "stars": 2
+   },
+   "background": [
+    {
+     "text": "30일 나스닥은 엔비디아와 메타가 장중 약 2% 내리며 하락을 이끌었고, 올해 누적 상승률은 6.4%입니다.",
+     "sources": [
+      {
+       "title": "Stock market today (Yahoo Finance)",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+      }
+     ],
+     "stars": 3
+    },
+    {
+     "text": "30일 장 마감 뒤 31일 장 전에는 트럼프 대통령의 이란 추가 타격 검토 보도로 유가가 급등했고, 브렌트유는 5.7% 올라 89.14달러, 10년물 국채금리는 5.13%까지 올랐으며 나스닥100 선물은 약 0.4~0.5% 내렸습니다.",
+     "sources": [
+      {
+       "title": "Wall Street Breakfast Podcast: Oil Jumps On Reports Of Possible Iran Strikes",
+       "url": "https://seekingalpha.com/article/4981307-wall-street-breakfast-podcast-oil-jumps-on-reports-of-possible-iran-strikes"
+      },
+      {
+       "title": "Fed hawkishness, Iran tensions and copper tariffs - What's moving markets",
+       "url": "https://au.investing.com/news/economy-news/fed-hawkishness-iran-tensions-and-copper-tariffs--whats-moving-markets-4859139"
       }
      ],
      "stars": 4
     },
     {
-     "text": "구글(알파벳)이 제미나이 소스코드 해킹을 공개해 1.23% 내린 점과 스페이스X의 AI 무단 활용 보도도 기술주 분위기에 부담이었습니다.",
+     "text": "미국이 정제구리에 15% 관세를 부과한다고 발표해 프리포트맥모란이 14% 오르는 등 구리 관련주가 급등했지만, 나스닥100 전체와는 거리가 있는 소재주 이야기입니다.",
      "sources": [
       {
-       "title": "[뉴욕증시] 연준 추가 인상 예고 속 사흘 내리 하락…엔비디아, 2.5%↓ - 파이낸셜뉴스",
-       "url": "https://www.fnnews.com/news/202612310619177433"
-      },
-      {
-       "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+       "title": "Wall Street's last test of 2026 (CNBC)",
+       "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
       }
      ],
-     "stars": 2
+     "stars": 1
     }
    ],
-   "note": "RSI는 56.3으로 아직 중립 구간이라 급락 신호는 아닙니다. 다만 하락이 이어지면 더 낮아질 수 있어 오늘 마지막 거래일 움직임과 1월 4일 재개장 흐름을 확인할 필요가 있습니다."
+   "note": "RSI는 과거 가격을 반영하는 느린 지표라 하락이 이어지면 빠르게 내려올 수 있습니다. 이란 관련 뉴스, 유가, 10년물 금리 5% 위 유지 여부, 1월 26~27일 FOMC를 확인하세요."
   }
  ]
 }
