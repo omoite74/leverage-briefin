@@ -1,133 +1,161 @@
 {
- "at": 1798727500359,
- "headline": "연준 의사록의 추가 금리 인상 신호와 AI 우려로 미국 증시가 3거래일 연속 밀렸고, 31일 장 전에는 이란 공습 검토 보도에 유가와 금리가 오르며 선물도 약했습니다.",
+ "at": 1798754452908,
+ "headline": "장 마감 뒤 새 속보는 확인되지 않았고, 이란 재공습 검토 보도와 연준 추가 인상 신호로 유가·금리가 뛰면서 뉴욕증시가 4거래일 연속 내렸습니다.",
  "items": [
   {
    "key": "fearGreed",
-   "title": "공포탐욕 47 중립 (전날 44, +3)",
+   "title": "공포탐욕 41 공포 (전날 44, -3)",
    "tone": "neutral",
    "cause": {
-    "text": "공포탐욕 지수가 44에서 47로 소폭 올라 중립권에 머물렀습니다. 같은 기간 증시는 3거래일 연속 내렸고 31일 장 전 선물도 약했기 때문에, 이 반등은 시장 분위기가 좋아졌다기보다 지수를 이루는 일부 항목의 변화로 보입니다. 이 부분은 기사로 직접 확인하지 못했습니다.",
+    "text": "뉴욕타임스의 '백악관이 이란 대규모 공습 재개를 검토 중'이라는 보도로 유가와 금리가 함께 뛰고 증시가 4일째 내려, 공포탐욕 지수가 44에서 41로 내려간 것으로 보입니다. 장 마감 뒤 새로 나온 큰 속보는 이번 검색에서 확인하지 못했습니다.",
     "sources": [
      {
-      "title": "Wall Street's last test of 2026 (CNBC)",
-      "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+      "title": "[뉴욕증시] 이란 공습설·유가 폭등에 나스닥 236P 하락 …'산타 랠리' 실종 - 글로벌이코노믹",
+      "url": "https://www.g-enews.com/article/World/2027/01/20270101063824929e250e8e188_1"
+     },
+     {
+      "title": "[뉴욕증시 마감] 이란 공습 우려에 나흘째 하락…S&P500 연간 6% 하회",
+      "url": "https://www.blockmedia.co.kr/archives/1185845"
      }
     ],
-    "stars": 2
+    "stars": 5
    },
    "background": [
     {
-     "text": "12월 FOMC 의사록에서 거의 모든 위원이 2027년 추가 금리 인상이 필요하다고 봤고, 일부는 50bp 인상도 검토했다고 전해졌습니다.",
+     "text": "12월 연준 회의록에서 추가 금리 인상이 적절하다는 분위기가 확인됐고, 10년물 국채금리가 5.20%로 올라 연말 기준 2001년 이후 처음 5%를 넘겼습니다(CNBC).",
      "sources": [
       {
-       "title": "Wall Street's last test of 2026 (CNBC)",
-       "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
-      },
-      {
-       "title": "Fed December minutes signal more rate hikes in 2027 amid inflation concern",
-       "url": "https://business-standard.com/amp/world-news/fed-december-minutes-signal-more-rate-hikes-in-2027-amid-inflation-concern-126123100141_1.html"
+       "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+       "url": "https://cnbc.com/2026/12/31/treasury-yields-iran-war.html"
       }
      ],
      "stars": 4
     },
     {
-     "text": "30일 다우는 약 1%, S&P500과 나스닥은 각각 0.8% 내렸고, S&P500에는 약세 신호인 '데스크로스'가 나타나 산타랠리 기대가 꺾였습니다.",
+     "text": "기대했던 연말 '산타 랠리'가 나오지 않았고, AI 투자 지속 가능성과 고금리 장기화 걱정도 투자 심리를 눌렀습니다.",
      "sources": [
       {
-       "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+       "title": "[뉴욕증시 마감] 이란 공습 우려에 나흘째 하락…S&P500 연간 6% 하회",
+       "url": "https://www.blockmedia.co.kr/archives/1185845"
       }
      ],
      "stars": 3
     },
     {
-     "text": "VIX 기간 구조는 정상(0.919)이라 단기 공포가 급하게 커진 상태는 아닙니다.",
-     "sources": [],
-     "stars": 2
-    }
-   ],
-   "note": "일회성보다 금리 인상 기조가 이어지는 흐름 속의 작은 변화로 보입니다. 31일 신규 실업수당 청구(예상 19만 건)와 2027년 1월 26~27일 FOMC를 확인하세요."
-  },
-  {
-   "key": "putCall",
-   "title": "풋콜 0.72 (전날 0.75, -0.03)",
-   "tone": "neutral",
-   "cause": {
-    "text": "풋콜 비율이 0.75에서 0.72로 조금 내려, 하락에 대비한 풋 매수 비중이 약간 줄어든 것으로 보입니다. 다만 이 변화의 직접 원인을 설명한 기사는 찾지 못했습니다.",
-    "sources": [],
-    "stars": 2
-   },
-   "background": [
-    {
-     "text": "연말 마지막 거래일을 앞두고 증시가 3거래일 연속 하락한 가운데서도 옵션 수치 변화는 크지 않았습니다.",
+     "text": "트럼프 대통령이 정제 구리에 2027년 1월 1일부터 15% 관세를 매기겠다고 발표해 구리 선물이 10% 올랐습니다. 다만 공포 지수와의 직접 연결은 기사로 확인하지 못했습니다.",
      "sources": [
       {
-       "title": "Wall Street's last test of 2026 (CNBC)",
-       "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
-      }
-     ],
-     "stars": 2
-    },
-    {
-     "text": "0.72는 극단적인 풋 쏠림과는 거리가 있어, 시장이 매파적 의사록과 AI 우려를 아직 큰 공포로 받아들이지는 않았다는 뜻으로 읽힙니다.",
-     "sources": [],
-     "stars": 2
-    }
-   ],
-   "note": "하루 변화폭이 작아 일회성 잡음일 가능성이 큽니다. 새해 거래가 시작되고 1월 FOMC가 가까워질 때 풋 수요가 늘어나는지 보시면 됩니다."
-  },
-  {
-   "key": "rsi",
-   "title": "QQQ RSI 66.7 (전날 56.3, +10.4)",
-   "tone": "neutral",
-   "cause": {
-    "text": "QQQ RSI가 56.3에서 66.7로 크게 올랐지만, 같은 기간 나스닥이 3거래일 연속 내렸다는 보도와는 방향이 맞지 않습니다. 정확한 원인은 기사로 확인하지 못했고, 이 값의 계산 시점이나 기준이 보도 시점과 다를 수 있어 보입니다.",
-    "sources": [
-     {
-      "title": "Wall Street's last test of 2026 (CNBC)",
-      "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
-     }
-    ],
-    "stars": 2
-   },
-   "background": [
-    {
-     "text": "30일 나스닥은 엔비디아와 메타가 장중 약 2% 내리며 하락을 이끌었고, 올해 누적 상승률은 6.4%입니다.",
-     "sources": [
-      {
-       "title": "Stock market today (Yahoo Finance)",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
-      }
-     ],
-     "stars": 3
-    },
-    {
-     "text": "30일 장 마감 뒤 31일 장 전에는 트럼프 대통령의 이란 추가 타격 검토 보도로 유가가 급등했고, 브렌트유는 5.7% 올라 89.14달러, 10년물 국채금리는 5.13%까지 올랐으며 나스닥100 선물은 약 0.4~0.5% 내렸습니다.",
-     "sources": [
-      {
-       "title": "Wall Street Breakfast Podcast: Oil Jumps On Reports Of Possible Iran Strikes",
-       "url": "https://seekingalpha.com/article/4981307-wall-street-breakfast-podcast-oil-jumps-on-reports-of-possible-iran-strikes"
-      },
-      {
-       "title": "Fed hawkishness, Iran tensions and copper tariffs - What's moving markets",
-       "url": "https://au.investing.com/news/economy-news/fed-hawkishness-iran-tensions-and-copper-tariffs--whats-moving-markets-4859139"
-      }
-     ],
-     "stars": 4
-    },
-    {
-     "text": "미국이 정제구리에 15% 관세를 부과한다고 발표해 프리포트맥모란이 14% 오르는 등 구리 관련주가 급등했지만, 나스닥100 전체와는 거리가 있는 소재주 이야기입니다.",
-     "sources": [
-      {
-       "title": "Wall Street's last test of 2026 (CNBC)",
-       "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+       "title": "[뉴욕증시] 이란 공습설·유가 폭등에 나스닥 236P 하락 …'산타 랠리' 실종 - 글로벌이코노믹",
+       "url": "https://www.g-enews.com/article/World/2027/01/20270101063824929e250e8e188_1"
       }
      ],
      "stars": 1
     }
    ],
-   "note": "RSI는 과거 가격을 반영하는 느린 지표라 하락이 이어지면 빠르게 내려올 수 있습니다. 이란 관련 뉴스, 유가, 10년물 금리 5% 위 유지 여부, 1월 26~27일 FOMC를 확인하세요."
+   "note": "이란 보도는 CNBC도 독립적으로 확인하지 못한 상태라, 실제 공습 여부에 따라 달라질 수 있습니다. 1월 FOMC에서 인상 여부(시장은 약 85% 반영)와 연초 첫 거래일 증시 반응을 확인하시면 좋습니다."
+  },
+  {
+   "key": "putCall",
+   "title": "풋콜 0.79 (전날 0.75, +0.04)",
+   "tone": "neutral",
+   "cause": {
+    "text": "공습 재개 보도와 금리 급등으로 하락에 대비하는 풋옵션 수요가 조금 늘어, 풋콜 비율이 0.75에서 0.79로 오른 것으로 보입니다. 풋콜 비율을 직접 다룬 기사는 찾지 못해 추정입니다.",
+    "sources": [
+     {
+      "title": "[뉴욕증시 마감] 이란 공습 우려에 나흘째 하락…S&P500 연간 6% 하회",
+      "url": "https://www.blockmedia.co.kr/archives/1185845"
+     }
+    ],
+    "stars": 3
+   },
+   "background": [
+    {
+     "text": "장 후반 다우가 약 49,200까지 밀렸다가 저가 매수로 낙폭을 줄였습니다. 불안과 매수세가 함께 있었던 흐름입니다.",
+     "sources": [
+      {
+       "title": "[뉴욕증시 마감] 이란 공습 우려에 나흘째 하락…S&P500 연간 6% 하회",
+       "url": "https://www.blockmedia.co.kr/archives/1185845"
+      }
+     ],
+     "stars": 2
+    },
+    {
+     "text": "연말 휴일 거래량이 적어 금리와 유가 움직임이 더 크게 나타났을 수 있습니다(CNBC).",
+     "sources": [
+      {
+       "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+       "url": "https://cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+      }
+     ],
+     "stars": 1
+    }
+   ],
+   "note": "0.79는 변화 폭이 작아 일회성 반응일 가능성이 있습니다. 연초 거래가 정상화된 뒤에도 유지되는지 보시면 됩니다."
+  },
+  {
+   "key": "rsi",
+   "title": "QQQ RSI 63.3 (전날 56.3, +7.0)",
+   "tone": "neutral",
+   "cause": {
+    "text": "RSI가 56.3에서 63.3으로 오른 이유는 기사로 확인하지 못했습니다. 지수는 하루 내렸는데 RSI가 올라 이례적이어서, 최근 14일 가격 흐름 계산 때문일 수 있으나 추정입니다.",
+    "sources": [],
+    "stars": 2
+   },
+   "background": [
+    {
+     "text": "나스닥 종합은 12월 31일 0.96% 내린 24,493.17로 마감했고 4거래일 연속 하락이었습니다.",
+     "sources": [
+      {
+       "title": "[뉴욕증시] 이란 공습설·유가 폭등에 나스닥 236P 하락 …'산타 랠리' 실종 - 글로벌이코노믹",
+       "url": "https://www.g-enews.com/article/World/2027/01/20270101063824929e250e8e188_1"
+      }
+     ],
+     "stars": 3
+    }
+   ],
+   "note": "RSI는 과거 14일 흐름을 담아 하루 이벤트 영향이 작습니다. 앞으로 며칠 가격이 계속 내리면 RSI가 어떻게 따라 내려오는지 확인하세요."
+  },
+  {
+   "key": "ma",
+   "title": "QQQ $662.52 (전날 대비 -1.1%, 200일선 대비 아래 4.0%)",
+   "tone": "fear",
+   "cause": {
+    "text": "QQQ가 하루 -1.1% 내린 것은 이란 공습 재개 검토 보도에 유가·국채금리가 급등한 영향으로 보입니다. 같은 날 나스닥 종합은 0.96% 내렸습니다.",
+    "sources": [
+     {
+      "title": "[뉴욕증시 마감] 이란 공습 우려에 나흘째 하락…S&P500 연간 6% 하회",
+      "url": "https://www.blockmedia.co.kr/archives/1185845"
+     },
+     {
+      "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+      "url": "https://cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+     }
+    ],
+    "stars": 5
+   },
+   "background": [
+    {
+     "text": "연준이 추가 인상 가능성을 열어 두면서 금리 부담이 커져 성장주 비중이 큰 나스닥100에 불리한 환경이 이어지고 있습니다.",
+     "sources": [
+      {
+       "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+       "url": "https://cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+      }
+     ],
+     "stars": 4
+    },
+    {
+     "text": "AI 투자가 계속 이어질 수 있느냐는 걱정도 기술주 약세 배경으로 언급됐습니다.",
+     "sources": [
+      {
+       "title": "[뉴욕증시 마감] 이란 공습 우려에 나흘째 하락…S&P500 연간 6% 하회",
+       "url": "https://www.blockmedia.co.kr/archives/1185845"
+      }
+     ],
+     "stars": 2
+    }
+   ],
+   "note": "200일선 아래 4.0%라는 위치는 하루 사건보다 금리와 유가 부담이 쌓인 결과에 가깝습니다. 1월 FOMC와 이란 관련 후속 보도 때 200일선 회복 여부를 보시면 됩니다."
   }
  ]
 }
